@@ -1,12 +1,14 @@
 # AI Sound Skill
 
+**[打开游戏音效库](examples/library.html)**　下载项目后先解压，双击根目录的 `index.html`。点橙色「试听」即可播放，点 01、02 等编号切换版本，点「下载 WAV」保存所选录音。
+
 给 Codex 做游戏用的音效工具。用同一组脚步、挥动、刀剑碰撞、枪声和拾取动作，比较简单电子声、分层合成与实录采样混音。三个示例都能离线打开，运行时不需要 API、服务器或外部音频文件。
 
 **[先听 15 秒对比](examples/compare.wav)**　·　[三种音源对比](examples/listen.html)　·　[落球实验](examples/drop.html)　·　[317 条 CC0 音效](examples/library.html)
 
 **[新素材串听 · 30 秒](examples/tour.wav)**　·　[高质量音源与开放视频取声初稿](research/README.md)
 
-在 GitHub 上下载对应文件后直接打开。每个 HTML 都可以独立播放，若要使用页面之间的跳转，请把几个 HTML 保存在同一目录。建议先调低音量。
+建议先调低音量。只需要试听时，也可单独下载 `examples/library.html`。跨页跳转请保留 `listen.html` 和 `drop.html`。旧的 `*.template.html` 入口会自动跳转。
 
 ## 核心版
 
@@ -32,7 +34,7 @@
 
 1. 打开 [工作台](examples/listen.html)，按 **1** 选枪声、**2** 选金属碰撞，按 **X** 依次听三种音源。按 **L** 连续播放，期间可以按 **A**、**B**、**C** 比较。按 **S** 听一组动作，**Esc** 停止。
 2. 打开 [落球实验](examples/drop.html)，分别选电子声和材质采样，点击「依次落球」。在同一轨道上从不同高度落球，比较力度、反弹声和声像。
-3. 在 [素材库](examples/library.html) 搜索「金属」、`glass` 或作者名，点编号逐条听，再点「↓ WAV」下载当前变体。这里展示的是编辑后的样本，游戏播放器还会改变音高、远近与声像。
+3. 在 [素材库](examples/library.html) 搜索「金属」、`glass` 或作者名，可直接点波形播放，或点「随机试听」在筛选结果中挑选。展开「录音出处」可查看作者和原始文件名。
 
 ## 在 Codex 里使用
 
@@ -88,12 +90,15 @@ python3 "$SFX" build metal swing step --wav --out build/native
 
 ## 复现与检查
 
+运行 `python3 tools/build_examples.py` 可从 `tools/templates/` 重建示例并生成 `dist/AI_Sound_Skill-listen.zip`。这个试听包只有三个中文命名的网页，解压后从「01 打开音效库.html」开始。
+
 ```sh
 python3 tools/build_examples.py
 python3 -B -m unittest discover -s tests -v
 node --test tests/*.test.cjs
 # 下列开发检查需要本机可用的 Playwright 和 Chromium
 node tests/browser.cjs
+node tests/listening-pack.cjs
 node tools/preview.cjs
 node tools/tour.cjs
 ```

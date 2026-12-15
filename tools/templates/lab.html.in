@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>游戏音效工作台 · SFX LAB</title>
+<style>
+:root{
+  --paper:#f3f3ef; --panel:#fff; --ink:#20211f; --muted:#70726e; --edge:#e1e2dd;
+  --accent:#ff763e; --tint:#fff0e7; --rust:#b43e10;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink); background:var(--paper); -webkit-font-smoothing:antialiased
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,dl,dd{margin:0}
+button,input{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0;border:0;background:none;border-radius:10px;white-space:nowrap;font-weight:550;touch-action:manipulation}
+button:active{transform:translateY(1px)}
+button:focus-visible,input:focus-visible{outline:3px solid #1f8ddc;outline-offset:3px}
+svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.defs{position:absolute;width:0;height:0;overflow:hidden}
+.frame{width:min(1160px,93%);margin:auto;padding:clamp(20px,3.6vh,44px) 0}
+header,.brand,.tools,.row,.transport,.sound,.title,.meta,.field,.scale,.status{display:flex;align-items:center}
+header,.row,.field,.scale{justify-content:space-between}
+header{margin-bottom:clamp(20px,3.3vh,36px)}
+.brand{gap:13px}
+.logo{width:42px;height:42px;color:#f65f25;stroke-width:4.7}
+h1{font-size:23px;font-weight:680;letter-spacing:.025em}
+.brand span{font:bold 13px var(--mono);letter-spacing:.12em;color:var(--muted);padding:2px 0 2px 14px;border-left:1px solid #c8c9c4}
+.more{color:var(--rust);text-underline-offset:4px;text-decoration:none;font-weight:600}.more:hover{text-decoration:underline}
+.tools{gap:24px;font-size:13px}
+.dot{display:inline-block;width:7px;height:7px;background:#459678;border-radius:50%;margin-right:8px;vertical-align:2px}
+.tools button{border:1px solid #d8d9d3;padding:8px 12px;background:#ffffff68;border-radius:9px}
+main{display:grid;grid-template-columns:24% 1fr;gap:20px}
+.panel{background:var(--panel);border:1px solid var(--edge);border-radius:20px;box-shadow:0 3px 7px #22251105;min-width:0}
+h2{font-weight:630;font-size:17px}
+.bank{padding:21px 13px 13px;display:flex;flex-direction:column}
+.bank>.row{padding:0 11px;margin-bottom:15px}
+.count{font:600 13px var(--mono);color:var(--muted);background:var(--paper);padding:4px 8px;border-radius:6px}
+#sounds{display:grid;grid-template-rows:repeat(7,1fr);gap:4px;flex:1}
+.sound{justify-content:flex-start;text-align:left;padding:8px 13px;gap:14px;border-radius:12px;min-height:60px}
+.sound svg{width:28px;height:28px;stroke-width:1.55;color:#555854}
+.sound small{display:block;font:11px var(--mono);letter-spacing:.07em;color:var(--muted);margin-top:3px}
+kbd{font:12px var(--mono);color:var(--muted);padding:4px 6px;border:1px solid var(--edge);border-radius:5px;min-width:23px;text-align:center}
+.sound kbd{margin-left:auto}
+.sound[aria-pressed=true]{background:var(--tint);color:#942f08}
+.sound[aria-pressed=true] svg{color:#e4511a}
+.sound[aria-pressed=true] small,.sound[aria-pressed=true] kbd{color:var(--rust);border-color:#f7c5af}
+.desk{overflow:hidden}
+.screen{color:#fafaf7;background:#202321;position:relative;padding:24px 30px 26px}
+.title{gap:15px;min-width:0}
+#name{font-size:clamp(25px,2.35vw,34px);font-weight:620;line-height:1.3;white-space:nowrap}
+#source{border:1px solid #535653;border-radius:7px;font-size:13px;padding:4px 10px;color:#dedfda;white-space:nowrap}
+.meta{gap:13px;color:#c2c5bf;font:13px var(--mono)}
+#variant{font:13px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;border-right:1px solid #545650;padding-right:13px}
+.scope{position:relative;height:clamp(150px,21vh,224px);margin:19px 0 0}
+canvas{width:100%;height:100%;display:block}
+#cursor{position:absolute;top:0;height:100%;width:1.5px;background:#fff5e9;box-shadow:0 0 6px #ffffff6e;pointer-events:none}
+#cursor:before{content:"";position:absolute;top:0;left:-4px;border:5px solid transparent;border-top:7px solid #fff5e9}
+.scale{font:11px var(--mono);color:#a3a9a3;margin:6px 0 22px}
+.transport{gap:10px}
+.transport button,.scene button{height:44px;padding:0 19px;font-size:14px}
+.transport button{background:#363937;color:#f6f7f3;border:1px solid #484b49}
+.transport #play{background:var(--accent);border:1px solid var(--accent);color:#201e19;font-weight:670}
+.transport button[aria-pressed=true],.scene button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.status{margin-left:auto;font-size:13px;color:#c3c7c2;gap:8px}
+.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#868c87}
+.status.live:before{background:var(--accent);box-shadow:0 0 0 4px #ff763e22}
+.settings{padding:20px 30px 24px}
+#compare{font-size:14px;gap:7px;padding:7px 2px}
+#compare span{font:600 13px var(--mono)}
+#compare[aria-pressed=true]{color:var(--rust)}
+.modes,.sliders{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
+.modes{margin:12px 0 21px}
+.modes button{border:1px solid #dedfda;height:50px;gap:10px;font-size:14px}
+.modes b{display:grid;place-items:center;width:24px;height:24px;font:600 14px var(--mono);border-radius:6px;background:#eff0ec;color:#565a54}
+.modes button[aria-pressed=true]{background:#fff4ec;border-color:#fa6c2e;box-shadow:inset 0 0 0 .5px #fa6c2e}
+.modes button[aria-pressed=true] b{background:#ff763e;color:#20211f}
+.sliders{grid-template-columns:1fr 1fr;gap:44px;padding-top:19px;border-top:1px solid #ecece8}
+.field{font-size:14px;font-weight:530}
+.field label{display:flex;align-items:center;gap:8px}
+.field svg{width:18px;height:18px}
+output{font:600 14px var(--mono)}
+input[type=range]{display:block;width:100%;height:24px;appearance:none;-webkit-appearance:none;margin:6px 0 -5px;background:linear-gradient(to right,#f76a30 var(--value),#e6e7e3 var(--value)) center/100% 5px no-repeat}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:15px;border-radius:50%;background:#292c29;box-shadow:0 0 0 2px white}
+input::-moz-range-thumb{width:15px;height:15px;border:2px solid white;border-radius:50%;background:#292c29}
+.scene{grid-column:1/-1;display:flex;align-items:center;gap:32px;padding:24px 28px}
+.scene p{font-size:13px;margin-top:5px;color:var(--muted)}
+.scene button{background:#262926;color:white;border:1px solid #262926}
+.track{display:flex;gap:4px;flex:1}
+.cue{display:flex;flex-direction:column;gap:7px;color:var(--muted);font-size:12px}
+.cue:before{content:"";height:24px;border-radius:4px;background:repeating-linear-gradient(112deg,#d8dad5 0 3px,#ebede8 3px 6px)}
+.cue:nth-child(even):before{background:repeating-linear-gradient(112deg,#aeb2aa 0 3px,#d8dad5 3px 6px)}
+.cue.played:before{background:#ffb993}
+.cue.current{color:var(--rust);font-weight:600}
+.cue.current:before{background:var(--accent)}
+#error{color:#a53407;background:#fff0e3;border-radius:10px;margin-bottom:14px;padding:10px 16px;font-size:14px}
+dialog{width:min(390px,92%);color:var(--ink);border:0;border-radius:18px;padding:22px 26px;box-shadow:0 10px 70px #14151220}
+dialog::backdrop{background:#181b1960}
+dialog button{padding:6px}
+dl{display:grid;grid-template-columns:1fr auto;gap:18px;padding:20px 0 6px}
+dd{text-align:right}
+@media(hover:hover){
+  .sound:hover,.tools button:hover,.modes button:hover,dialog button:hover{background:#f5f5f1}
+  .sound[aria-pressed=true]:hover,.modes button[aria-pressed=true]:hover{background:#ffe9db}
+  .transport button:hover,.scene button:hover{filter:brightness(1.16)}
+  #compare:hover{color:var(--rust)}
+}
+@media(max-width:960px){
+  main{gap:14px;grid-template-columns:22% 1fr}
+  .bank{padding:18px 9px 10px}
+  .sound{gap:10px;padding:8px 10px}
+  .sound kbd{display:none}
+  .screen,.settings,.scene{padding:20px}
+  .scene{gap:20px}
+  .transport button,.scene button{padding:0 14px}
+  .sliders{gap:28px}
+}
+@media(min-width:761px) and (max-height:830px){
+  .frame{padding:clamp(12px,2vh,17px) 0}
+  header{margin-bottom:15px}
+  main{row-gap:14px}
+  .screen{padding-block:18px 20px}
+  .scope{height:clamp(120px,calc(100vh - 580px),210px);margin-top:14px}
+  .scale{margin-bottom:16px}
+  .settings{padding-block:14px 19px}
+  .modes{margin:9px 0 14px}
+  .sliders{padding-top:14px}
+  .scene{padding-block:16px}
+}
+@media(max-width:760px){
+  .frame{width:min(94%,620px);padding:16px 0 24px}
+  header{margin-bottom:16px}
+  .brand{gap:8px}
+  h1{font-size:19px}
+  .logo{width:32px;height:32px}
+  .brand span,.bank>.row,.sound small{display:none}
+  .tools{gap:12px;font-size:12px}
+  .tools button{padding:7px}
+  .tools button span{display:none}
+  main{grid-template-columns:1fr;gap:12px}
+  .bank{border:0;background:none;box-shadow:none;padding:0}
+  #sounds{grid-template:1fr/repeat(7,1fr);gap:6px}
+  .sound{border:1px solid var(--edge);background:white;justify-content:center;gap:6px;font-size:13px;min-height:44px;padding:6px;border-radius:10px}
+  .sound[aria-pressed=true]{border-color:var(--accent)}
+  .sound svg{width:21px;height:21px}
+  .panel{border-radius:15px}
+  .screen,.settings,.scene{padding:18px}
+  .scope{height:clamp(104px,17vh,154px);margin-top:13px}
+  .scale{margin-bottom:16px}
+  .modes{gap:7px;margin:9px 0 16px}
+  .modes button{height:44px;gap:6px;font-size:13px}
+  .modes b{width:20px;height:21px;font-size:12px}
+  .sliders{gap:24px;padding-top:15px}
+  .scene{display:grid;grid-template-columns:1fr auto;gap:14px}
+  .track{grid-row:2;grid-column:1/-1}
+  .cue{font-size:11px;gap:4px}
+  .cue:before{height:15px}
+  .meta{display:grid;text-align:right;gap:2px;font-size:11px}
+  #variant{font-size:11px;border:0;padding:0}
+  .title{gap:10px}
+  #source{font-size:12px;padding:3px 7px}
+}
+@media(min-width:481px) and (max-width:760px){
+  .sound{flex-direction:column;gap:4px;padding:8px 0}
+}
+@media(max-width:480px){
+  #sounds{grid-template:repeat(2,1fr)/repeat(12,1fr)}
+  .sound{grid-column:span 3}
+  .sound:nth-child(-n+3){grid-column:span 4}
+  h2{font-size:16px}
+  .screen,.settings,.scene{padding:15px}
+  .screen{padding-bottom:17px}
+  .scale{font-size:10px}
+  .transport{gap:6px}
+  .transport button{padding:0;gap:4px;flex:1;font-size:13px}
+  .transport #stop{flex:.72}
+  .transport svg,.scene button svg{width:17px;height:17px}
+  .status{position:absolute;top:13px;right:15px;font-size:11px}
+  .meta{margin-top:17px}
+  #variant{display:none}
+  #compare{font-size:13px}
+  #compare span{font-size:12px}
+  .field,.scene p{font-size:13px}
+  .field label{gap:5px}
+  .sliders{gap:18px}
+  .scene button{height:40px;font-size:13px}
+  .modes button{font-size:12px;gap:4px}
+  #name{font-size:22px}
+}
+@media(max-width:374px){
+  .screen,.settings,.scene{padding:12px}
+  .modes button{height:58px;flex-direction:column}
+  .sound{gap:3px;font-size:12px}
+  .tools{gap:6px}
+  .title{gap:6px}
+  #source{font-size:11px;padding:3px 4px}
+  .status{top:10px;right:12px}
+}
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-shot" viewBox="0 0 24 24"><path d="m12 2 1.8 6.2L20 5l-3.5 6L23 13l-6.6 1.1L19 20l-5.5-3.6L11 22l-1-6-6 3 3-5.6L1 11l6.5-1.2L5 4l5.3 3.6Z"/></symbol>
+  <symbol id="i-metal" viewBox="0 0 24 24"><path d="M3 3l4 1 12 12-3 3L4 7zM21 21l-3.5-3.5m-3 3 6-6M14.5 7.5 18 4l3-1-1 4-3 3M10 17l-2 2-3-3 2-2m-3.5.5 6 6M3 21l3.5-3.5"/><path d="M12 2v2"/></symbol>
+  <symbol id="i-swing" viewBox="0 0 24 24"><path d="M2 18c5-1 15-7 19-15-1 10-9 16-19 15ZM10 21c4-.6 8-3 10-6M4 12l5-3"/></symbol>
+  <symbol id="i-step" viewBox="0 0 24 24"><path d="M4 13C1 7 3 2 6 2c2 0 4 2 4 5l-1 6zm1 3h4v1a2 2 0 0 1-4 0zm10 0c-2-6 1-11 4-10 3 1 3 7 1 11zm0 3 4 .8a2.1 2.1 0 0 1-4-.8Z"/></symbol>
+  <symbol id="i-ui" viewBox="0 0 24 24"><path d="m8 8 13 5-6 2-2 6zM8 2v2M2 8h2m-.5-4.5L5 5m7 0 1.5-1.5M5 12l-1.5 1.5"/></symbol>
+  <symbol id="i-pickup" viewBox="0 0 24 24"><path d="M2 9l4-5h12l4 5-10 12zM2 9h20M12 4 8 9l4 12 4-12z"/></symbol>
+  <symbol id="i-water" viewBox="0 0 24 24"><path d="M12 2c-2 4-7 8-7 12a7 7 0 1 0 14 0c0-4-5-8-7-12ZM8.5 14q0 3 3 3.5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.8Q6 3 7.6 4l12 7q1.6 1 0 2l-12 7Q6 21 6 19.2Z"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="m15 2 4 4-4 4M19 6H7a4 4 0 0 0-4 4v2m6 10-4-4 4-4m-4 4h12a4 4 0 0 0 4-4v-2"/></symbol>
+</svg>
+<div class="frame">
+  <header>
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 19v9M13 11v24M21 5v27M29 16v23M37 13v12"/></svg>
+      <h1>游戏音效工作台</h1><span>SFX LAB</span>
+    </div>
+    <div class="tools">
+      <a class="more" href="library.html" target="_blank" rel="noopener">全部素材 ↗</a>
+      <button id="help" aria-label="快捷键" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14" rx="3"/><path d="M5 9h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1M5 12h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1M8 15h8"/></svg><span>快捷键</span></button>
+    </div>
+  </header>
+  <p id="error" role="alert" hidden></p>
+  <main>
+    <section class="panel bank" aria-label="音效库">
+      <div class="row"><h2>音效库</h2><span class="count">07</span></div>
+      <div id="sounds"></div>
+    </section>
+    <section class="desk panel" aria-label="试听台">
+      <div class="screen">
+        <div class="row">
+          <div class="title"><h2 id="name">枪声</h2><span id="source">C · 采样混音</span></div>
+          <div class="meta"><span id="variant"></span><span id="rate"></span></div>
+        </div>
+        <div class="scope"><canvas id="wave" role="img" aria-label="当前音源波形"></canvas><div id="cursor" hidden></div></div>
+        <div class="scale" id="scale" aria-hidden="true"></div>
+        <div class="transport">
+          <button id="play"><svg aria-hidden="true"><use href="#i-play"/></svg>单次试听</button>
+          <button id="loop" aria-pressed="false"><svg aria-hidden="true"><use href="#i-loop"/></svg>连续试听</button>
+          <button id="stop"><svg aria-hidden="true"><use href="#i-stop"/></svg>停止</button>
+          <span id="status" class="status" role="status">待机</span>
+        </div>
+      </div>
+      <div class="settings">
+        <div class="row">
+          <h2>音源模式</h2>
+          <button id="compare" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h10M3 12h7M3 18h7"/><path d="m15 10 6 4-6 4z" fill="currentColor"/></svg>
+            依次对比 <span>A → B → C</span>
+          </button>
+        </div>
+        <div class="modes" role="group" aria-label="音源模式">
+          <button data-mode="A" aria-pressed="false"><b>A</b>简单电子声</button>
+          <button data-mode="B" aria-pressed="false"><b>B</b>分层合成</button>
+          <button data-mode="C" aria-pressed="true"><b>C</b>采样混音</button>
+        </div>
+        <div class="sliders">
+          <div>
+            <div class="field">
+              <label for="volume"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg>主音量</label>
+              <output for="volume" id="volumeValue">55%</output>
+            </div>
+            <input type="range" id="volume" min="0" max="100" value="55">
+          </div>
+          <div>
+            <div class="field">
+              <label for="distance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></svg>距离</label>
+              <output for="distance" id="distanceValue">0%</output>
+            </div>
+            <input type="range" id="distance" min="0" max="100" value="0" title="近 0% 至远 100%，下次触发时生效">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="scene panel" aria-label="混合动作片段">
+      <div><h2>混合动作片段</h2><p id="sceneInfo"></p></div>
+      <div class="track" id="track"></div>
+      <button id="scene" aria-pressed="false"><svg aria-hidden="true"><use href="#i-play"/></svg><span>播放片段</span></button>
+    </section>
+  </main>
+</div>
+<dialog id="keys" aria-labelledby="keysTitle">
+  <div class="row"><h2 id="keysTitle">快捷键</h2><button id="close" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+  <dl>
+    <dt>选择并试听音效</dt><dd><kbd>1</kbd> – <kbd>7</kbd></dd>
+    <dt>切换音源并试听</dt><dd><kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd></dd>
+    <dt>单次试听</dt><dd><kbd>Space</kbd></dd>
+    <dt>连续试听</dt><dd><kbd>L</kbd></dd>
+    <dt>依次对比</dt><dd><kbd>X</kbd></dd>
+    <dt>混合动作片段</dt><dd><kbd>S</kbd></dd>
+    <dt>停止</dt><dd><kbd>Esc</kbd></dd>
+  </dl>
+</dialog>
+<!--SFX_BUNDLE-->
+<script>
+  // A uses one sine oscillator with a pitch sweep and a short amplitude envelope.
+  // Render once so that playback and the preview use exactly the same samples.
+  function simpleTone(id, rate) {
+    const [start, end, length] = {
+      shot:[440,48,.19], metal:[1430,950,.31], swing:[680,120,.22],
+      step:[155,62,.13], ui:[890,765,.075], pickup:[520,1350,.21], water:[375,820,.14]
+    }[id];
+    const pcm = new Float32Array(Math.round(rate * length));
+    // Approximate energy match with the average of the sampled takes.
+    const trim = {shot:1.52, metal:1.08, swing:.86, step:1.24, ui:.65, pickup:.65, water:.66}[id];
+    let phase = 0;
+    for (let i = 0; i < pcm.length; i++) {
+      const t = i / pcm.length;
+      phase += 2 * Math.PI * start * Math.pow(end / start, t) / rate;
+      pcm[i] = trim * .19 * Math.sin(phase) * Math.min(1, i / (rate * .003)) * (1-t) ** 2;
+    }
+    return pcm;
+  }
+</script>
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const bank = globalThis.GameSFXBank;
+  const names = {shot:'枪声', metal:'刀剑碰撞', swing:'破风', step:'脚步', ui:'按键', pickup:'拾取', water:'水滴'};
+  const ids = Object.keys(names);
+  const modes = {A:'简单电子声', B:'分层合成', C:'采样混音'};
+  const modeButtons = [...document.querySelectorAll('[data-mode]')];
+  const pad = n => String(n).padStart(2, '0');
+  const pressed = (button, on) => button.setAttribute('aria-pressed', String(on));
+  const value = id => Number($(id).value) / 100;
+  let selected = 'shot', mode = 'C';
+  let context, master, task = null, shown = null;
+  const players = {};
+  const tones = new Set();
+  const cache = new Map();
+
+  function sourceData(id, kind, variant) {
+    const key = [id, kind, variant].join('/');
+    if (cache.has(key)) return cache.get(key);
+    const clip = kind === 'C' && bank?.events?.[id]?.clips?.[variant];
+    let rate = 32000, pcm;
+    if (kind === 'A') {
+      pcm = simpleTone(id, rate);
+    } else if (clip) {
+      rate = clip.rate;
+      const bytes = atob(clip.pcm);
+      pcm = new Float32Array(bytes.length / 2);
+      for (let i = 0; i < pcm.length; i++) {
+        const word = bytes.charCodeAt(i*2) | (bytes.charCodeAt(i*2+1) << 8);
+        pcm[i] = (word << 16 >> 16) / 32768;
+      }
+    } else {
+      pcm = globalThis.synthSfx(id, variant, rate);
+    }
+    const data = {id, kind, variant, rate, pcm, duration:pcm.length/rate, fallback:kind === 'C' && !clip};
+    cache.set(key, data);
+    return data;
+  }
+
+  // Each column covers a contiguous window of the source, before playback pitch and gain.
+  function draw() {
+    if (!shown) return;
+    const {pcm, duration} = shown;
+    const canvas = $('wave'), w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h) return;
+    const dpr = Math.min(3, window.devicePixelRatio || 1);
+    canvas.width = Math.round(w*dpr);
+    canvas.height = Math.round(h*dpr);
+    const g = canvas.getContext('2d');
+    g.scale(dpr, dpr);
+    const divisions = w < 430 ? 4 : 6;
+    const ticks = [];
+    const ms = duration < 1;
+    for (let j = 0; j <= divisions; j++) {
+      const x = Math.min(w-1, Math.round(j*w/divisions));
+      const time = j * duration / divisions;
+      ticks.push('<span>' + (ms ? Math.round(time*1000) : time.toFixed(2)) + (ms ? ' ms' : ' s') + '</span>');
+      g.fillStyle = '#ffffff14';
+      g.fillRect(x, 0, 1, h);
+    }
+    $('scale').innerHTML = ticks.join('');
+    for (let j = 0; j <= 4; j++) {
+      g.fillStyle = j === 2 ? '#ffffff36' : '#ffffff10';
+      g.fillRect(0, Math.min(h-1, Math.round(h*j/4)), w, 1);
+    }
+    const count = Math.min(pcm.length, Math.floor(w / (w > 500 ? 3.45 : 2.7)));
+    const peaks = new Float32Array(count);
+    let peak = .001;
+    for (let j = 0; j < count; j++) {
+      const end = Math.floor((j+1)*pcm.length/count);
+      for (let i = Math.floor(j*pcm.length/count); i < end; i++) {
+        peaks[j] = Math.max(peaks[j], Math.abs(pcm[i]));
+      }
+      peak = Math.max(peak, peaks[j]);
+    }
+    const color = g.createLinearGradient(0,0,0,h);
+    color.addColorStop(0,'#ffb57d');
+    color.addColorStop(.5,'#ff763e');
+    color.addColorStop(1,'#ffb57d');
+    g.strokeStyle = color;
+    g.lineWidth = w > 500 ? 2.2 : 1.75;
+    g.lineCap = 'round';
+    g.beginPath();
+    for (let j = 0; j < count; j++) {
+      const x = (j+.5)*w/count;
+      const amplitude = .46*h*Math.sqrt(peaks[j]/peak);
+      g.moveTo(x,h/2-amplitude);
+      g.lineTo(x,h/2+amplitude);
+    }
+    g.stroke();
+  }
+
+  function preview(id, kind, variant=0) {
+    shown = sourceData(id, kind, variant);
+    $('name').textContent = names[id];
+    $('source').textContent = kind + ' · ' + (shown.fallback ? '合成回退' : modes[kind]);
+    $('variant').textContent = kind === 'A' ? '单振荡器' : '变体 ' + pad(variant+1);
+    $('rate').textContent = shown.rate/1000 + ' kHz';
+    $('wave').setAttribute('aria-label', names[id] + '源波形，时长 ' + Math.round(shown.duration * 1000) + ' 毫秒');
+    draw();
+  }
+
+  // [onset in seconds, event, pan, power, label]. Only this sequence layers sounds.
+  const scene = [
+    [0,'step',-.55,.85,'脚步'], [.42,'step',-.28,1,'脚步'], [.86,'swing',.25,.9,'破风'],
+    [1.21,'metal',.24,.95,'碰撞'], [1.93,'shot',-.24,.92,'枪声'], [2.69,'pickup',.12,.88,'拾取']
+  ];
+  const cues = scene.map(([time,,,,label], index) => {
+    const cue = document.createElement('span');
+    cue.className = 'cue';
+    cue.textContent = label;
+    cue.style.flex = String((scene[index+1]?.[0] ?? 3.5) - time);
+    $('track').appendChild(cue);
+    return cue;
+  });
+
+  function status(text, live=false) {
+    $('status').textContent = text;
+    $('status').classList.toggle('live', live);
+  }
+  function updateControls() {
+    for (const button of $('sounds').children) pressed(button, button.dataset.id === selected);
+    for (const button of modeButtons) pressed(button, button.dataset.mode === mode);
+    for (const id of ['compare','loop','scene']) pressed($(id), task?.type === id);
+    const inScene = task?.type === 'scene';
+    $('scene').querySelector('span').textContent = inScene ? '停止片段' : '播放片段';
+    $('scene').querySelector('use').setAttribute('href', inScene ? '#i-stop' : '#i-play');
+    $('sceneInfo').textContent = mode + ' · ' + modes[mode] + ' / 6 个动作';
+  }
+
+  function playTone(id, pan, power, distance) {
+    const {pcm,rate} = sourceData(id,'A',0);
+    const node = context.createBufferSource(), amp = context.createGain();
+    const buffer = context.createBuffer(1, pcm.length, rate);
+    buffer.getChannelData(0).set(pcm);
+    node.buffer = buffer;
+    amp.gain.value = power / (1 + 3*distance);
+    node.connect(amp);
+    const stereo = context.createStereoPanner?.();
+    if (stereo) {
+      stereo.pan.value = pan;
+      amp.connect(stereo).connect(master);
+    } else amp.connect(master);
+    const tone = {node, amp};
+    tones.add(tone);
+    node.onended = () => {
+      tones.delete(tone);
+      node.disconnect();
+      amp.disconnect();
+      stereo?.disconnect();
+    };
+    node.start();
+    return {variant:0};
+  }
+
+  function stop() {
+    const wasScene = task?.type === 'scene';
+    if (task) cancelAnimationFrame(task.frame);
+    task = null;
+    for (const player of Object.values(players)) player.stopAll();
+    for (const {node,amp} of tones) {
+      amp.gain.linearRampToValueAtTime(0,context.currentTime+.006);
+      node.stop(context.currentTime+.006);
+    }
+    tones.clear();
+    $('cursor').hidden = true;
+    status('待机');
+    if (wasScene) {
+      for (const cue of cues) cue.className = 'cue';
+      preview(selected,mode);
+    }
+    updateControls();
+  }
+
+  function fail(error) {
+    stop();
+    $('error').textContent = '无法试听。请检查音源是否完整，并允许浏览器播放声音。';
+    $('error').hidden = false;
+    console.warn('SFX Lab',error);
+  }
+
+  function trigger(run, id, pan=0, power=1) {
+    const distance = value('distance');
+    const handle = mode === 'A' ? playTone(id,pan,power,distance)
+      : players[mode].play(id,{power,pan,distance,gain:1,when:context.currentTime});
+    if (!handle) {
+      stop();
+      status('触发受限');
+      return;
+    }
+    run.start = context.currentTime;
+    preview(id,mode,handle.variant);
+    $('cursor').style.left = '0%';
+    $('cursor').hidden = false;
+    if (run.type === 'scene') {
+      status('片段 ' + (run.index+1) + ' / ' + scene.length,true);
+      cues.forEach((cue,i) => cue.className = 'cue' + (i < run.index ? ' played' : i === run.index ? ' current' : ''));
+    } else if (run.type === 'compare') {
+      status('对比 ' + (run.index+1) + ' / 3',true);
+    } else status(run.type === 'loop' ? '连续试听' : '播放中',true);
+  }
+
+  // One cancellable sequence at a time. Audio time also pauses when the context does.
+  function tick(run) {
+    if (task !== run) return;
+    try {
+      const now = context.currentTime;
+      const elapsed = now - run.start;
+      const done = elapsed >= shown.duration && !tones.size && !players[mode]?.activeCount;
+      $('cursor').style.left = Math.min(100,100*elapsed/shown.duration) + '%';
+      if (run.type === 'scene' && run.index+1 < scene.length) {
+        const next = scene[run.index+1];
+        if (now-run.origin >= next[0]) {
+          run.index++;
+          trigger(run,next[1],next[2],next[3]);
+        }
+      } else if (run.type === 'loop') {
+        // Compare the same rhythm across all modes, including closely spaced hits.
+        const beat = {shot:.15, metal:.32, swing:.38, step:.36, ui:.22, pickup:.30, water:.42}[selected];
+        const pause = run.index % 4 === 3 ? (selected === 'step' ? .36 : .94) : beat;
+        if (elapsed >= pause) {
+          run.index++;
+          trigger(run,selected);
+        }
+      } else if (done) {
+        if (run.type === 'compare' && run.index < 2) {
+          if (elapsed >= Math.max(1,shown.duration+.32)) {
+            mode = 'ABC'[++run.index];
+            updateControls();
+            trigger(run,selected);
+          }
+        } else {
+          stop();
+          return;
+        }
+      }
+      if (run === task) run.frame = requestAnimationFrame(() => tick(run));
+    } catch (error) { fail(error); }
+  }
+
+  async function start(type, id=selected, kind=mode) {
+    stop();
+    selected = id;
+    mode = type === 'compare' ? 'A' : kind;
+    const run = task = {type,index:0};
+    updateControls();
+    $('error').hidden = true;
+    try {
+      if (!context) {
+        context = new (globalThis.AudioContext || globalThis.webkitAudioContext)();
+        master = context.createGain();
+        master.gain.value = value('volume');
+        master.connect(context.destination);
+      }
+      const required = type === 'compare' ? ['B','C'] : mode === 'A' ? [] : [mode];
+      for (const key of required) {
+        players[key] ??= globalThis.GameSFX.create({context,output:master,bank,volume:.7,
+          maxVoices:16,random:Math.random,mode:key === 'C' ? 'sample' : 'synth'});
+      }
+      // Invoke resume/unlock synchronously from the input gesture, before yielding.
+      const ready = await Promise.all(required.length
+        ? required.map(key => players[key].unlock()) : [context.resume()]);
+      if (task !== run) return;
+      if (ready.includes(false)) throw new Error('Audio context suspended');
+      run.origin = context.currentTime;
+      if (type === 'scene') trigger(run,scene[0][1],scene[0][2],scene[0][3]);
+      else trigger(run,selected);
+      tick(run);
+    } catch (error) { if (task === run) fail(error); }
+  }
+
+  function choose(id,kind) { start(task?.type === 'loop' ? 'loop' : 'single',id,kind); }
+  for (const [index,id] of ids.entries()) {
+    const button = document.createElement('button');
+    button.className = 'sound';
+    button.dataset.id = id;
+    button.setAttribute('aria-label',names[id]);
+    button.innerHTML = '<svg aria-hidden="true"><use href="#i-' + id + '"/></svg><span>' +
+      names[id] + '<small>' + id.toUpperCase() + '</small></span><kbd>' + (index+1) + '</kbd>';
+    button.onclick = () => choose(id,mode);
+    $('sounds').appendChild(button);
+  }
+  for (const button of modeButtons) button.onclick = () => choose(selected,button.dataset.mode);
+  $('play').onclick = () => start('single');
+  $('stop').onclick = stop;
+  for (const type of ['compare','scene','loop']) {
+    $(type).onclick = () => task?.type === type ? stop() : start(type);
+  }
+  for (const id of ['volume','distance']) {
+    const slider = $(id);
+    slider.oninput = () => {
+      const percent = slider.value + '%';
+      $(id+'Value').value = percent;
+      slider.style.setProperty('--value',percent);
+      slider.setAttribute('aria-valuetext',percent);
+      if (id === 'volume' && master) master.gain.setTargetAtTime(value(id),context.currentTime,.008);
+    };
+    slider.oninput();
+  }
+
+  $('help').onclick = () => $('keys').showModal();
+  $('close').onclick = () => $('keys').close();
+  $('keys').onclick = event => { if (event.target === $('keys')) $('keys').close(); };
+  document.addEventListener('keydown', event => {
+    if ($('keys').open || event.altKey || event.metaKey || event.ctrlKey || event.isComposing) return;
+    const key = event.key.toUpperCase();
+    if (key === 'ESCAPE') return stop();
+    if (event.target.tagName === 'INPUT' || event.repeat) return;
+    if (/^[1-7]$/.test(key)) choose(ids[Number(key)-1],mode);
+    else if (/^[ABC]$/.test(key)) choose(selected,key);
+    else if (key === ' ' && event.target.tagName === 'BUTTON' && event.target.matches(':focus-visible')) return;
+    else {
+      const action = {' ':'play',L:'loop',X:'compare',S:'scene'}[key];
+      if (!action) return;
+      $(action).click();
+    }
+    event.preventDefault();
+  });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
+  window.addEventListener('pagehide',stop);
+  window.addEventListener('resize',draw);
+  updateControls();
+  try { preview(selected,mode); } catch (error) { fail(error); }
+})();
+</script>
+</body>
+</html>

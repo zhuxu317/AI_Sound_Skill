@@ -40,6 +40,7 @@ input{accent-color:var(--ink);width:clamp(86px,12vw,150px)}
 output{font:14px ui-monospace,monospace;min-width:4ch;text-align:right}
 footer{font-size:13px;color:#526d67;margin-top:18px}
 #log{font-weight:550;color:#28584b}
+footer a{color:inherit;text-underline-offset:3px}
 @media(max-width:690px){.switch{width:100%}.switch button,.tune button{flex:1;padding:10px 6px}.stage{margin:14px 0 8px}
 #pads span{font-size:15px}#pads small{font-size:10px}#pads button{padding:14px 0}.tune{width:100%}label{width:100%}input{flex:1}
 header p{font-size:14px}.small{margin:0 0 6px}.band{gap:13px;padding-bottom:14px}footer{gap:6px;margin-top:12px}}
@@ -60,7 +61,7 @@ header p{font-size:14px}.small{margin:0 0 6px}.band{gap:13px;padding-bottom:14px
     <div class="tune"><button id="run"><b>▶</b>依次落球</button><button id="clear">停止</button></div>
     <label>音量<input type="range" min="0" max="100" value="55" id="volume"><output id="level">55%</output></label>
   </div>
-  <footer><span>戴上耳机，听球从左到右落下，再切换音源重播。</span><span id="log" role="status">等待落球</span></footer>
+  <footer><a href="library.html">返回音效库</a><span>戴上耳机，听球从左到右落下，再切换音源重播。</span><span id="log" role="status">等待落球</span></footer>
 </main>
 <script>
 /*! Engine code

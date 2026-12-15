@@ -47,7 +47,7 @@ class Kit(unittest.TestCase):
         cli = installed / "scripts/sfx.py"
         self.assertEqual(run(cli, "search", "--groups"), run(CLI, "search", "--groups"))
         out = self.folder / "new.html"
-        run(cli, "build", "all", "--template", ROOT / "examples/library.template.html", "--out", out)
+        run(cli, "build", "all", "--template", ROOT / "tools/templates/library.html.in", "--out", out)
         self.assertEqual(out.read_bytes(), (ROOT / "examples/library.html").read_bytes())
 
     def test_recordings(self):
@@ -121,7 +121,7 @@ class Kit(unittest.TestCase):
             self.assertFalse((ROOT/"examples/workshop.html").exists())
             return
         run(CLI, "build", "@workshop", "--pack", pack, "--template",
-            ROOT/"examples/library.template.html", "--out", page)
+            ROOT/"tools/templates/library.html.in", "--out", page)
         self.assertEqual(page.read_bytes(), (ROOT/"examples/workshop.html").read_bytes())
         kit = json.loads(pack.read_text(encoding="utf-8"))
         self.assertIn("COOL", kit["sources"]["oree-sow"]["license"])
@@ -213,7 +213,7 @@ class Kit(unittest.TestCase):
         ]:
             out = self.folder / f"{page}.html"
             run(CLI, "build", *ids.split(), "--mode", mode, "--template",
-                ROOT / f"examples/{tpl}.template.html", "--out", out)
+                ROOT / f"tools/templates/{tpl}.html.in", "--out", out)
             self.assertEqual(out.read_text(), (ROOT / f"examples/{page}.html").read_text())
 
 

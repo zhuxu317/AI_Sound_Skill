@@ -26,10 +26,20 @@ const screenshotDir=process.env.SFX_SCREENSHOTS;
         return start.apply(this,args);
       };
     });
+    const file=name=>pathToFileURL(path.join(root,name)).href;
+    async function openEntry(entry, destination) {
+      await page.goto(file(entry),{waitUntil:'commit'});
+      await page.waitForURL(file('examples/'+destination+'.html'));
+      await page.waitForLoadState('load');
+      console.log(entry,'→',destination);
+    }
+    await openEntry('index.html','library');
+    assert.equal(await page.locator('article').count(),87);
     const demos=['listen','drop','library'];
     if(fs.existsSync(path.join(root,'examples/workshop.html'))) demos.push('workshop');
     for(const demo of demos){
-      await page.goto(pathToFileURL(path.join(root,'examples',demo+'.html')).href);
+      if(demo==='workshop') await page.goto(file('examples/workshop.html'));
+      else await openEntry('examples/'+(demo==='listen'?'lab':demo)+'.template.html',demo);
       for(const [width,height] of [[320,680],[390,844],[768,920],[1280,850]]){
         await page.setViewportSize({width,height});
         await page.waitForTimeout(80);
@@ -74,10 +84,27 @@ const screenshotDir=process.env.SFX_SCREENSHOTS;
         }
       }else{
         assert.equal(await page.locator('article').count(),87);
+        assert.equal(await page.locator('#app').isVisible(),true);
+        await page.click('#shuffle');
+        await page.waitForFunction(()=>document.querySelector('#status').textContent==='播放结束');
+        await page.fill('#query','not_an_audio_event_123');
+        assert.ok(await page.locator('#reset').isVisible());
+        assert.ok(await page.locator('#shuffle').isDisabled());
+        await page.click('#reset');
+        assert.equal(await page.locator('article:visible').count(),87);
         await page.fill('#query','刀剑碰撞');
         assert.equal(await page.locator('article:visible').count(),1);
-        await page.click('article:visible button:nth-child(2)');
+        await page.click('article:visible .play');
         await page.waitForFunction(()=>document.querySelector('#status').textContent==='播放结束');
+        await page.click('article:visible .wave');
+        await page.waitForFunction(()=>document.querySelector('#status').textContent==='播放结束');
+        await page.click('article:visible .take button:nth-child(2)');
+        await page.waitForFunction(()=>document.querySelector('#status').textContent==='播放结束');
+        const pendingDownload=page.waitForEvent('download');
+        await page.click('article:visible a.download');
+        const download=await pendingDownload;
+        assert.equal(download.suggestedFilename(),'metal-02.wav');
+        assert.deepEqual(fs.readFileSync(await download.path()),fs.readFileSync(path.join(root,'game-sfx-engineer/assets/core/metal-02.wav')));
         const bytes=await page.evaluate(async()=>{
           const url=document.querySelector('[data-id=metal] a.download').href;
           return Array.from(new Uint8Array(await (await fetch(url)).arrayBuffer()));
