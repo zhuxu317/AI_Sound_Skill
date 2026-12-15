@@ -1,0 +1,33 @@
+{
+  "file": "dynamic.wav",
+  "loopStart": 0.264,
+  "loopEnd": 1.614,
+  "tailStart": 1.614,
+  "fade": 0.012,
+  "exits": [
+    0.068,
+    0.163,
+    0.257,
+    0.349,
+    0.444,
+    0.533,
+    0.624,
+    0.713,
+    0.799,
+    0.889,
+    0.98,
+    1.071,
+    1.162,
+    1.253,
+    1.345,
+    1.435,
+    1.526,
+    1.614
+  ],
+  "originals": [
+    "C_27P.wav @ 0.254–2.764s",
+    "C_27P.wav @ 5.729–8.239s"
+  ],
+  "sha256": "073de6d941dacddec32bf5b7351c204cea2be49fce33e35b5784fe2b668dfe88",
+  "changes": "Edited sustain loop for interactive playback only. Two takes crossfaded, exit tail from second take."
+}

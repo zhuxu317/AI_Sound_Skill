@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>动作与材质 · Foley 试听</title>
+<style>
+  :root { --paper:#f8f7f2; --ink:#202622; --muted:#62685f; --line:#dbded5; --lime:#cbf36a; --dark:#1f2e28 }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.5 system-ui,sans-serif }
+  main { width:min(100% - 48px,940px); margin:0 auto 64px }
+  h1,p,ul { margin:0; padding:0 }
+  h1 { font-size:clamp(24px,4vw,34px); line-height:1.16 }
+  header,.tools,.row,.variants,.deck,.controls,.heading,nav { display:flex; align-items:center }
+  header,.tools,.row,.controls,.heading { justify-content:space-between; gap:12px }
+  header { padding:35px 0 24px; align-items:end; flex-wrap:wrap }
+  .eyebrow { font:700 12px ui-monospace,monospace; letter-spacing:.15em; color:var(--muted); margin-bottom:9px }
+  small,.muted,#found { color:var(--muted); font-size:13px }
+  a { color:inherit; text-underline-offset:4px }
+  button,input { color:inherit; font:inherit; cursor:pointer; border:0 }
+  button { background:none; border-radius:8px; padding:7px 12px; text-align:center; transition:background-color .12s }
+  button:focus-visible,input:focus-visible,a:focus-visible { outline:3px solid #448ad3; outline-offset:2px }
+  button:hover { background:#e7eadf }
+  .deck { gap:24px; background:var(--dark); color:white; border-radius:16px; padding:21px 25px; position:sticky; top:8px; z-index:1 }
+  #play { width:62px; height:62px; border-radius:50%; background:var(--lime); flex:none; display:grid; place-items:center; padding:0 }
+  #play:hover { background:#e0ffa1 }
+  #play svg { width:23px; height:23px; fill:var(--dark) }
+  #play[aria-pressed=false] .stop,#play[aria-pressed=true] .start { display:none }
+  .info { flex:1; min-width:0 }
+  #title { font-size:19px }
+  #duration,#file,code { font:13px/1.5 ui-monospace,"SFMono-Regular",Consolas,monospace }
+  #file { color:#d0d9d3; overflow-wrap:anywhere }
+  #duration { color:var(--lime); white-space:nowrap }
+  #wave { display:flex; width:100%; height:49px; align-items:center; gap:0.35%; margin:8px 0 }
+  #wave i { flex:1; background:#93a49b; border-radius:10px; min-height:2px }
+  #wave i.on { background:var(--lime) }
+  .controls { gap:22px; flex-wrap:wrap }
+  .controls label { display:flex; align-items:center; gap:9px; font-size:13px; color:#d0d9d3 }
+  input[type=range] { width:96px; margin:0; accent-color:var(--lime) }
+  #cycle { padding:5px 12px; border:1px solid #86978e; font-size:13px; white-space:nowrap }
+  #cycle:hover { background:#3f544a }
+  #cycle[aria-pressed=true] { color:var(--lime); border-color:currentColor }
+  .tools { margin-top:22px; flex-wrap:wrap }
+  nav { gap:3px; flex-wrap:wrap }
+  nav button[aria-pressed=true] { background:var(--dark); color:white }
+  #search { flex:1; min-width:220px; padding:10px 14px; border:1px solid #bfc5ba; border-radius:9px; background:white; cursor:text }
+  #found { border-bottom:1px solid #bfc5ba; padding:16px 0 10px }
+  .row { position:relative; list-style:none; border-bottom:1px solid var(--line); padding:12px 0 }
+  .name { padding:0; text-align:left; display:flex; align-items:center; gap:12px; min-width:0 }
+  .name:hover { background:none; color:#38631b }
+  .name small { font-size:12px; padding:4px 9px; border:1px solid var(--line); border-radius:7px; white-space:nowrap }
+  .name b { display:block; font-size:16px; font-weight:600 }
+  code { color:var(--muted); display:block; overflow-wrap:anywhere }
+  .variants { gap:6px; flex-wrap:wrap; justify-content:end; flex-shrink:0 }
+  .variants button { padding:0; height:38px; min-width:44px; font:500 14px ui-monospace,monospace; border:1px solid #ccd1c7 }
+  .variants button[aria-pressed=true] { background:var(--lime); border-color:#9ac945 }
+  #error { padding:7px 0; color:#9a2b1a }
+  @media(max-width:690px) {
+    main { width:calc(100% - 28px) }
+    header { padding:24px 0 16px; gap:7px }
+    .deck { gap:11px; padding:14px; border-radius:12px }
+    #play { width:42px; height:42px }
+    #play svg { width:17px; height:17px }
+    #title { font-size:16px }
+    #wave { height:38px }
+    .controls { gap:9px }
+    .controls label { display:none }
+    #file,#duration,code { font-size:11px }
+    #cycle { padding:4px 7px }
+    .tools { margin-top:14px }
+    nav { width:100%; justify-content:space-between; gap:2px }
+    nav button { font-size:14px; padding:7px 5px }
+    #search { width:100%; font-size:16px }
+    .row { flex-wrap:wrap; gap:10px }
+    .name { gap:8px }
+    .name small { padding:3px 4px }
+    .variants { gap:5px }
+    .variants button { min-width:35px; height:36px; font-size:13px }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><p class="eyebrow">FOLEY / CC0</p><h1>动作与材质</h1></div>
+    <p id="summary" class="muted"></p>
+  </header>
+  <section class="deck" aria-label="试听播放器">
+    <button id="play" type="button" aria-label="播放当前版本" aria-pressed="false">
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <path class="start" d="M5 2 22 12 5 22Z"/>
+        <rect class="stop" x="4" y="4" width="16" height="16" rx="2"/>
+      </svg>
+    </button>
+    <div class="info">
+      <div class="heading"><strong id="title" aria-live="polite"></strong><span id="duration"></span></div>
+      <div aria-hidden="true" id="wave"></div>
+      <div class="controls">
+        <a id="file" download title="保存当前 WAV"></a>
+        <label>音量 <input id="volume" type="range" min="0" max="1" step=".01" value=".8"></label>
+        <button type="button" id="cycle" aria-pressed="false">轮听版本</button>
+      </div>
+    </div>
+  </section>
+  <p id="error" role="alert" hidden></p>
+  <div class="tools">
+    <nav aria-label="类别"></nav>
+    <input id="search" type="search" placeholder="搜索声音、标签或事件 ID" aria-label="搜索声音、标签或事件 ID">
+  </div>
+  <p id="found" role="status"></p>
+  <ul id="results"></ul>
+  <noscript>请在浏览器中开启 JavaScript，或直接打开同目录的 WAV 文件。</noscript>
+</main>
+<script src="tracks.js"></script>
+<script>
+"use strict";
+const $ = selector => document.querySelector(selector);
+const play = $("#play"), cycle = $("#cycle"), wave = $("#wave"), results = $("#results");
+const search = $("#search"), volume = $("#volume");
+const data = foleyTracks;
+const count = list => list.reduce((n,t) => n + t.clips.length, 0);
+const number = i => String(i + 1).padStart(2,"0");
+const bars = Array.from({length:96}, () => wave.appendChild(document.createElement("i")));
+let selected = data[0], index = 0, category = "全部";
+let player = null, queue = false, timer, frame;
+$("#summary").textContent = data.length + " 个事件 · " + count(data) + " 条 WAV · 32 kHz 单声道";
+
+function show() {
+  const [name, seconds, encoded] = selected.clips[index];
+  $("#title").textContent = selected.label + "  /  " + number(index);
+  $("#duration").textContent = seconds.toFixed(2) + " s";
+  $("#file").textContent = name;
+  $("#file").href = name;
+  const bins = atob(encoded);
+  bars.forEach((bar,i) => {
+    bar.style.height = (100 * bins.charCodeAt(i) / 255) + "%";
+    bar.classList.remove("on");
+  });
+  results.querySelectorAll('[aria-pressed="true"]').forEach(b => b.setAttribute("aria-pressed", "false"));
+  const key = document.getElementById(selected.id + "_" + index);
+  if (key) key.setAttribute("aria-pressed","true");
+}
+function status(active) {
+  play.setAttribute("aria-pressed", String(active));
+  play.setAttribute("aria-label", active ? "停止播放" : "播放当前版本");
+  cycle.setAttribute("aria-pressed", String(queue));
+  cycle.textContent = queue ? "停止轮听" : "轮听版本";
+}
+function stop() {
+  clearTimeout(timer);
+  cancelAnimationFrame(frame);
+  if (player) player.pause();
+  player = null;
+  queue = false;
+  status(false);
+}
+function start(track, i, series = false) {
+  stop();
+  selected = track;
+  index = i;
+  queue = series;
+  $("#error").hidden = true;
+  show();
+  status(true);
+  const audio = new Audio(track.clips[i][0]);
+  player = audio;
+  audio.volume = +volume.value;
+  let drawn = 0;
+  function paint(through) {
+    while (drawn < through) bars[drawn++].classList.add("on");
+  }
+  function tick() {
+    if (audio !== player || audio.ended) return;
+    paint(Math.min(bars.length, Math.floor(bars.length * audio.currentTime / audio.duration)));
+    frame = requestAnimationFrame(tick);
+  }
+  audio.onended = () => {
+    if (audio !== player) return;
+    cancelAnimationFrame(frame);
+    paint(bars.length);
+    if (queue && i + 1 < track.clips.length) timer = setTimeout(() => start(track,i+1,true), 280);
+    else stop();
+  };
+  function failed() {
+    if (audio !== player) return;
+    stop();
+    $("#error").textContent = "播放失败，请确认 WAV 与试听页在同一目录，或点击文件名保存后播放。";
+    $("#error").hidden = false;
+  }
+  audio.onerror = failed;
+  audio.play().then(tick, failed);
+}
+function button(parent, text, action) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.textContent = text;
+  b.onclick = action;
+  return parent.appendChild(b);
+}
+function render() {
+  const terms = search.value.trim().toLowerCase().split(/\s+/);
+  const list = data.filter(t => {
+    const keywords = [t.label,t.id,...t.tags].join(" ").toLowerCase();
+    return (category === "全部" || t.tags[0] === category) && terms.every(w => keywords.includes(w));
+  });
+  document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-pressed",String(category === b.textContent)));
+  $("#found").textContent = list.length
+    ? list.length + " 个事件 · " + count(list) + " 条声音　点击编号试听，点击名称轮听"
+    : "没有匹配的声音，请切换类别或调整搜索词。";
+  results.replaceChildren();
+  for (const t of list) {
+    const row = document.createElement("li");
+    row.className = "row";
+    const name = button(row, "", () => start(t,0,true));
+    name.className = "name";
+    name.setAttribute("aria-label","轮听" + t.label);
+    name.appendChild(document.createElement("small")).textContent = t.tags[0];
+    const label = name.appendChild(document.createElement("span"));
+    label.appendChild(document.createElement("b")).textContent = t.label;
+    label.appendChild(document.createElement("code")).textContent = t.id;
+    const box = row.appendChild(document.createElement("div"));
+    box.className = "variants";
+    t.clips.forEach(([filename,seconds],i) => {
+      const b = button(box, number(i), () => start(t,i));
+      b.id = t.id + "_" + i;
+      b.title = filename + " · " + seconds.toFixed(2) + " s";
+      b.setAttribute("aria-label",t.label + " 版本 " + number(i));
+      b.setAttribute("aria-pressed", String(selected === t && index === i));
+    });
+    results.appendChild(row);
+  }
+}
+play.onclick = () => player ? stop() : start(selected,index);
+cycle.onclick = () => queue ? stop() : start(selected,0,true);
+volume.oninput = () => { if (player) player.volume = +volume.value; };
+search.oninput = render;
+for (const tag of ["全部",...new Set(data.map(t => t.tags[0]))]) {
+  button($("nav"),tag,() => { category = tag; render(); });
+}
+render();
+show();
+</script>
+</body>
+</html>

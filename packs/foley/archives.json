@@ -1,0 +1,91 @@
+{
+  "foley-actions": {
+    "title": "100 CC0 SFX #2",
+    "author": "rubberduck",
+    "url": "https://opengameart.org/content/100-cc0-sfx-2",
+    "archive": "sfx_100_v2.zip",
+    "download": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+    "sha256": "0fc61b4494e2e893c0c015ced4877b3f689c7d84a48cb61daecd7ddb52db797b"
+  },
+  "foley-drop": {
+    "title": "75 CC0 breaking / falling / hit sfx",
+    "author": "rubberduck",
+    "url": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+    "archive": "sfx_breaking_and_falling.zip",
+    "download": "https://opengameart.org/sites/default/files/sfx_breaking_and_falling.zip",
+    "sha256": "e6ee04d91c5f4d30cfda1260d2c9d1faf96fda36319287215fbd07bcb1a80451"
+  },
+  "foley-grain": {
+    "title": "100 CC0 metal and wood SFX",
+    "author": "rubberduck",
+    "url": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "archive": "100-CC0-wood-metal-SFX.zip",
+    "download": "https://opengameart.org/sites/default/files/100-CC0-wood-metal-SFX.zip",
+    "sha256": "be6eba63b03409ac0c77787a956b1503a7c186403d04aef9725c52644a4b7878"
+  },
+  "foley-mine": {
+    "title": "Wood and Metal Sound Effects: Volume 2",
+    "author": "Ogrebane",
+    "url": "https://opengameart.org/content/wood-and-metal-sound-effects-volume-2",
+    "archive": "wood_and_metal_vol.2_0.zip",
+    "download": "https://opengameart.org/sites/default/files/wood_and_metal_vol.2_0.zip",
+    "sha256": "91fd8fdac3d4f900223b96595e48610a6f3934c05cfa2bf5a4c9030f43a6f985"
+  },
+  "foley-mud": {
+    "title": "25 CC0 mud sfx",
+    "author": "rubberduck",
+    "url": "https://opengameart.org/content/25-cc0-mud-sfx",
+    "archive": "25-CC0-mud-sfx.zip",
+    "download": "https://opengameart.org/sites/default/files/25-CC0-mud-sfx.zip",
+    "sha256": "3f3dccc202c0a010053e1775ec257d0038b69291fc10fc49e8488a9355d4cfdf"
+  },
+  "foley-steps": {
+    "title": "Different steps on wood, stone, leaves, gravel and mud",
+    "author": "TinyWorlds",
+    "url": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+    "archive": "[kdd]DifferentSteps_0.zip",
+    "download": "https://opengameart.org/sites/default/files/%5Bkdd%5DDifferentSteps_0.zip",
+    "sha256": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b"
+  },
+  "foley-water": {
+    "title": "40 CC0 water / splash / slime SFX",
+    "author": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "archive": "water-splash-slime-sfx.zip",
+    "download": "https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip",
+    "sha256": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba"
+  },
+  "foley-swish": {
+    "title": "Swishes Sound Pack",
+    "author": "artisticdude",
+    "url": "https://opengameart.org/content/swishes-sound-pack",
+    "archive": "swishes.zip",
+    "download": "https://opengameart.org/sites/default/files/swishes.zip",
+    "sha256": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693"
+  },
+  "foley-garb": {
+    "title": "Footsteps Leather, Cloth, Armor",
+    "author": "HaelDB",
+    "url": "https://opengameart.org/node/6197",
+    "archive": "footsteps.zip",
+    "download": "https://opengameart.org/sites/default/files/footsteps.zip",
+    "sha256": "94b5155d119d9378315c2b4457c00098d78a36f2a2c436d5145687d1d3bad257",
+    "license_evidence": "The creator lists CC0 and OGA-BY 3.0 as alternatives. CC0 selected under the OpenGameArt FAQ."
+  },
+  "foley-home": {
+    "title": "202 More Sound Effects",
+    "author": "OwlishMedia",
+    "url": "https://opengameart.org/content/202-more-sound-effects",
+    "archive": "MoreSounds.zip",
+    "download": "https://opengameart.org/sites/default/files/MoreSounds.zip",
+    "sha256": "9428c1437137d9ea06ba94e13da12488d4c57990a1c32d83db9e7707e69fb3af"
+  },
+  "foley-steps-outdoor": {
+    "title": "Essentials Series / Footsteps and Iceland Footsteps",
+    "author": "Nox_Sound_Design",
+    "url": "https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound",
+    "archive": "Essentials_Series_NOX_SOUND.zip",
+    "sha256": "0df9a98cc8d0499787cb3c29f3e278fdacd75ca3e94106828ea8b5c115ae8d3d",
+    "license_evidence": "CC0 specified by the author and in Essentials_Series_NOX_SOUND/Essentials_Series_README.pdf."
+  }
+}

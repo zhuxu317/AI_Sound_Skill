@@ -1,0 +1,237 @@
+{
+  "sources": {
+    "field-cc0": {
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "The Free Firearm Sound Library",
+      "author": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+      "url": "https://opengameart.org/node/21826",
+      "archive": "Prepared SFX Library.7z",
+      "sha256": "cc1ab5a99a0a365105c7c5dd783f4b0b1fe90938114d3ceec53856bfe005f7d6",
+      "changes": "Contiguous excerpts, edge fades, 48 kHz conversion, gain matching. Game pack downmixed to mono with 3 ms before the first clear onset. Source peaks can be clipped. No internal splices or added layers in these excerpts.",
+      "original_sha256": {
+        "C_28P.wav": "e0934c1d79192d2216db62fdf6ab57bf9d5d585267af367a1cfb21f0972a537d",
+        "C_31P.wav": "5c3261c3bdd7657fd07c141f1f683bef06c2e03da475f43f3943f755360a4994",
+        "C_34P.wav": "3e85827216dedba12e2685132fa5a656e44d55151ee4369678031e48f319ad4c",
+        "C_29P.wav": "d8731d4c9afce639964fbb5a529677e75c6eb316176aee405d6f634707360987",
+        "C_36P.wav": "503aa827bf24cdc24bd5de3cdcf13298d418f986a75acec719347a4545160ff9",
+        "C_27P.wav": "c61948fe17d7c0e4f4146dff52a70943686fe901da58d14bfe2f097e3a12d70f"
+      }
+    }
+  },
+  "events": {
+    "field_single": {
+      "label": "单声 · 短余响",
+      "group": "field",
+      "tags": [
+        "游戏枪声",
+        "实录",
+        "枪声",
+        "recording",
+        "shot",
+        "单声 · 短余响"
+      ],
+      "sources": [
+        "field-cc0"
+      ],
+      "originals": [
+        "C_28P.wav @ 0.596–2.066s, trim 584 leading frames at 48 kHz",
+        "C_28P.wav @ 3.242–4.712s, trim 594 leading frames at 48 kHz",
+        "C_28P.wav @ 6.005–7.475s, trim 609 leading frames at 48 kHz",
+        "C_28P.wav @ 9.141–10.611s, trim 586 leading frames at 48 kHz"
+      ],
+      "files": [
+        "field_single-01.wav",
+        "field_single-02.wav",
+        "field_single-03.wav",
+        "field_single-04.wav"
+      ],
+      "sha256": [
+        "23537ee2da1b268315089cc85d0190312a496e277f86a65dca48541db9a5c926",
+        "fea234c96064d012402b1d4d900b9d293837777512c3eb54c034617f01058a0b",
+        "c7987e529c88b2268950126b888f8b0c370d9a2577ab2b1128da71b387bee119",
+        "112a4971aab73967cd20c9239ef27aa7dc4d6505ec2d588ea16535051d624116"
+      ],
+      "gain": 0.78,
+      "pitch": 0,
+      "voices": 3,
+      "priority": 5,
+      "cooldown": 0.048
+    },
+    "field_ring": {
+      "label": "单声 · 长余响",
+      "group": "field",
+      "tags": [
+        "游戏枪声",
+        "实录",
+        "枪声",
+        "recording",
+        "shot",
+        "单声 · 长余响"
+      ],
+      "sources": [
+        "field-cc0"
+      ],
+      "originals": [
+        "C_31P.wav @ 0.341–2.701s, trim 7 leading frames at 48 kHz",
+        "C_31P.wav @ 4.404–6.764s, trim 22 leading frames at 48 kHz"
+      ],
+      "files": [
+        "field_ring-01.wav",
+        "field_ring-02.wav"
+      ],
+      "sha256": [
+        "fa43963f80cdf8b0b74106ab595169efa38309aa8e20fabdc981ccd6b0b75602",
+        "bb5ec8bc2c1f84b238917c6425f92d95e463408acec2abba47c65c857a2918b4"
+      ],
+      "gain": 0.78,
+      "pitch": 0,
+      "voices": 3,
+      "priority": 5,
+      "cooldown": 0.048
+    },
+    "field_short": {
+      "label": "连续短段 · 长余响",
+      "group": "field",
+      "tags": [
+        "游戏枪声",
+        "实录",
+        "枪声",
+        "recording",
+        "shot",
+        "连续短段 · 长余响"
+      ],
+      "sources": [
+        "field-cc0"
+      ],
+      "originals": [
+        "C_34P.wav @ 0.729–3.279s, trim 202 leading frames at 48 kHz",
+        "C_34P.wav @ 5.159–7.709s, trim 194 leading frames at 48 kHz",
+        "C_34P.wav @ 9.103–11.653s, trim 195 leading frames at 48 kHz",
+        "C_34P.wav @ 13.553–16.103s, trim 176 leading frames at 48 kHz",
+        "C_34P.wav @ 17.930–20.480s, trim 203 leading frames at 48 kHz",
+        "C_34P.wav @ 21.517–24.067s, trim 179 leading frames at 48 kHz"
+      ],
+      "files": [
+        "field_short-01.wav",
+        "field_short-02.wav",
+        "field_short-03.wav",
+        "field_short-04.wav",
+        "field_short-05.wav",
+        "field_short-06.wav"
+      ],
+      "sha256": [
+        "fa1bc3c3a9b47604c3e57f0bd5d4f4b74fe58d7205622a92a9e8c84e676d9e48",
+        "657b1bc8c2837aeaa61fdeb92471024c554a76c9000f8963891d8e19d98b27d8",
+        "2c242c10690c11ef3d85dd460a0dc785637d976f1e5d146f773b4ea818c6f90f",
+        "e613269f848bb568126ff29a64e7ea0ac31e281b3ee2d17f5b68483610524b81",
+        "45678ddeffff10edd1f9b1b5993a2bd13a3b6084bb09f61945058e90bad9ad5e",
+        "2657f0702abcdd5176cb0b14e1f7b236e6c75d29e9f573ba1acb012ac16aaa45"
+      ],
+      "gain": 0.78,
+      "pitch": 0,
+      "voices": 3,
+      "priority": 5,
+      "cooldown": 0.048
+    },
+    "field_close": {
+      "label": "连续短段 · 短余响",
+      "group": "field",
+      "tags": [
+        "游戏枪声",
+        "实录",
+        "枪声",
+        "recording",
+        "shot",
+        "连续短段 · 短余响"
+      ],
+      "sources": [
+        "field-cc0"
+      ],
+      "originals": [
+        "C_29P.wav @ 1.054–2.884s, trim 595 leading frames at 48 kHz",
+        "C_29P.wav @ 5.505–7.335s, trim 604 leading frames at 48 kHz"
+      ],
+      "files": [
+        "field_close-01.wav",
+        "field_close-02.wav"
+      ],
+      "sha256": [
+        "b58cd8335249229e4c5d55deae882be0553b2d347b3628abd006db5016b0a32f",
+        "e5816701e38b35c4ef7e9e7c4d93108ecef245dee0cccffeb47c49e39a4c30cb"
+      ],
+      "gain": 0.78,
+      "pitch": 0,
+      "voices": 3,
+      "priority": 5,
+      "cooldown": 0.048
+    },
+    "field_medium": {
+      "label": "连续中段",
+      "group": "field",
+      "tags": [
+        "游戏枪声",
+        "实录",
+        "枪声",
+        "recording",
+        "shot",
+        "连续中段"
+      ],
+      "sources": [
+        "field-cc0"
+      ],
+      "originals": [
+        "C_36P.wav @ 0.632–3.512s, trim 591 leading frames at 48 kHz",
+        "C_36P.wav @ 4.464–7.344s, trim 610 leading frames at 48 kHz",
+        "C_36P.wav @ 8.540–11.420s, trim 572 leading frames at 48 kHz"
+      ],
+      "files": [
+        "field_medium-01.wav",
+        "field_medium-02.wav",
+        "field_medium-03.wav"
+      ],
+      "sha256": [
+        "ad26e6c1634e8c3424025189f8f84feaf4ab9ca011b3ce83432bcd6f131d135c",
+        "d73410d48afc76b5e3c47fb052f02c18d8e5560799d7e3ce78c03da92c0a7793",
+        "74bde45e8d7fe826d7d28faf6320594ab4a5655d52d453481b80cbb707796935"
+      ],
+      "gain": 0.78,
+      "pitch": 0,
+      "voices": 3,
+      "priority": 5,
+      "cooldown": 0.048
+    },
+    "field_long": {
+      "label": "连续长段",
+      "group": "field",
+      "tags": [
+        "游戏枪声",
+        "实录",
+        "枪声",
+        "recording",
+        "shot",
+        "连续长段"
+      ],
+      "sources": [
+        "field-cc0"
+      ],
+      "originals": [
+        "C_27P.wav @ 0.254–2.764s, trim 595 leading frames at 48 kHz",
+        "C_27P.wav @ 5.729–8.239s, trim 602 leading frames at 48 kHz"
+      ],
+      "files": [
+        "field_long-01.wav",
+        "field_long-02.wav"
+      ],
+      "sha256": [
+        "3af8b46a5ad4365fc44df09c4f2e511dbc5ae288c56dd0ddc38b032932f73ff0",
+        "6b65a80fe3f7c1b300e499a7d12208b94d1f383c1f3e257f60b47714c98855b7"
+      ],
+      "gain": 0.78,
+      "pitch": 0,
+      "voices": 3,
+      "priority": 5,
+      "cooldown": 0.048
+    }
+  }
+}

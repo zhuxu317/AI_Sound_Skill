@@ -35,14 +35,15 @@ a{{display:inline-block;background:#252820;color:white;padding:12px 22px;border-
 
 
 def listening_pack():
-    """Three standalone demos with friendly names and local navigation."""
+    """Self-contained demos with friendly names, independent of the large packs."""
     names = {"library.html": "01 打开音效库.html", "listen.html": "02 三种音源对比.html",
-             "drop.html": "03 落球实验.html"}
+             "drop.html": "03 落球实验.html", "field.html": "04 连续实录对比.html"}
     out = ROOT / "dist/AI_Sound_Skill-listen.zip"
     out.parent.mkdir(exist_ok=True)
     with ZipFile(out, "w", ZIP_DEFLATED) as archive:
         for filename, title in names.items():
             page = (ROOT / "examples" / filename).read_text(encoding="utf-8")
+            page = page.replace('<a href="packs.html" id="extras">扩展素材库</a>', '')
             for src, dest in names.items():
                 page = page.replace(f'href="{src}"', f'href="{dest}"')
                 page = page.replace(f"'{src}'", f"'{dest}'")
@@ -61,4 +62,5 @@ if __name__ == "__main__":
     entry("examples/library.template.html", "library.html", "游戏音效库")
     entry("examples/lab.template.html", "listen.html", "三种音源对比")
     entry("examples/drop.template.html", "drop.html", "落球实验")
+    subprocess.run([sys.executable, str(ROOT / "tools/build_packs.py")], cwd=ROOT, check=True)
     listening_pack()

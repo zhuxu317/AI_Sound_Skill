@@ -2,6 +2,7 @@
 """Search, validate and package short local game sounds. Python 3.9+, no network."""
 import argparse
 import base64
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -14,7 +15,8 @@ SYNTH = ("shot", "metal", "swing", "step", "ui", "boom", "pickup", "water")
 TRIM = dict(shot=.99, metal=1.19, swing=.79, step=.93, ui=.87, pickup=.58, water=.36)
 GROUPS = {"steps": "脚步", "impact": "动作碰撞", "room": "场景互动", "loot": "物品拾取",
           "fantasy": "奇幻", "space": "科幻", "table": "桌游", "interface": "界面", "arcade": "街机",
-          "workshop": "铁匠铺"}
+          "workshop": "铁匠铺", "field": "连续实录", "foley": "动作拟音",
+          "motion": "机械生活", "arcana": "奇幻界面"}
 FIELDS = {"gain": (0, 1.5), "pitch": (0, .3), "voices": (1, 32),
           "cooldown": (0, 2), "priority": (0, 100)}
 MARK = "<!--SFX_BUNDLE-->"
@@ -154,15 +156,60 @@ def build(args):
         print(f"{out} · {out.stat().st_size:,} bytes")
 
 
+def pack_path(name, manifest, root=None):
+    if root is not None:
+        return root / name / manifest
+    local = ASSETS.parent / "optional" / name / manifest
+    project = ASSETS.parents[1] / "packs" / name / manifest
+    return local if local.is_file() else project
+
+
+def ambience(args):
+    path = pack_path('nature', 'ambience.json', args.root)
+    validate(path.is_file(), "Install the nature pack under optional/nature or pass --root <packs-dir>")
+    tracks = json.loads(path.read_text(encoding="utf-8"))["tracks"]
+    hits = []
+    for item in tracks:
+        info = f"{item['id']}  {item['label']}  {item['duration']} s  " + (
+            "loop" if item["loop"] else "once") + f"  ·  {item['author']}"
+        terms = (info + " " + " ".join(item.get("tags", []))).casefold()
+        if all(word.casefold() in terms for word in args.terms):
+            print(info)
+            hits.append(item)
+    validate(hits, "No matching ambience.")
+    if not args.out:
+        return
+    files = []
+    for item in hits:
+        file = (path.parent / item["file"]).resolve()
+        validate(file.is_relative_to(path.parent.resolve()) and file.suffix.lower() in
+                 {".mp3",".flac",".ogg",".wav",".m4a"}, "Invalid ambience path")
+        validate(sha256(file.read_bytes()).hexdigest() == item['sha256'], f"Changed file {file.name}")
+        files.append(file)
+    validate(len({p.name for p in files}) == len(files), "Duplicate file names")
+    args.out.mkdir(parents=True, exist_ok=True)
+    validate(not any(args.out.iterdir()), "Choose an empty destination")
+    for item, file in zip(hits, files):
+        (args.out / file.name).write_bytes(file.read_bytes())
+        item['file'] = file.name
+    (args.out / 'ambience.json').write_text(json.dumps({"tracks": hits},ensure_ascii=False,indent=2)
+                                              + "\n",encoding="utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="action", required=True)
     search = sub.add_parser("search", help="Search tags or list all events")
     search.add_argument("terms", nargs="*")
     search.add_argument("--groups", action="store_true", help="Summarize built-in categories")
+    amb = sub.add_parser("ambience", help="Search or export the separately installed long recordings")
+    amb.add_argument("terms", nargs="*")
+    amb.add_argument("--out", type=Path, help="Copy matched files and credits into an empty folder")
+    amb.add_argument("--root", type=Path, help="Folder containing nature/ambience.json")
     pack = sub.add_parser("build", help="Make a standalone JS bank, HTML or WAV folder")
     for command in (search, pack):
         command.add_argument("--pack", action="append", default=[], type=Path, help="Additional local pack.json")
+        command.add_argument("--extras", action="store_true", help="Include installed field, foley, motion and arcana packs")
     pack.add_argument("events", nargs="+", help="IDs, @groups, or all")
     pack.add_argument("--out", required=True, type=Path)
     pack.add_argument("--template", type=Path, help=f"HTML containing {MARK}")
@@ -171,6 +218,13 @@ def main():
     pack.add_argument("--variants", type=int, help="Maximum number of recorded takes per event")
     pack.add_argument("--force", action="store_true", help="Replace an existing JS or built HTML file")
     args = parser.parse_args()
+    if args.action == "ambience":
+        return ambience(args)
+    if args.extras:
+        for name in ("field", "foley", "motion", "arcana"):
+            p = pack_path(name, "pack.json")
+            if p.is_file() and p.resolve() not in [f.resolve() for f in args.pack]:
+                args.pack.append(p)
     if args.action == "search":
         sources, events, _ = read_pack(args.pack)
         if args.groups:

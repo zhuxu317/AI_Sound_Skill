@@ -1,0 +1,112 @@
+{
+  "motion-garage": {
+    "title": "68 Workshop Sounds",
+    "author": "bart",
+    "url": "https://opengameart.org/content/68-workshop-sounds",
+    "archive": "workshop.7z",
+    "archive_url": "https://opengameart.org/sites/default/files/workshop.7z",
+    "sha256": "79d7801041b5fbc8e181d9aaaa8dafb94b68bb51f325017e82fb37448e2fb1d3",
+    "license_evidence": "CC0 on the creator page. The author recorded these tools in a garage and welcomes credit.",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-15",
+    "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+  },
+  "motion-nox": {
+    "title": "Essentials Series / Vehicle - Essentials",
+    "author": "Nox_Sound_Design",
+    "url": "https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound",
+    "archive": "Essentials_Series_NOX_SOUND.zip",
+    "sha256": "0df9a98cc8d0499787cb3c29f3e278fdacd75ca3e94106828ea8b5c115ae8d3d",
+    "license_evidence": "Creator page and Essentials_Series_NOX_SOUND/Essentials_Series_README.pdf both state CC0 for the sounds.",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-15",
+    "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+  },
+  "motion-owl": {
+    "title": "202 More Sound Effects",
+    "author": "OwlishMedia",
+    "url": "https://opengameart.org/content/202-more-sound-effects",
+    "archive": "MoreSounds.zip",
+    "archive_url": "https://opengameart.org/sites/default/files/MoreSounds.zip",
+    "sha256": "9428c1437137d9ea06ba94e13da12488d4c57990a1c32d83db9e7707e69fb3af",
+    "license_evidence": "CC0 on the creator page. Recorded at home by the contributor.",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-15",
+    "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+  },
+  "motion-mechanical": {
+    "title": "Mechanical Sounds",
+    "author": "BMacZero (Brian MacIntosh)",
+    "url": "https://opengameart.org/content/mechanical-sounds",
+    "license_evidence": "CC0 on the creator page. The author also requests optional credit.",
+    "files": {
+      "clank1.wav": {
+        "url": "https://opengameart.org/sites/default/files/clank1.wav",
+        "sha256": "899a46a8423fa0ca349b3c70a07a422d1eaa3a58695ce6facfbae074dd70226f"
+      },
+      "lightclunk1.wav": {
+        "url": "https://opengameart.org/sites/default/files/lightclunk1.wav",
+        "sha256": "d5a2aa8764c02924f6ed6fbaad0c650ab2d57ec57a626cee9e6645f941dbc8fa"
+      },
+      "lightclunk2.wav": {
+        "url": "https://opengameart.org/sites/default/files/lightclunk2.wav",
+        "sha256": "987be837a5941ded9a81572c319b9bf8f57d9f89741a5781fc7104adc87d60f5"
+      },
+      "mechanical2.wav": {
+        "url": "https://opengameart.org/sites/default/files/mechanical2.wav",
+        "sha256": "27b4b6c3517c90d635295fca48fccd747950f869d680c871662f26038c3665ef"
+      },
+      "rattle1.wav": {
+        "url": "https://opengameart.org/sites/default/files/rattle1.wav",
+        "sha256": "65ae71cd800986e4e4c0c1a180221c0f240f6ffd9e306f8634c0335a5e3f039a"
+      },
+      "squeakyclick1.wav": {
+        "url": "https://opengameart.org/sites/default/files/squeakyclick1.wav",
+        "sha256": "27b9430c35123a6b2e662b4268adb2238c59fa02522b060756d47666c6b0ffe0"
+      },
+      "squeakyclick2.wav": {
+        "url": "https://opengameart.org/sites/default/files/squeakyclick2.wav",
+        "sha256": "33adab3bd231593b4d1a7d3735b869275550e469fa6656ff7f836d8c391e5f0e"
+      },
+      "typewriter.wav": {
+        "url": "https://opengameart.org/sites/default/files/typewriter.wav",
+        "sha256": "f62eade0c6b597f9faa00406ff74924d61f75ff770b906e45b90388b81907bd3"
+      }
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-15",
+    "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+  },
+  "motion-appliance": {
+    "title": "General Household Sound Effects",
+    "author": "bretbernhoft",
+    "url": "https://opengameart.org/content/general-household-sound-effects",
+    "license_evidence": "CC0 on the creator page. The author describes home recordings and explicitly permits commercial redistribution and modification.",
+    "files": {
+      "electriccanopener01.wav": {
+        "url": "https://opengameart.org/sites/default/files/electriccanopener01.wav",
+        "sha256": "aff63c1d9abed3b79931a966a103b202bb90e97910e6f94c963fb01370465e4f"
+      },
+      "kitchensink01.wav": {
+        "url": "https://opengameart.org/sites/default/files/kitchensink01.wav",
+        "sha256": "430cc057dee80315da844dc74beca88205d1ca30fa89902077db41cc23c63854"
+      },
+      "microwave01.wav": {
+        "url": "https://opengameart.org/sites/default/files/microwave01.wav",
+        "sha256": "cdacaa1db168aaec80cd5fd6baec44c93293e558c31ea669067dc3a7bf497841"
+      },
+      "vacuumcleaner01.wav": {
+        "url": "https://opengameart.org/sites/default/files/vacuumcleaner01.wav",
+        "sha256": "d024cb3839fe14bbb9cb5291ad21ee4d35c3175b1a2b22ffea8ee3351879201a"
+      }
+    },
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "checked": "2026-12-15",
+    "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+  }
+}

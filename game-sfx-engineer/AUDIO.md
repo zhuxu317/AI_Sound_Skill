@@ -4,9 +4,9 @@ The [MIT License](LICENSE) applies to the original software and documentation.
 The default audio bank has separate terms.
 
 - The individual WAV files in `assets/core`, `assets/kenney` and `assets/expansion` come from sources marked [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). Each pack.json records the authors, source links, edits and original filenames. See the [source guide](references/sources.md).
-- To the extent the project holds rights in its own edits, layers, arrangements and renders of the default bank, the project dedicates those contributions to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en). This includes audio embedded in the three core demos, compare.wav and tour.wav in the source repository. Each CC0 video excerpt in the research folder has its own source record. No original videos are bundled.
+- To the extent the project holds rights in its own edits, layers, arrangements and renders of the default bank, the project dedicates those contributions to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en). This includes audio embedded in the core demos, compare.wav and tour.wav in the source repository. Each CC0 video excerpt in the research folder has its own source record. No original videos are bundled.
 - Keep the MIT notice with copies or substantial portions of the software. Generated browser bundles include the notice and the selected sample credits. WAV exports include pack.json. Retaining the CC0 source information is helpful for future audits.
-- User-supplied files and optional packs retain their own terms. Check their permissions for individual audio redistribution and game use separately. No additional rights are granted over third-party material, trademarks or personal rights.
+- User-supplied files and optional packs retain their own terms. The field study uses the same CC0 source recordings as the core shot bank. Its audio edits and mixes use CC0 1.0. Check their permissions for individual audio redistribution and game use separately. No additional rights are granted over third-party material, trademarks or personal rights.
 
 ## 音频授权
 

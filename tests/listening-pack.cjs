@@ -1,4 +1,4 @@
-// Run after tools/build_examples.py. Test the exact three-page download, offline.
+// Run after tools/build_examples.py. Test the listening ZIP offline.
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
@@ -13,7 +13,7 @@ const {execFileSync}=require('node:child_process');
     const zip=path.resolve(__dirname,'../dist/AI_Sound_Skill-listen.zip');
     execFileSync('python3',['-m','zipfile','-e',zip,temp]);
     const files=fs.readdirSync(temp).sort();
-    assert.deepEqual(files,['01 打开音效库.html','02 三种音源对比.html','03 落球实验.html']);
+    assert.deepEqual(files,['01 打开音效库.html','02 三种音源对比.html','03 落球实验.html','04 连续实录对比.html']);
     const urls=files.map(name=>pathToFileURL(path.join(temp,name)).href);
     const page=await browser.newPage({offline:true,isMobile:true,hasTouch:true,viewport:{width:390,height:844}});
     page.setDefaultTimeout(8000);
@@ -42,6 +42,13 @@ const {execFileSync}=require('node:child_process');
     await page.getByText('返回音效库',{exact:true}).tap();
     await page.waitForURL(urls[0]);
     assert.equal(await page.locator('#scenes button').count(),5);
+    assert.equal(await page.locator('#extras').count(),0);
+    await page.getByText('连续实录对比',{exact:true}).tap();
+    await page.waitForURL(urls[3]);
+    await page.tap('#hold');
+    await page.waitForFunction(()=>control?.state==='tail');
+    await page.getByText('返回音效库',{exact:true}).tap();
+    await page.waitForURL(urls[0]);
     assert.deepEqual(errors,[]);
     console.log('Offline ZIP passed: touch playback, variant 03 download, navigation and return.');
   }finally{

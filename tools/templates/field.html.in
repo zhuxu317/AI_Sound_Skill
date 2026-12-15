@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<!--
+__CODE_LICENSE__
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>连续实录对比 · SFX LAB</title>
+<style>
+:root{--ink:#232a22;--dim:#636c60;--line:#dfe2da;--accent:#ff8a55;--rust:#a33510;--paper:#f5f5f0}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,"PingFang SC",sans-serif;margin:0}
+main{width:min(93%,970px);margin:4vh auto}
+header,.bar,.row,.controls,.head,footer,label{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+mark{background:none;color:var(--rust);font:700 13px ui-monospace,monospace;letter-spacing:.11em}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,4vw,38px)}h2{font-size:19px}h3{font-size:16px}
+p,footer,summary{font-size:14px;color:var(--dim)}
+a{color:inherit;text-underline-offset:4px}
+button,.save{font:600 14px system-ui,sans-serif;color:var(--ink);background:white;border:1px solid var(--line);border-radius:10px;min-height:44px;text-decoration:none;padding:11px 15px;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible{outline:3px solid #1685d4;outline-offset:3px}
+button:hover,.save:hover{border-color:var(--accent)}
+button.active,.primary{background:var(--accent);border-color:transparent}
+section{background:white;border:1px solid var(--line);border-radius:17px;padding:20px 23px;margin:15px 0}
+#interactive{background:var(--ink);color:white}
+#interactive p{color:#cbd5c6;margin:4px 0 12px}
+#hold{font-size:17px;min-width:185px;min-height:57px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#hold.active{background:#ffb58e}
+#phase{color:#ffc6aa;font-size:14px}
+#dynamicWave{height:56px;width:100%;margin-top:13px}
+.controls{justify-content:flex-start}
+.bar{position:sticky;top:0;z-index:2;background:var(--paper);padding:10px 0}
+#stop{background:var(--ink);color:white}
+#status{font-size:14px;color:var(--rust);flex:1}
+label{font-size:14px;gap:7px}input{width:100px;accent-color:var(--rust)}
+.row{display:grid;grid-template-columns:76px 1fr 1fr;border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.take{display:flex;align-items:center;gap:6px;min-width:0}
+.take button{display:flex;gap:10px;align-items:center;min-width:0;flex:1;font-size:14px}
+.take button span{flex:none}
+.take canvas{width:100%;min-width:0;flex:1;height:32px}
+.save{padding-inline:11px;font-size:13px}
+summary{cursor:pointer}details{margin:15px 0}
+footer{font-size:13px}
+#guide{font-size:13px;margin-top:12px}
+@media(max-width:640px){
+section{padding:15px;margin:10px 0}
+.row{grid-template-columns:1fr;gap:7px;margin-top:10px;padding-top:10px}
+.take button{padding:8px 10px}
+.bar{gap:7px}label{gap:4px;font-size:12px}input{width:68px}#stop{padding:9px}
+#hold{width:100%}#status{font-size:12px}#phase{font-size:13px}h2{font-size:17px}
+.head{gap:8px}#sequence{width:100%}
+}
+</style>
+<main>
+<header><div><mark>SFX LAB　/　录音实验</mark><h1>游戏枪声 · 连续实录对比</h1><p>建议调低音量。先听 A、B 的差别，再试着按住和松开。</p></div><a href="library.html">返回音效库</a></header>
+<div class="bar"><span id="status" role="status">已就绪</span>
+<label>音量<input id="level" type="range" min="0" max="100" value="33"></label>
+<button id="stop">■ 停止</button></div>
+<section>
+ <div class="head"><div><h2>重复一条单声，还是保留连续录音？</h2><p>A 重复同一个录音，B 取自原文件中的完整片段。</p></div><button class="primary" id="sequence">▶ 依次对比 · 18 秒</button></div>
+ <div id="cases"></div>
+ <p id="guide">每组先 A 后 B，按相近节奏与相同综合响度比较。留意中间的纹理、背景声和最后的余响。</p>
+</section>
+<section id="interactive">
+ <h2>自由控制时长</h2><p>短按、长按或按住空格键，松开后听尾音。这里会循环拼接两段实录。</p>
+ <div class="controls"><button id="hold" class="primary">按住试听</button><button id="one">▶ 单声参考</button><span id="phase">等待按下</span></div>
+ <canvas id="dynamicWave" width="1130" height="86" aria-hidden="true"></canvas>
+</section>
+<details><summary>录音出处与处理说明</summary>
+<p>来源为 Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney 发布的 <a href="https://opengameart.org/node/21826" target="_blank" rel="noopener">The Free Firearm Sound Library</a>。原授权为 <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>。B 段保留原文件内的连续声音，只做截取、重采样、淡入淡出和增益调整。部分原始峰值已削平。A 与 B 来自不同录音，录音条件也可能影响音色。</p>
+<div id="notes"></div>
+</details>
+<footer><span>48 kHz · 立体声 · 离线试听</span><a id="reel" download="continuous-ab.wav">下载整段 WAV</a></footer>
+</main>
+<script type="application/json" id="bank">__BANK__</script>
+<script>
+const $=id=>document.getElementById(id);
+const {cases,clips,timing}=JSON.parse($('bank').textContent);
+const blobs={},waves={},buffers=new Map(),active=new Set(),buttons=[];
+let ctx,bus,token=0,hold=null,frame,seqFrame;
+function create(parent,tag,text,cls=''){
+ const n=document.createElement(tag);n.className=cls;n.textContent=text;parent.append(n);return n;
+}
+function point(key){
+ if(!blobs[key]){
+   const bytes=Uint8Array.from(atob(clips[key]),c=>c.charCodeAt(0));
+   blobs[key]=new Blob([bytes],{type:'audio/wav'});
+   waves[key]=new Int16Array(bytes.buffer,44);
+ }
+ return blobs[key];
+}
+function link(a,key){a.href=URL.createObjectURL(point(key));a.download=key}
+function draw(canvas,key,dark=false){
+ point(key);const data=waves[key],g=canvas.getContext('2d');
+ const w=canvas.width,h=canvas.height;
+ g.fillStyle=dark?'#fc9e69':'#466350';
+ for(let i=0;i<w;i+=5){
+   let v=0;
+   for(let k=Math.floor(i*data.length/w);k<Math.floor((i+5)*data.length/w);k++)v=Math.max(v,Math.abs(data[k]));
+   const height=Math.max(3,Math.pow(v/32768,.45)*h);
+   g.fillRect(i,(h-height)/2,3,height);
+ }
+}
+function unlock(){
+ if(!ctx){
+  ctx=new (window.AudioContext||window.webkitAudioContext)();bus=ctx.createGain();
+  bus.gain.value=$('level').value/100;bus.connect(ctx.destination);
+ }
+ return ctx.resume();
+}
+function audio(key){
+ if(!buffers.has(key))buffers.set(key,point(key).arrayBuffer().then(v=>ctx.decodeAudioData(v)));
+ return buffers.get(key);
+}
+function source(buffer){
+ const node=ctx.createBufferSource();node.buffer=buffer;
+ const gain=ctx.createGain();node.connect(gain).connect(bus);
+ const sound={node,gain};active.add(sound);
+ node.addEventListener('ended',()=>{active.delete(sound);node.disconnect();gain.disconnect()});
+ return sound;
+}
+function idle(){
+ buttons.forEach(b=>b.classList.remove('active'));
+ $('hold').textContent='按住试听';$('phase').textContent='等待按下';
+}
+function stop(){
+ ++token;hold=null;pressed=null;control?.stop();control=null;cancelAnimationFrame(frame);cancelAnimationFrame(seqFrame);
+ for(const {node,gain} of active){
+  gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setTargetAtTime(0,ctx.currentTime,.004);
+  node.stop(ctx.currentTime+.025);
+ }
+ idle();$('status').textContent='已停止';
+}
+function failed(id){if(id===token){stop();$('status').textContent='播放未成功，可下载 WAV 试听'}}
+async function play(key,label,button){
+ stop();const id=token;
+ try{
+  await unlock();
+  const buffer=await audio(key);
+  if(id!==token)return;
+  const {node}=source(buffer);button.classList.add('active');
+  $('status').textContent=label;
+  node.onended=()=>{if(id!==token)return;cancelAnimationFrame(seqFrame);idle();$('status').textContent='播放结束'};
+  const start=ctx.currentTime;node.start(start);
+  if(key==='continuous-ab.wav'){
+   const show=()=>{
+    if(id!==token)return;
+    const index=Math.floor((ctx.currentTime-start)/3);
+    for(let k=0;k<6;k++)buttons[k].classList.toggle('active',index===k);
+    if(index<6)$('status').textContent=buttons[index].title;
+    seqFrame=requestAnimationFrame(show);
+   };show();
+  }
+ }catch{failed(id)}
+}
+cases.forEach(c=>{
+ const row=create($('cases'),'div','','row');create(row,'h3',c.title);
+ for(const k of ['A','B']){
+  const key=c[k].file,box=create(row,'div','','take');
+  const b=create(box,'button',''),name=k==='A'?'A 单声重复':'B 连续实录';
+  b.title=c.title+' · '+name;
+  create(b,'span','▶ '+name);
+  const canvas=create(b,'canvas','');canvas.width=390;canvas.height=68;draw(canvas,key);
+  const a=create(box,'a','↓ WAV','save');a.setAttribute('aria-label','下载 '+b.title);link(a,key);
+  buttons.push(b);b.onclick=()=>play(key,b.title,b);
+ }
+ create($('notes'),'p',c.title+'　A '+c.control+'　B '+c.excerpt+'　'+c.B.lufs+' LUFS');
+});
+link($('reel'),'continuous-ab.wav');
+buttons.push($('sequence'),$('one'),$('hold'));
+$('sequence').onclick=()=>play('continuous-ab.wav','整段对比',$('sequence'));
+$('one').onclick=()=>play('single.wav','单声实录',$('one'));
+$('level').oninput=()=>{if(bus)bus.gain.gain.setTargetAtTime($('level').value/100,ctx.currentTime,.01)};
+$('stop').onclick=stop;
+draw($('dynamicWave'),'dynamic.wav',true);
+__HOLD_CODE__
+let control,pressed;
+async function begin(input){
+ if(pressed)return;
+ stop();pressed=input;
+ const id=token;
+ const slot=hold={released:false};
+ $('hold').classList.add('active');$('hold').textContent='松开听余响';
+ $('status').textContent='动态拼接';
+ try{
+  await unlock();
+  const buffer=await audio('dynamic.wav');
+  if(id!==token)return;
+  control=GameAudioHold.start(ctx,buffer,timing,bus,()=>{
+    if(id!==token)return;
+    control=null;hold=null;cancelAnimationFrame(frame);idle();$('status').textContent='播放结束';
+  });
+  function tick(){
+   if(id!==token||!control)return;
+   const elapsed=ctx.currentTime-control.startTime;
+   $('phase').textContent=slot.released?'自然收尾':(elapsed<timing.loopEnd?'原声起段':'循环延续')+' · '+elapsed.toFixed(1)+' 秒';
+   frame=requestAnimationFrame(tick);
+  }
+  tick();
+  if(slot.released)control.release();
+ }catch{pressed=null;failed(id)}
+}
+function release(input){
+ if(pressed!==input)return;
+ pressed=null;
+ if(!hold)return;
+ hold.released=true;
+ $('hold').textContent='按住试听';$('hold').classList.remove('active');
+ control?.release();
+}
+const pad=$('hold');
+pad.onpointerdown=e=>{
+ if(e.button!==0 || !e.isPrimary)return;
+ pad.setPointerCapture(e.pointerId);begin(e.pointerId);
+};
+pad.onpointerup=pad.onpointercancel=pad.onlostpointercapture=e=>release(e.pointerId);
+pad.oncontextmenu=e=>e.preventDefault();
+document.addEventListener('keydown',e=>{
+ if(e.code==='Escape')stop();
+ if((e.code==='Space'||(e.key==='Enter'&&e.target===pad))&&(e.target===pad||e.target===document.body)){
+  e.preventDefault();if(!e.repeat)begin('key');
+ }
+});
+document.addEventListener('keyup',e=>{if(e.code==='Space'||e.key==='Enter')release('key')});
+window.addEventListener('blur',stop);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+</script>
+</html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>扩展素材库 · SFX LAB</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f5f0;--ink:#222821;--orange:#ff8852;--line:#dfe2d9;--dim:#5d6659;--rust:#9a350f}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,"PingFang SC",sans-serif}
+main{width:min(94%,1024px);margin:4vh auto}
+a{color:inherit;text-underline-offset:4px}
+header,.spread,.line,.tools,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.spread,footer{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,39px)}h2{font-size:16px}
+mark{background:none;color:var(--rust);font:700 13px monospace;letter-spacing:.13em}
+p,footer,small{font-size:13px;color:var(--dim)}
+button,input,select,.save{color:inherit;font:550 14px system-ui,sans-serif;background:white;padding:10px 13px;border:1px solid var(--line);border-radius:9px;min-height:43px}
+button,.save,select{cursor:pointer;touch-action:manipulation;text-decoration:none;white-space:nowrap}
+button:hover,.save:hover{border-color:var(--orange)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #0f87d3;outline-offset:2px}
+#player{position:sticky;top:4px;background:var(--ink);color:white;padding:14px 19px;border-radius:15px;margin:20px 0 16px;z-index:2}
+audio{display:block;width:100%;height:40px;margin-top:12px;border-radius:30px}
+#player button{background:#373e34;border-color:#5a6257;font-size:13px;min-height:34px;padding:7px 12px}
+#player button[aria-pressed=true]{background:var(--orange);border-color:transparent;color:var(--ink)}
+#now{font-size:15px;color:#ffd6bc}
+nav{gap:6px;margin-top:12px}
+nav button{border-radius:22px;font-size:13px}
+nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:transparent}
+input{flex:1;font-size:16px;font-weight:400;min-width:130px}
+#count{margin:16px 2px 10px}
+article{margin:8px 0;background:white;border:1px solid var(--line);border-radius:13px;padding:14px 16px;scroll-margin-top:160px}
+article.active{border-color:var(--orange);box-shadow:0 0 0 1px var(--orange)}
+.try{background:var(--orange);border-color:transparent;font-weight:650;min-width:78px}
+.active .try{background:var(--ink);color:white}
+.save{background:var(--paper)}
+details{overflow-wrap:anywhere;color:var(--dim);font-size:13px;margin-top:8px}
+summary{cursor:pointer;width:fit-content}
+details a{margin-right:12px}
+.tools{gap:6px}
+select{max-width:165px}
+#empty{text-align:center;padding:20px}
+footer{margin:20px 0}
+@media(max-width:660px){
+header{gap:8px}#player{padding:12px;margin:12px 0}
+#player .spread{gap:4px}
+#now{font-size:13px}#player button{font-size:12px;padding:6px 9px}
+article{padding:12px;scroll-margin-top:178px}
+.tools{width:100%}.tools .save{margin-left:auto}
+button,input,select,.save{padding:9px 8px}
+.tools button,.tools select,.tools .save{font-size:13px}
+.tools select{max-width:110px}.try{min-width:65px}
+nav button{padding:7px 10px;min-height:38px}
+}
+</style>
+<main>
+<header>
+<div><mark>SFX LAB　/　CC0</mark><h1 id="heading">扩展素材库</h1><p>点「试听」播放，切换版本比较。长录音可拖动进度条。</p></div>
+<div class="line" id="links"><a href="field.html">连续实录对比</a><a href="library.html">返回核心库</a></div>
+</header>
+<section id="player">
+<div class="spread"><strong id="now" role="status">选一条声音开始试听</strong>
+<div class="line"><button id="loop" aria-pressed="false">循环关</button><button id="stop">■ 停止</button></div></div>
+<audio controls preload="none"></audio>
+</section>
+<div class="line"><input id="query" type="search" placeholder="搜索名称、用途、作者…" aria-label="搜索声音"><button id="random">随机试听</button></div>
+<nav id="groups" aria-label="主题"></nav><p id="count"></p>
+<div id="empty" hidden><p>没有找到匹配项</p><button id="clear">清空筛选</button></div>
+<div id="list"></div>
+<footer><span>声音保存在本地文件夹，移动或分享时请保留完整目录。</span><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 ↗</a></footer>
+</main>
+<script id="data" type="application/json">__PACKS_JSON__</script>
+<script>
+const $=id=>document.getElementById(id),voice=document.querySelector('audio');
+const {rows,groups,standalone}=JSON.parse($('data').textContent);
+const elements=[];
+const add=(parent,tag,text,cls='')=>{
+ const el=document.createElement(tag);el.className=cls;el.textContent=text;parent.appendChild(el);return el;
+};
+let current=null,group='',revision=0;
+const secs=s=>s<1?Math.round(s*1000)+' ms':Number(s).toFixed(2)+' 秒';
+if(standalone){
+ if(groups.field)$('links').lastElementChild.remove();else $('links').remove();
+ $('heading').textContent=Object.values(groups)[0];
+}
+function loop(flag){
+ voice.loop=flag;$('loop').textContent=flag?'循环开':'循环关';$('loop').setAttribute('aria-pressed',String(flag));
+}
+$('loop').onclick=()=>loop(!voice.loop);
+function update(){
+ if(!current)return;
+ const playing=!voice.paused&&!voice.ended;
+ current.row.classList.toggle('active',playing);
+ current.button.textContent=playing?'■ 停止':'▶ 试听';
+ $('now').textContent=(playing?'播放中　':voice.ended?'已播完　':'已暂停　')+current.title;
+}
+function stop(){
+ ++revision;
+ if(current){current.row.classList.remove('active');current.button.textContent='▶ 试听'}
+ current=null;voice.pause();voice.removeAttribute('src');voice.load();loop(false);
+ $('now').textContent='已停止';
+}
+$('stop').onclick=stop;
+voice.volume=.36;
+for(const name of ['playing','ended','pause'])voice.addEventListener(name,update);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')stop()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)voice.pause()});
+for(const sound of rows){
+ const row=add($('list'),'article','');row.dataset.id=sound.id;
+ const top=add(row,'div','','spread'),label=add(top,'div','');
+ add(label,'h2',sound.label);const meta=add(label,'p','');
+ const tools=add(top,'div','','tools'),button=add(tools,'button','▶ 试听','try');
+ button.setAttribute('aria-label','试听 '+sound.label);
+ const select=add(tools,'select','');select.setAttribute('aria-label',sound.label+' 的版本');
+ sound.files.forEach((file,i)=>add(select,'option','版本 '+(i+1)+' / '+sound.files.length));
+ select.hidden=sound.files.length<2;
+ const save=add(tools,'a','↓ 下载','save');
+ const details=add(row,'details','');add(details,'summary','录音出处 · '+sound.id);
+ for(const c of sound.credits){const a=add(details,'a',c.author+' ↗');a.href=c.href;a.target='_blank';a.rel='noopener'}
+ const note=add(details,'p','');
+ const item={row,button,select,sound,play,keys:[sound.id,sound.label,groups[sound.group],...sound.tags,...sound.credits.map(c=>c.author)].join(' ').toLowerCase()};
+ function choose(){
+   const index=select.selectedIndex,file=sound.files[index];
+   item.title=sound.label+(select.hidden?'':' · '+(index+1));
+   item.loop=file.loop;
+   save.href=(standalone?'':'../packs/'+sound.group+'/')+file.file.split('/').map(encodeURIComponent).join('/');
+   const filename=file.file.split('/').pop(),ext=filename.split('.').pop().toUpperCase();
+   if(location.protocol==='file:'){
+     // file: URLs can be opaque origins. Browsers can ignore download and navigate away.
+     save.textContent='原 '+ext+' ↗';save.target='_blank';save.rel='noopener';
+     save.title='在新标签页打开原文件，可用浏览器的“另存为”保存';
+   }else{
+     save.download=filename;save.textContent='↓ '+ext;
+   }
+   meta.textContent=[groups[sound.group],secs(file.duration),file.loop?'循环片段':'单次播放'].join('　·　');
+   note.textContent=filename+'　·　'+(typeof file.original==='string'?file.original:JSON.stringify(file.original));
+ }
+ async function play(){
+   stop();current=item;const ticket=revision;
+   voice.src=save.href;loop(item.loop);
+   try{await voice.play()}catch(e){
+      if(ticket===revision)$('now').textContent='未能播放，请检查解压目录或下载音频';
+   }
+ }
+ button.onclick=()=>current===item&&!voice.paused?stop():play();
+ select.onchange=()=>{choose();play()};
+ choose();elements.push(item);
+}
+function filter(){
+ const terms=$('query').value.trim().toLowerCase().split(/\s+/);
+ const shown=elements.filter(item=>{
+   item.row.hidden=!!((group&&group!==item.sound.group)||terms.some(x=>!item.keys.includes(x)));
+   return !item.row.hidden;
+ });
+ $('count').textContent=shown.length+' 个条目　/　'+shown.reduce((n,x)=>n+x.sound.files.length,0)+' 条音频';
+ $('empty').hidden=!!shown.length;$('random').disabled=!shown.length;
+ if(current?.row.hidden)stop();
+}
+$('query').oninput=filter;
+for(const [id,label] of Object.entries({'':'全部',...groups})){
+ const b=add($('groups'),'button',label);b.dataset.group=id;b.setAttribute('aria-pressed',String(!id));
+ b.onclick=()=>{group=id;for(const x of $('groups').children)x.setAttribute('aria-pressed',String(x===b));filter()};
+}
+$('clear').onclick=()=>{$('query').value='';$('groups').firstElementChild.click()};
+$('random').onclick=()=>{
+ const items=elements.filter(e=>!e.row.hidden);
+ const x=items[Math.floor(Math.random()*items.length)];
+ x.select.selectedIndex=Math.floor(Math.random()*x.sound.files.length);x.select.onchange();
+ x.row.scrollIntoView({block:'nearest'});
+};
+filter();
+</script></html>

@@ -1,0 +1,2527 @@
+{
+  "sources": {
+    "arcana-runic-01": {
+      "title": "Magic Spell SFX",
+      "author": "JaggedStone",
+      "url": "https://opengameart.org/content/magic-spell-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "magical_1_0.ogg",
+      "sha256": "119f9061a566c72c1c58444b03f8685b833079ef268dda02fe742eb34d3bc68f",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/magical_1_0.ogg",
+      "bytes": 59071,
+      "checked": "2026-12-15",
+      "published": "2014-10-17"
+    },
+    "arcana-runic-03": {
+      "title": "Magic Spell SFX",
+      "author": "JaggedStone",
+      "url": "https://opengameart.org/content/magic-spell-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "magical_3.ogg",
+      "sha256": "9fac648a1de869cf9ca2f4b3f1cd47f1766a3ee9d2fdec45831234401d7b2392",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/magical_3.ogg",
+      "bytes": 38266,
+      "checked": "2026-12-15",
+      "published": "2014-10-17"
+    },
+    "arcana-runic-02": {
+      "title": "Magic Spell SFX",
+      "author": "JaggedStone",
+      "url": "https://opengameart.org/content/magic-spell-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "magical_2.ogg",
+      "sha256": "84a70f63f3f21e5ba4a48285b760a663d422ad3feddba2f3cbadd94b76cdc52e",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/magical_2.ogg",
+      "bytes": 39689,
+      "checked": "2026-12-15",
+      "published": "2014-10-17"
+    },
+    "arcana-runic-04": {
+      "title": "Magic Spell SFX",
+      "author": "JaggedStone",
+      "url": "https://opengameart.org/content/magic-spell-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "magical_4.ogg",
+      "sha256": "b7862d109b4013dfb2a389a10f8917203beb0efc458444bc5a1b8ada605cc118",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/magical_4.ogg",
+      "bytes": 79091,
+      "checked": "2026-12-15",
+      "published": "2014-10-17"
+    },
+    "arcana-runic-05": {
+      "title": "Magic Spell SFX",
+      "author": "JaggedStone",
+      "url": "https://opengameart.org/content/magic-spell-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "magical_5.ogg",
+      "sha256": "69aaaaed729cacb518005a5d24074196db3c5fffc0ed2cd01ad864fbed4a62be",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/magical_5.ogg",
+      "bytes": 37790,
+      "checked": "2026-12-15",
+      "published": "2014-10-17"
+    },
+    "arcana-runic-06": {
+      "title": "Magic Spell SFX",
+      "author": "JaggedStone",
+      "url": "https://opengameart.org/content/magic-spell-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "magical_6_0.ogg",
+      "sha256": "0a18ee3460cf3fd79c3771bbf94c20c26d34b65ab60d0b0e15694ffcad815955",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/magical_6_0.ogg",
+      "bytes": 37434,
+      "checked": "2026-12-15",
+      "published": "2014-10-17"
+    },
+    "arcana-runic-07": {
+      "title": "Magic Spell SFX",
+      "author": "JaggedStone",
+      "url": "https://opengameart.org/content/magic-spell-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "magical_7_0.ogg",
+      "sha256": "2817da4f5df69ff993baffd6594a2f2a069f85ee2a02019f97db2246e350a76b",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/magical_7_0.ogg",
+      "bytes": 76383,
+      "checked": "2026-12-15",
+      "published": "2014-10-17"
+    },
+    "arcana-cure": {
+      "title": "Cure Magic",
+      "author": "Someoneman",
+      "url": "https://opengameart.org/content/cure-magic",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "curemagic.zip",
+      "sha256": "5a0d60a13444d719d05bb496aceac3d749a925259297f1828a51563ee2e465d8",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/curemagic.zip",
+      "bytes": 1611435,
+      "checked": "2026-12-15",
+      "published": "2023-02-12"
+    },
+    "arcana-harp": {
+      "title": "Magic Words + Healing Sound Effect",
+      "author": "Spring Spring",
+      "url": "https://opengameart.org/content/magic-words-healing-sound-effect",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "health_restore.wav",
+      "sha256": "c254c71a4e09af6cfe0825f16ac466c745e694cbaf30487f0a1ec7186598f3dd",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/health_restore.wav",
+      "bytes": 1167294,
+      "checked": "2026-12-15",
+      "published": "2023-04-17",
+      "credit": "Spring Spring / Spring Enterprises · https://spring-enterprises.neocities.org"
+    },
+    "arcana-drum": {
+      "title": "Mystery Sting",
+      "author": "railkill",
+      "url": "https://opengameart.org/content/mystery-sting",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "mystery_sting.ogg",
+      "sha256": "419d40045111692f6fab58e1dbbe23c5ecdd661f44af16ab04473b3c843c0497",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/mystery_sting.ogg",
+      "bytes": 27215,
+      "checked": "2026-12-15",
+      "published": "2024-08-31"
+    },
+    "arcana-dark": {
+      "title": "3 dark magic spells",
+      "author": "qubodup",
+      "url": "https://opengameart.org/content/3-dark-magic-spells",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "dark_magic.7z",
+      "sha256": "9527c2a952763a554ae79aaccd5a696eafe8be5df5eb7e79fd61ddcc406e2450",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/dark_magic.7z",
+      "bytes": 823588,
+      "checked": "2026-12-15",
+      "published": "2009-10-04"
+    },
+    "arcana-rpg": {
+      "title": "RPG Sound Pack",
+      "author": "artisticdude",
+      "url": "https://opengameart.org/content/rpg-sound-pack",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "rpg_sound_pack.zip",
+      "sha256": "f80754a9c04854e30c9da89d0186540ad097309d98b41387b6e83029e2601421",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "bytes": 12465564,
+      "checked": "2026-12-15",
+      "published": "2011-05-19"
+    },
+    "arcana-sand": {
+      "title": "Sand spell",
+      "author": "qubodup",
+      "url": "https://opengameart.org/content/sand-spell",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "sand-spell.flac",
+      "sha256": "8fc234df81c43469f8f9183391d74eccb89a6b2298e69aba9c754c8494ef48ab",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/sand-spell.flac",
+      "bytes": 402912,
+      "checked": "2026-12-15",
+      "published": "2009-12-14"
+    },
+    "arcana-moan": {
+      "title": "Ghost Monster Voice Moaning & Growling",
+      "author": "qubodup",
+      "url": "https://opengameart.org/content/ghost-monster-voice-moaning-growling",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "qubodup-GhostMoans.zip",
+      "sha256": "25962d146f4634a93efa7fbfe9cde63f4182189ced6105b4f92f23c65d8c2a43",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/qubodup-GhostMoans.zip",
+      "bytes": 4008849,
+      "checked": "2026-12-15",
+      "published": "2012-10-10"
+    },
+    "arcana-lich": {
+      "title": "Ghost Voice Pack",
+      "author": "Sorth",
+      "url": "https://opengameart.org/node/166918",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "ghost_and_lich_voice_pack.zip",
+      "sha256": "8c897226335f93fd2c06791294c87db8dd3ae0fec42c5794ddc84bff7c6dd25f",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/ghost_and_lich_voice_pack.zip",
+      "bytes": 5311030,
+      "checked": "2026-12-15",
+      "published": "2024-09-02",
+      "note": "Sorth confirmed the voice is their own on 2024-11-17 in the comments. Nonverbal takes only."
+    },
+    "arcana-ghost": {
+      "title": "Ghost",
+      "author": "Ogrebane",
+      "url": "https://opengameart.org/content/ghost",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "ghost.wav",
+      "sha256": "d3d2db1f5cf0d00017c9415099bedd6cca878ef8782a751460d07ed14c2ab9d6",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/ghost.wav",
+      "bytes": 861816,
+      "checked": "2026-12-15",
+      "published": "2010-12-17"
+    },
+    "arcana-shrill": {
+      "title": "Scary High-pitched Ghost",
+      "author": "Fupi",
+      "url": "https://opengameart.org/content/scary-high-pitched-ghost",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "scaryhighpitchedghost.wav",
+      "sha256": "d905f137e92b76cdf8e8dce9847aa765e89875ef5ca826afa9c2e6f1cd3cde3d",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16. Explicit excerpts in originals use source seconds before trimming.",
+      "download_url": "https://opengameart.org/sites/default/files/scaryhighpitchedghost.wav",
+      "bytes": 4014162,
+      "checked": "2026-12-15",
+      "published": "2020-06-07"
+    },
+    "arcana-stings-02": {
+      "title": "String and piano horror stings",
+      "author": "congusbongus",
+      "url": "https://opengameart.org/content/string-and-piano-horror-stings",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "piano_sting.mp3",
+      "sha256": "879039ce707b5700f91d279800bb5c6965199d8b539656dc6e82aeebdc59dfe9",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16. Explicit excerpts in originals use source seconds before trimming.",
+      "download_url": "https://opengameart.org/sites/default/files/piano_sting.mp3",
+      "bytes": 432717,
+      "checked": "2026-12-15",
+      "published": "2022-10-04"
+    },
+    "arcana-stings-01": {
+      "title": "String and piano horror stings",
+      "author": "congusbongus",
+      "url": "https://opengameart.org/content/string-and-piano-horror-stings",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "abyss_0.ogg",
+      "sha256": "e46e662f04191963c4db9752d3d5d81199c59e61d0e7e7db2655ad39ea5e9cf6",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16. Explicit excerpts in originals use source seconds before trimming.",
+      "download_url": "https://opengameart.org/sites/default/files/abyss_0.ogg",
+      "bytes": 138635,
+      "checked": "2026-12-15",
+      "published": "2022-10-04"
+    },
+    "arcana-warning-01": {
+      "title": "Space Impending Danger SFX",
+      "author": "aquinn",
+      "url": "https://opengameart.org/content/space-impending-danger-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "space1_0.mp3",
+      "sha256": "7a5dbdc258c8a055e74e5f821b773c8ecd5d513ad76c7691d0e16ac4fe487418",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16. Explicit excerpts in originals use source seconds before trimming.",
+      "download_url": "https://opengameart.org/sites/default/files/space1_0.mp3",
+      "bytes": 971337,
+      "checked": "2026-12-15",
+      "published": "2015-04-26"
+    },
+    "arcana-warning-02": {
+      "title": "Space Impending Danger SFX",
+      "author": "aquinn",
+      "url": "https://opengameart.org/content/space-impending-danger-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "space2.mp3",
+      "sha256": "a35dd26954a92ae70a35173bc942c1ae9cbd8c6e608cd43d9b4ba4b821e0559e",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16. Explicit excerpts in originals use source seconds before trimming.",
+      "download_url": "https://opengameart.org/sites/default/files/space2.mp3",
+      "bytes": 1237159,
+      "checked": "2026-12-15",
+      "published": "2015-04-26"
+    },
+    "arcana-machine": {
+      "title": "60 CC0 Sci-Fi SFX",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/60-cc0-sci-fi-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "60-sci-fi-sfx_0.zip",
+      "sha256": "11ebf7d8c4ece445128eeb95c969e0ed36ff34fc2c8ef0e04a154d62e2f938f8",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16. Explicit excerpts in originals use source seconds before trimming.",
+      "download_url": "https://opengameart.org/sites/default/files/60-sci-fi-sfx_0.zip",
+      "bytes": 9180009,
+      "checked": "2026-12-15",
+      "published": "2019-06-11"
+    },
+    "arcana-station": {
+      "title": "50 CC0 Sci-Fi SFX",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "sci-fi-sfx.zip",
+      "sha256": "7824c08e54b5b68d6c70ced9d8fe9e47f86ce19c1d8d47d093e1dc1b579f78ec",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16. Explicit excerpts in originals use source seconds before trimming.",
+      "download_url": "https://opengameart.org/sites/default/files/sci-fi-sfx.zip",
+      "bytes": 2436465,
+      "checked": "2026-12-15",
+      "published": "2018-07-17"
+    },
+    "arcana-liquid": {
+      "title": "Long Sci-fi Sting",
+      "author": "Fupi",
+      "url": "https://opengameart.org/content/long-sci-fi-sting",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "longscifisting_0.wav",
+      "sha256": "ed84e09aacd4a8dd07199b0f80c91ddf801c163907adaa3f5319abbefa45ee27",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16. Explicit excerpts in originals use source seconds before trimming.",
+      "download_url": "https://opengameart.org/sites/default/files/longscifisting_0.wav",
+      "bytes": 3175244,
+      "checked": "2026-12-15",
+      "published": "2020-06-08"
+    },
+    "arcana-synth": {
+      "title": "50 CC0 retro / synth SFX",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/50-cc0-retro-synth-sfx",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "50-CC0-retro-synth-SFX.zip",
+      "sha256": "db9370bfbe228d1fc3912ec455ad358129eeec593169fc02701ff48d888db9cb",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/50-CC0-retro-synth-SFX.zip",
+      "bytes": 1938142,
+      "checked": "2026-12-15",
+      "published": "2018-09-10"
+    },
+    "arcana-notices": {
+      "title": "UI Sounds",
+      "author": "HaelDB",
+      "url": "https://opengameart.org/content/ui-sounds-0",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "ui_sounds.zip",
+      "sha256": "441a5e0200a879a38ef53596252670522f2ad761528e3fa28a2a6d92be93634d",
+      "changes": "Selected, downmixed to mono, resampled to 32 kHz, filtered (24 Hz high-pass, 40% wet 6.4 kHz low-pass), onset and tail trimmed, faded, level matched and encoded as PCM16.",
+      "download_url": "https://opengameart.org/sites/default/files/ui_sounds.zip",
+      "bytes": 2805236,
+      "checked": "2026-12-15",
+      "published": "2021-01-21"
+    }
+  },
+  "events": {
+    "arcana_sigil": {
+      "label": "符文点亮",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "rune",
+        "arpeggio",
+        "魔法",
+        "上行",
+        "符咒"
+      ],
+      "originals": [
+        "magical_1_0.ogg",
+        "magical_3.ogg"
+      ],
+      "files": [
+        "arcana_sigil-01.wav",
+        "arcana_sigil-02.wav"
+      ],
+      "sources": [
+        "arcana-runic-01",
+        "arcana-runic-03"
+      ],
+      "gain": 0.66,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_unbind": {
+      "label": "咒缚解除",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "dispel",
+        "rune",
+        "解咒",
+        "消散"
+      ],
+      "originals": [
+        "magical_2.ogg",
+        "magical_4.ogg"
+      ],
+      "files": [
+        "arcana_unbind-01.wav",
+        "arcana_unbind-02.wav"
+      ],
+      "sources": [
+        "arcana-runic-02",
+        "arcana-runic-04"
+      ],
+      "gain": 0.66,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_crystal": {
+      "label": "水晶共鸣",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "crystal",
+        "sparkle",
+        "闪烁",
+        "晶石"
+      ],
+      "originals": [
+        "magical_5.ogg",
+        "magical_6_0.ogg",
+        "magical_7_0.ogg"
+      ],
+      "files": [
+        "arcana_crystal-01.wav",
+        "arcana_crystal-02.wav",
+        "arcana_crystal-03.wav"
+      ],
+      "sources": [
+        "arcana-runic-05",
+        "arcana-runic-06",
+        "arcana-runic-07"
+      ],
+      "gain": 0.66,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_mend": {
+      "label": "瞬发治疗",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "heal",
+        "cure",
+        "small",
+        "疗伤",
+        "恢复"
+      ],
+      "originals": [
+        "Cure1.wav",
+        "Cure4.wav",
+        "Cure8.wav"
+      ],
+      "files": [
+        "arcana_mend-01.wav",
+        "arcana_mend-02.wav",
+        "arcana_mend-03.wav"
+      ],
+      "sources": [
+        "arcana-cure"
+      ],
+      "gain": 0.66,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_regen": {
+      "label": "生命回流",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "health",
+        "heal",
+        "buff",
+        "再生",
+        "加血"
+      ],
+      "originals": [
+        "Cure2.wav",
+        "Cure3.wav",
+        "Cure5.wav"
+      ],
+      "files": [
+        "arcana_regen-01.wav",
+        "arcana_regen-02.wav",
+        "arcana_regen-03.wav"
+      ],
+      "sources": [
+        "arcana-cure"
+      ],
+      "gain": 0.66,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_blessing": {
+      "label": "群体祝福",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "heal",
+        "party",
+        "光环",
+        "增益"
+      ],
+      "originals": [
+        "Cure6.wav",
+        "Cure7.wav"
+      ],
+      "files": [
+        "arcana_blessing-01.wav",
+        "arcana_blessing-02.wav"
+      ],
+      "sources": [
+        "arcana-cure"
+      ],
+      "gain": 0.66,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_shrine": {
+      "label": "神龛回应",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "restore",
+        "sanctuary",
+        "harp",
+        "chime",
+        "神殿",
+        "恢复",
+        "钢舌鼓"
+      ],
+      "originals": [
+        "health_restore.wav",
+        "mystery_sting.ogg"
+      ],
+      "files": [
+        "arcana_shrine-01.wav",
+        "arcana_shrine-02.wav"
+      ],
+      "sources": [
+        "arcana-harp",
+        "arcana-drum"
+      ],
+      "gain": 0.66,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 3
+    },
+    "arcana_torrent": {
+      "label": "暗流咒",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "dark",
+        "magic",
+        "spell",
+        "curse",
+        "暗黑",
+        "法术",
+        "诅咒"
+      ],
+      "originals": [
+        "dark_magic/fout-01.flac",
+        "dark_magic/fout-03.flac",
+        "RPG Sound Pack/battle/spell.wav"
+      ],
+      "files": [
+        "arcana_torrent-01.wav",
+        "arcana_torrent-02.wav",
+        "arcana_torrent-03.wav"
+      ],
+      "sources": [
+        "arcana-dark",
+        "arcana-rpg"
+      ],
+      "gain": 0.66,
+      "pitch": 0.008,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_dust": {
+      "label": "扬尘咒",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "sand",
+        "spell",
+        "cast",
+        "幻术",
+        "沙尘"
+      ],
+      "originals": [
+        "sand-spell.flac",
+        "RPG Sound Pack/battle/magic1.wav"
+      ],
+      "files": [
+        "arcana_dust-01.wav",
+        "arcana_dust-02.wav"
+      ],
+      "sources": [
+        "arcana-sand",
+        "arcana-rpg"
+      ],
+      "gain": 0.66,
+      "pitch": 0.008,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_brew": {
+      "label": "炼金气泡",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "alchemy",
+        "potion",
+        "bubble",
+        "药瓶",
+        "冒泡"
+      ],
+      "originals": [
+        "RPG Sound Pack/inventory/bottle.wav",
+        "RPG Sound Pack/inventory/bubble.wav",
+        "RPG Sound Pack/inventory/bubble2.wav",
+        "RPG Sound Pack/inventory/bubble3.wav"
+      ],
+      "files": [
+        "arcana_brew-01.wav",
+        "arcana_brew-02.wav",
+        "arcana_brew-03.wav",
+        "arcana_brew-04.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.66,
+      "pitch": 0.008,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_mandible": {
+      "label": "甲虫啃咬",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "beetle",
+        "bite",
+        "monster",
+        "虫群",
+        "咬合"
+      ],
+      "originals": [
+        "RPG Sound Pack/NPC/beetle/bite-small.wav",
+        "RPG Sound Pack/NPC/beetle/bite-small2.wav",
+        "RPG Sound Pack/NPC/beetle/bite-small3.wav"
+      ],
+      "files": [
+        "arcana_mandible-01.wav",
+        "arcana_mandible-02.wav",
+        "arcana_mandible-03.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.66,
+      "pitch": 0.008,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_giant": {
+      "label": "巨人受创",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "giant",
+        "hurt",
+        "grunt",
+        "怪物",
+        "受伤"
+      ],
+      "originals": [
+        "RPG Sound Pack/NPC/giant/giant1.wav",
+        "RPG Sound Pack/NPC/giant/giant2.wav",
+        "RPG Sound Pack/NPC/giant/giant4.wav",
+        "RPG Sound Pack/NPC/giant/giant5.wav"
+      ],
+      "files": [
+        "arcana_giant-01.wav",
+        "arcana_giant-02.wav",
+        "arcana_giant-03.wav",
+        "arcana_giant-04.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.66,
+      "pitch": 0.008,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_ogre": {
+      "label": "食人魔低吼",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "ogre",
+        "grunt",
+        "troll",
+        "巨魔",
+        "敌人"
+      ],
+      "originals": [
+        "RPG Sound Pack/NPC/ogre/ogre1.wav",
+        "RPG Sound Pack/NPC/ogre/ogre2.wav",
+        "RPG Sound Pack/NPC/ogre/ogre3.wav",
+        "RPG Sound Pack/NPC/ogre/ogre4.wav",
+        "RPG Sound Pack/NPC/ogre/ogre5.wav"
+      ],
+      "files": [
+        "arcana_ogre-01.wav",
+        "arcana_ogre-02.wav",
+        "arcana_ogre-03.wav",
+        "arcana_ogre-04.wav",
+        "arcana_ogre-05.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.66,
+      "pitch": 0.008,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_familiar": {
+      "label": "幼兽短叫",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "familiar",
+        "imp",
+        "bark",
+        "使魔",
+        "小怪"
+      ],
+      "originals": [
+        "RPG Sound Pack/NPC/gutteral beast/mnstr1.wav",
+        "RPG Sound Pack/NPC/gutteral beast/mnstr12.wav",
+        "RPG Sound Pack/NPC/gutteral beast/mnstr15.wav",
+        "RPG Sound Pack/NPC/gutteral beast/mnstr2.wav"
+      ],
+      "files": [
+        "arcana_familiar-01.wav",
+        "arcana_familiar-02.wav",
+        "arcana_familiar-03.wav",
+        "arcana_familiar-04.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.66,
+      "pitch": 0.008,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_mimic": {
+      "label": "宝箱怪扑咬",
+      "group": "arcana",
+      "tags": [
+        "奇幻",
+        "fantasy",
+        "mimic",
+        "snarl",
+        "beast",
+        "箱子",
+        "野兽"
+      ],
+      "originals": [
+        "RPG Sound Pack/NPC/gutteral beast/mnstr10.wav",
+        "RPG Sound Pack/NPC/gutteral beast/mnstr13.wav",
+        "RPG Sound Pack/NPC/gutteral beast/mnstr6.wav",
+        "RPG Sound Pack/NPC/gutteral beast/mnstr8.wav"
+      ],
+      "files": [
+        "arcana_mimic-01.wav",
+        "arcana_mimic-02.wav",
+        "arcana_mimic-03.wav",
+        "arcana_mimic-04.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.66,
+      "pitch": 0.008,
+      "voices": 3,
+      "cooldown": 0.075,
+      "priority": 3
+    },
+    "arcana_shade": {
+      "label": "魇影突袭",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "shade",
+        "hiss",
+        "lunge",
+        "幽影",
+        "袭击"
+      ],
+      "originals": [
+        "RPG Sound Pack/NPC/shade/shade1.wav",
+        "RPG Sound Pack/NPC/shade/shade14.wav",
+        "RPG Sound Pack/NPC/shade/shade2.wav",
+        "RPG Sound Pack/NPC/shade/shade3.wav"
+      ],
+      "files": [
+        "arcana_shade-01.wav",
+        "arcana_shade-02.wav",
+        "arcana_shade-03.wav",
+        "arcana_shade-04.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.185,
+      "priority": 3
+    },
+    "arcana_rasp": {
+      "label": "亡灵喘鸣",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "undead",
+        "wheeze",
+        "zombie",
+        "僵尸",
+        "喘息"
+      ],
+      "originals": [
+        "RPG Sound Pack/NPC/shade/shade11.wav",
+        "RPG Sound Pack/NPC/shade/shade12.wav",
+        "RPG Sound Pack/NPC/shade/shade13.wav"
+      ],
+      "files": [
+        "arcana_rasp-01.wav",
+        "arcana_rasp-02.wav",
+        "arcana_rasp-03.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.185,
+      "priority": 3
+    },
+    "arcana_shriek": {
+      "label": "残魂嘶叫",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "banshee",
+        "rasp",
+        "ghost",
+        "尖叫",
+        "幽魂"
+      ],
+      "originals": [
+        "RPG Sound Pack/NPC/shade/shade6.wav",
+        "RPG Sound Pack/NPC/shade/shade8.wav",
+        "RPG Sound Pack/NPC/shade/shade9.wav"
+      ],
+      "files": [
+        "arcana_shriek-01.wav",
+        "arcana_shriek-02.wav",
+        "arcana_shriek-03.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.185,
+      "priority": 3
+    },
+    "arcana_haunt": {
+      "label": "地底呜咽",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "moan",
+        "ghost",
+        "rumble",
+        "地牢",
+        "低频",
+        "鬼"
+      ],
+      "originals": [
+        "qubodup-GhostMoans/wav/qubodup-GhostMoan02.wav",
+        "qubodup-GhostMoans/wav/qubodup-GhostMoan01.wav",
+        "qubodup-GhostMoans/wav/qubodup-GhostMoan03.wav"
+      ],
+      "files": [
+        "arcana_haunt-01.wav",
+        "arcana_haunt-02.wav",
+        "arcana_haunt-03.wav"
+      ],
+      "sources": [
+        "arcana-moan"
+      ],
+      "gain": 0.72,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.185,
+      "priority": 3
+    },
+    "arcana_breath": {
+      "label": "幽灵吐息",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "exhale",
+        "ghost",
+        "breath",
+        "低语",
+        "呼吸"
+      ],
+      "originals": [
+        "qubodup-GhostMoans/wav/qubodup-GhostMoan04.wav",
+        "qubodup-GhostMoans/wav/qubodup-GhostMoan05.wav"
+      ],
+      "files": [
+        "arcana_breath-01.wav",
+        "arcana_breath-02.wav"
+      ],
+      "sources": [
+        "arcana-moan"
+      ],
+      "gain": 0.72,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.185,
+      "priority": 3
+    },
+    "arcana_cackle": {
+      "label": "巫妖回笑",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "lich",
+        "evil",
+        "laugh",
+        "幽灵",
+        "笑声"
+      ],
+      "originals": [
+        "Ghost and Lich Voice Pack/output (13).wav",
+        "Ghost and Lich Voice Pack/output (10).wav",
+        "Ghost and Lich Voice Pack/output (11).wav"
+      ],
+      "files": [
+        "arcana_cackle-01.wav",
+        "arcana_cackle-02.wav",
+        "arcana_cackle-03.wav"
+      ],
+      "sources": [
+        "arcana-lich"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.185,
+      "priority": 3
+    },
+    "arcana_lunge": {
+      "label": "怨魂逼近",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "apparition",
+        "growl",
+        "rush",
+        "亡灵",
+        "惊吓"
+      ],
+      "originals": [
+        "Ghost and Lich Voice Pack/output (1).wav",
+        "Ghost and Lich Voice Pack/output (3).wav"
+      ],
+      "files": [
+        "arcana_lunge-01.wav",
+        "arcana_lunge-02.wav"
+      ],
+      "sources": [
+        "arcana-lich"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.185,
+      "priority": 3
+    },
+    "arcana_wail": {
+      "label": "幽魂哀号",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "ghost",
+        "wail",
+        "scream",
+        "鬼哭",
+        "飘过"
+      ],
+      "originals": [
+        "ghost.wav",
+        "scaryhighpitchedghost.wav @ 12.60-17.98 s"
+      ],
+      "files": [
+        "arcana_wail-01.wav",
+        "arcana_wail-02.wav"
+      ],
+      "sources": [
+        "arcana-ghost",
+        "arcana-shrill"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 3
+    },
+    "arcana_glimpse": {
+      "label": "异象乍现",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "sting",
+        "reveal",
+        "piano",
+        "strings",
+        "惊吓",
+        "钢琴",
+        "弦乐"
+      ],
+      "originals": [
+        "piano_sting.mp3 @ 0-5.36 s",
+        "abyss_0.ogg @ 0-4.55 s"
+      ],
+      "files": [
+        "arcana_glimpse-01.wav",
+        "arcana_glimpse-02.wav"
+      ],
+      "sources": [
+        "arcana-stings-02",
+        "arcana-stings-01"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 4
+    },
+    "arcana_omen": {
+      "label": "不祥预兆",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "suspense",
+        "danger",
+        "drone",
+        "氛围",
+        "悬疑",
+        "恐惧"
+      ],
+      "originals": [
+        "space1_0.mp3 @ 19.55-24.21 s",
+        "space1_0.mp3 @ 24.34-29.95 s"
+      ],
+      "files": [
+        "arcana_omen-01.wav",
+        "arcana_omen-02.wav"
+      ],
+      "sources": [
+        "arcana-warning-01"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 3
+    },
+    "arcana_pulse": {
+      "label": "回廊异响",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "echo",
+        "impact",
+        "tension",
+        "回声",
+        "低鸣"
+      ],
+      "originals": [
+        "space2.mp3 @ 0-3.70 s",
+        "space2.mp3 @ 24.9-28.70 s"
+      ],
+      "files": [
+        "arcana_pulse-01.wav",
+        "arcana_pulse-02.wav"
+      ],
+      "sources": [
+        "arcana-warning-02"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 3
+    },
+    "arcana_siren": {
+      "label": "远处警笛",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "siren",
+        "alarm",
+        "eerie",
+        "警告",
+        "颤音",
+        "警报"
+      ],
+      "originals": [
+        "space1_0.mp3 @ 0-4.68 s",
+        "space1_0.mp3 @ 44.80-49.03 s"
+      ],
+      "files": [
+        "arcana_siren-01.wav",
+        "arcana_siren-02.wav"
+      ],
+      "sources": [
+        "arcana-warning-01"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 3
+    },
+    "arcana_static": {
+      "label": "灵异干扰",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "haunting",
+        "static",
+        "interference",
+        "干扰",
+        "电流"
+      ],
+      "originals": [
+        "space2.mp3 @ 6.58-10.16 s",
+        "space2.mp3 @ 10.78-14.60 s"
+      ],
+      "files": [
+        "arcana_static-01.wav",
+        "arcana_static-02.wav"
+      ],
+      "sources": [
+        "arcana-warning-02"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 3
+    },
+    "arcana_void": {
+      "label": "深空共振",
+      "group": "arcana",
+      "tags": [
+        "恐怖",
+        "horror",
+        "alien",
+        "ambience",
+        "drone",
+        "机械",
+        "压迫",
+        "嗡鸣"
+      ],
+      "originals": [
+        "sfx_11a.ogg @ 0-3.92 s",
+        "sfx_11c.ogg @ 0-3.92 s"
+      ],
+      "files": [
+        "arcana_void-01.wav",
+        "arcana_void-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 3
+    },
+    "arcana_implosion": {
+      "label": "能量内爆",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "implosion",
+        "collapse",
+        "冲击",
+        "坍缩"
+      ],
+      "originals": [
+        "explosion_01.ogg",
+        "explosion_02.ogg"
+      ],
+      "files": [
+        "arcana_implosion-01.wav",
+        "arcana_implosion-02.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.72,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_hatch": {
+      "label": "舱压释放",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "pressure",
+        "steam",
+        "vent",
+        "泄压",
+        "排气"
+      ],
+      "originals": [
+        "misc_08.ogg",
+        "misc_09.ogg",
+        "misc_10.ogg",
+        "misc_11.ogg"
+      ],
+      "files": [
+        "arcana_hatch-01.wav",
+        "arcana_hatch-02.wav",
+        "arcana_hatch-03.wav",
+        "arcana_hatch-04.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_otherworld": {
+      "label": "异星回波",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "strange",
+        "alien",
+        "transmission",
+        "信号",
+        "生物",
+        "气泡"
+      ],
+      "originals": [
+        "loop_ambient_01.ogg @ 0-3.24 s",
+        "longscifisting_0.wav @ 0-4.00 s"
+      ],
+      "files": [
+        "arcana_otherworld-01.wav",
+        "arcana_otherworld-02.wav"
+      ],
+      "sources": [
+        "arcana-station",
+        "arcana-liquid"
+      ],
+      "gain": 0.64,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 2
+    },
+    "arcana_drive": {
+      "label": "引擎脉动",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "motor",
+        "engine",
+        "whirr",
+        "机械",
+        "飞船"
+      ],
+      "originals": [
+        "loop_machine_01.ogg @ 0-2.76 s",
+        "loop_machine_02.ogg @ 0-2.76 s"
+      ],
+      "files": [
+        "arcana_drive-01.wav",
+        "arcana_drive-02.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.64,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.45,
+      "priority": 2
+    },
+    "arcana_blink": {
+      "label": "瞬移脉冲",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "blink",
+        "teleport",
+        "jump",
+        "相位",
+        "闪现"
+      ],
+      "originals": [
+        "teleport_01.ogg",
+        "sfx_08a.ogg"
+      ],
+      "files": [
+        "arcana_blink-01.wav",
+        "arcana_blink-02.wav"
+      ],
+      "sources": [
+        "arcana-station",
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_slip": {
+      "label": "穿越裂隙",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "rift",
+        "vortex",
+        "portal",
+        "空间",
+        "传送门"
+      ],
+      "originals": [
+        "sfx_18a.ogg",
+        "sfx_18b.ogg"
+      ],
+      "files": [
+        "arcana_slip-01.wav",
+        "arcana_slip-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_phase": {
+      "label": "传送门闭合",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "portal",
+        "warp",
+        "teleport",
+        "传送",
+        "关闭"
+      ],
+      "originals": [
+        "teleport_02.ogg",
+        "misc_03.ogg"
+      ],
+      "files": [
+        "arcana_phase-01.wav",
+        "arcana_phase-02.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_drone": {
+      "label": "无人机自检",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "drone",
+        "test",
+        "robot",
+        "机器人",
+        "启动"
+      ],
+      "originals": [
+        "misc_01.ogg",
+        "misc_02.ogg",
+        "misc_06.ogg",
+        "misc_12.ogg"
+      ],
+      "files": [
+        "arcana_drone-01.wav",
+        "arcana_drone-02.wav",
+        "arcana_drone-03.wav",
+        "arcana_drone-04.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_short": {
+      "label": "电弧短路",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "electric",
+        "short",
+        "surge",
+        "电流",
+        "故障"
+      ],
+      "originals": [
+        "weird_02.ogg",
+        "weird_03.ogg",
+        "sfx_06.ogg"
+      ],
+      "files": [
+        "arcana_short-01.wav",
+        "arcana_short-02.wav",
+        "arcana_short-03.wav"
+      ],
+      "sources": [
+        "arcana-station",
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_signal": {
+      "label": "机械语音",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "robot",
+        "speech",
+        "glitch",
+        "外星",
+        "通讯"
+      ],
+      "originals": [
+        "sfx_16a.ogg",
+        "sfx_16b.ogg"
+      ],
+      "files": [
+        "arcana_signal-01.wav",
+        "arcana_signal-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_discharge": {
+      "label": "离子放电",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "ion",
+        "spark",
+        "discharge",
+        "等离子",
+        "脉冲"
+      ],
+      "originals": [
+        "sfx_01a.ogg",
+        "sfx_01b.ogg",
+        "sfx_01c.ogg"
+      ],
+      "files": [
+        "arcana_discharge-01.wav",
+        "arcana_discharge-02.wav",
+        "arcana_discharge-03.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_latch": {
+      "label": "磁锁吸附",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "click",
+        "latch",
+        "magnetic",
+        "上锁",
+        "锁定"
+      ],
+      "originals": [
+        "sfx_03a.ogg",
+        "sfx_03b.ogg"
+      ],
+      "files": [
+        "arcana_latch-01.wav",
+        "arcana_latch-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_valve": {
+      "label": "气阀缩回",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "pneumatic",
+        "valve",
+        "hiss",
+        "气动",
+        "阀门"
+      ],
+      "originals": [
+        "sfx_04a.ogg",
+        "sfx_04b.ogg",
+        "sfx_04c.ogg"
+      ],
+      "files": [
+        "arcana_valve-01.wav",
+        "arcana_valve-02.wav",
+        "arcana_valve-03.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_coupler": {
+      "label": "机械接驳",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "dock",
+        "connector",
+        "metal",
+        "卡扣",
+        "连接"
+      ],
+      "originals": [
+        "sfx_05a.ogg",
+        "sfx_05c.ogg"
+      ],
+      "files": [
+        "arcana_coupler-01.wav",
+        "arcana_coupler-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_bounce": {
+      "label": "粒子反弹",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "particle",
+        "deflect",
+        "反射",
+        "跳弹"
+      ],
+      "originals": [
+        "sfx_07a.ogg",
+        "sfx_07b.ogg",
+        "sfx_07c.ogg",
+        "sfx_07d.ogg"
+      ],
+      "files": [
+        "arcana_bounce-01.wav",
+        "arcana_bounce-02.wav",
+        "arcana_bounce-03.wav",
+        "arcana_bounce-04.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_pin": {
+      "label": "插销入槽",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "pin",
+        "socket",
+        "latch",
+        "金属",
+        "接合"
+      ],
+      "originals": [
+        "sfx_09a.ogg",
+        "sfx_09b.ogg"
+      ],
+      "files": [
+        "arcana_pin-01.wav",
+        "arcana_pin-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_sweep": {
+      "label": "短距扫描",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "sweep",
+        "scan",
+        "sensor",
+        "雷达",
+        "探测"
+      ],
+      "originals": [
+        "sfx_10a.ogg",
+        "sfx_10c.ogg"
+      ],
+      "files": [
+        "arcana_sweep-01.wav",
+        "arcana_sweep-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_jet": {
+      "label": "微型喷口",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "jet",
+        "hiss",
+        "thruster",
+        "气体",
+        "喷射"
+      ],
+      "originals": [
+        "sfx_12a.ogg",
+        "sfx_12c.ogg"
+      ],
+      "files": [
+        "arcana_jet-01.wav",
+        "arcana_jet-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_servo": {
+      "label": "伺服伸展",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "metal",
+        "servo",
+        "arm",
+        "机械臂",
+        "展开"
+      ],
+      "originals": [
+        "sfx_13a.ogg",
+        "sfx_13c.ogg"
+      ],
+      "files": [
+        "arcana_servo-01.wav",
+        "arcana_servo-02.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_piston": {
+      "label": "活塞冲程",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "piston",
+        "mecha",
+        "stomp",
+        "机甲",
+        "气动"
+      ],
+      "originals": [
+        "sfx_14a.ogg",
+        "sfx_14b.ogg",
+        "sfx_15a.ogg",
+        "sfx_15b.ogg"
+      ],
+      "files": [
+        "arcana_piston-01.wav",
+        "arcana_piston-02.wav",
+        "arcana_piston-03.wav",
+        "arcana_piston-04.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_ricochet": {
+      "label": "能量折射",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "refract",
+        "energy",
+        "bounce",
+        "反射",
+        "光束"
+      ],
+      "originals": [
+        "sfx_17a.ogg",
+        "sfx_17b.ogg",
+        "sfx_21a.ogg",
+        "sfx_21b.ogg"
+      ],
+      "files": [
+        "arcana_ricochet-01.wav",
+        "arcana_ricochet-02.wav",
+        "arcana_ricochet-03.wav",
+        "arcana_ricochet-04.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_puff": {
+      "label": "脉冲弹出",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "eject",
+        "pulse",
+        "空气",
+        "弹出"
+      ],
+      "originals": [
+        "sfx_20a.ogg",
+        "sfx_20c.ogg",
+        "sfx_22a.ogg",
+        "sfx_22b.ogg"
+      ],
+      "files": [
+        "arcana_puff-01.wav",
+        "arcana_puff-02.wav",
+        "arcana_puff-03.wav",
+        "arcana_puff-04.wav"
+      ],
+      "sources": [
+        "arcana-machine"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_decel": {
+      "label": "轨道减速",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "slow",
+        "brake",
+        "decelerate",
+        "下行",
+        "衰减"
+      ],
+      "originals": [
+        "synth_misc_03.ogg",
+        "synth_misc_16.ogg"
+      ],
+      "files": [
+        "arcana_decel-01.wav",
+        "arcana_decel-02.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_fizz": {
+      "label": "能量碎裂",
+      "group": "arcana",
+      "tags": [
+        "科幻",
+        "sci-fi",
+        "burst",
+        "glitch",
+        "energy",
+        "散射",
+        "破碎"
+      ],
+      "originals": [
+        "synth_misc_07.ogg",
+        "synth_misc_08.ogg",
+        "synth_misc_09.ogg",
+        "synth_misc_11.ogg"
+      ],
+      "files": [
+        "arcana_fizz-01.wav",
+        "arcana_fizz-02.wav",
+        "arcana_fizz-03.wav",
+        "arcana_fizz-04.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.64,
+      "pitch": 0.009,
+      "voices": 4,
+      "cooldown": 0.056,
+      "priority": 2
+    },
+    "arcana_stamp": {
+      "label": "印章落下",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "stamp",
+        "press",
+        "dull",
+        "确定",
+        "按下"
+      ],
+      "originals": [
+        "RPG Sound Pack/interface/interface1.wav",
+        "RPG Sound Pack/interface/interface6.wav"
+      ],
+      "files": [
+        "arcana_stamp-01.wav",
+        "arcana_stamp-02.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 2
+    },
+    "arcana_paper": {
+      "label": "任务贴签",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "quest",
+        "sticker",
+        "notification",
+        "任务",
+        "标记"
+      ],
+      "originals": [
+        "RPG Sound Pack/interface/interface2.wav",
+        "RPG Sound Pack/interface/interface3.wav"
+      ],
+      "files": [
+        "arcana_paper-01.wav",
+        "arcana_paper-02.wav"
+      ],
+      "sources": [
+        "arcana-rpg"
+      ],
+      "gain": 0.43,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "arcana_mail": {
+      "label": "消息到达",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "message",
+        "notice",
+        "inbox",
+        "通知",
+        "邮箱"
+      ],
+      "originals": [
+        "New folder/#0.wav",
+        "New folder/#4.wav",
+        "New folder/#9.wav"
+      ],
+      "files": [
+        "arcana_mail-01.wav",
+        "arcana_mail-02.wav",
+        "arcana_mail-03.wav"
+      ],
+      "sources": [
+        "arcana-notices"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 2
+    },
+    "arcana_chat": {
+      "label": "会话提醒",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "chat",
+        "prompt",
+        "connection",
+        "消息",
+        "提示"
+      ],
+      "originals": [
+        "New folder/#1.wav",
+        "New folder/#2.wav"
+      ],
+      "files": [
+        "arcana_chat-01.wav",
+        "arcana_chat-02.wav"
+      ],
+      "sources": [
+        "arcana-notices"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 2
+    },
+    "arcana_beacon": {
+      "label": "信标提示",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "beacon",
+        "beep",
+        "ping",
+        "定位",
+        "提醒"
+      ],
+      "originals": [
+        "beep_01.ogg",
+        "beep_03.ogg"
+      ],
+      "files": [
+        "arcana_beacon-01.wav",
+        "arcana_beacon-02.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 2
+    },
+    "arcana_reject": {
+      "label": "拒绝访问",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "deny",
+        "wrong",
+        "alert",
+        "警告",
+        "拒绝",
+        "错误"
+      ],
+      "originals": [
+        "New folder/Wrong Error.wav",
+        "sfx_02a.ogg",
+        "sfx_02d.ogg"
+      ],
+      "files": [
+        "arcana_reject-01.wav",
+        "arcana_reject-02.wav",
+        "arcana_reject-03.wav"
+      ],
+      "sources": [
+        "arcana-notices",
+        "arcana-machine"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 4
+    },
+    "arcana_focus": {
+      "label": "光标定位",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "cursor",
+        "focus",
+        "hover",
+        "悬停",
+        "菜单"
+      ],
+      "originals": [
+        "retro_beep_01.ogg",
+        "retro_beep_02.ogg",
+        "retro_beep_03.ogg"
+      ],
+      "files": [
+        "arcana_focus-01.wav",
+        "arcana_focus-02.wav",
+        "arcana_focus-03.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.43,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "arcana_unlock": {
+      "label": "成就解锁",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "achievement",
+        "reward",
+        "解锁",
+        "完成"
+      ],
+      "originals": [
+        "retro_beep_04.ogg",
+        "retro_beep_05.ogg"
+      ],
+      "files": [
+        "arcana_unlock-01.wav",
+        "arcana_unlock-02.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 4
+    },
+    "arcana_patch": {
+      "label": "终端接入",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "terminal",
+        "key",
+        "tap",
+        "输入",
+        "终端"
+      ],
+      "originals": [
+        "terminal_01.ogg",
+        "terminal_02.ogg",
+        "terminal_04.ogg"
+      ],
+      "files": [
+        "arcana_patch-01.wav",
+        "arcana_patch-02.wav",
+        "arcana_patch-03.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.43,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "arcana_read": {
+      "label": "数据读取",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "data",
+        "terminal",
+        "scan",
+        "读条",
+        "电子"
+      ],
+      "originals": [
+        "terminal_05.ogg",
+        "terminal_06.ogg",
+        "terminal_07.ogg",
+        "terminal_09.ogg"
+      ],
+      "files": [
+        "arcana_read-01.wav",
+        "arcana_read-02.wav",
+        "arcana_read-03.wav",
+        "arcana_read-04.wav"
+      ],
+      "sources": [
+        "arcana-station"
+      ],
+      "gain": 0.43,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "arcana_rank": {
+      "label": "积分连升",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "score",
+        "level",
+        "up",
+        "得分",
+        "升级"
+      ],
+      "originals": [
+        "power_up_01.ogg",
+        "power_up_02.ogg",
+        "power_up_04.ogg",
+        "power_up_05.ogg"
+      ],
+      "files": [
+        "arcana_rank-01.wav",
+        "arcana_rank-02.wav",
+        "arcana_rank-03.wav",
+        "arcana_rank-04.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 2
+    },
+    "arcana_prize": {
+      "label": "代币入账",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "coin",
+        "token",
+        "prize",
+        "奖励",
+        "积分"
+      ],
+      "originals": [
+        "retro_coin_01.ogg",
+        "retro_coin_02.ogg"
+      ],
+      "files": [
+        "arcana_prize-01.wav",
+        "arcana_prize-02.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 2
+    },
+    "arcana_life": {
+      "label": "失去生命",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "life",
+        "lost",
+        "death",
+        "arcade",
+        "街机",
+        "失败"
+      ],
+      "originals": [
+        "retro_die_01.ogg",
+        "retro_die_02.ogg",
+        "retro_die_03.ogg"
+      ],
+      "files": [
+        "arcana_life-01.wav",
+        "arcana_life-02.wav",
+        "arcana_life-03.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 4
+    },
+    "arcana_tab": {
+      "label": "切换分页",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "tab",
+        "menu",
+        "page",
+        "选项卡",
+        "翻页"
+      ],
+      "originals": [
+        "retro_misc_01.ogg",
+        "retro_misc_02.ogg",
+        "retro_misc_03.ogg",
+        "retro_misc_04.ogg"
+      ],
+      "files": [
+        "arcana_tab-01.wav",
+        "arcana_tab-02.wav",
+        "arcana_tab-03.wav",
+        "arcana_tab-04.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.43,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "arcana_beep": {
+      "label": "数值调整",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "adjust",
+        "setting",
+        "slider",
+        "音量",
+        "滑块"
+      ],
+      "originals": [
+        "synth_beep_01.ogg",
+        "synth_beep_02.ogg",
+        "synth_beep_03.ogg"
+      ],
+      "files": [
+        "arcana_beep-01.wav",
+        "arcana_beep-02.wav",
+        "arcana_beep-03.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.43,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "arcana_bonus": {
+      "label": "隐藏奖励",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "bonus",
+        "secret",
+        "arcade",
+        "彩蛋",
+        "奖励"
+      ],
+      "originals": [
+        "synth_misc_04.ogg",
+        "synth_misc_05.ogg",
+        "synth_misc_12.ogg"
+      ],
+      "files": [
+        "arcana_bonus-01.wav",
+        "arcana_bonus-02.wav",
+        "arcana_bonus-03.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 2
+    },
+    "arcana_miss": {
+      "label": "选择失效",
+      "group": "arcana",
+      "tags": [
+        "界面",
+        "ui",
+        "error",
+        "miss",
+        "cancel",
+        "无效",
+        "取消"
+      ],
+      "originals": [
+        "retro_misc_05.ogg",
+        "synth_misc_13.ogg",
+        "synth_misc_14.ogg"
+      ],
+      "files": [
+        "arcana_miss-01.wav",
+        "arcana_miss-02.wav",
+        "arcana_miss-03.wav"
+      ],
+      "sources": [
+        "arcana-synth"
+      ],
+      "gain": 0.51,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.054,
+      "priority": 2
+    }
+  }
+}

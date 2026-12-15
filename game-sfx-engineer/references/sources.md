@@ -13,6 +13,22 @@ python3 "$SKILL/scripts/sfx.py" build step_grass step_snow step_wood door_open -
 
 Keep `step` as the original earth/boot choice. Use `step_concrete`, `step_carpet`, `step_wood`, `step_grass`, `step_snow` or `step_boot` where appropriate. A glass tap is not a shatter. Check the specific action before substitution. Electronic sounds in the arcade, interface and sci-fi groups are intentional.
 
+## Optional CC0 packs
+
+The compact skill ZIP contains the default bank only. Put each add-on manifest and its audio files under the corresponding `$SKILL/optional/<pack>/` directory. Within the source repository the tools also look under `packs/<pack>/`. Short one-shots use `pack.json` in field, foley, motion or arcana. Only include the events your game needs. Use `--pack path/to/pack.json` for an arbitrary folder.
+
+```sh
+python3 "$SKILL/scripts/sfx.py" search --extras --groups
+python3 "$SKILL/scripts/sfx.py" search --extras @field
+python3 "$SKILL/scripts/sfx.py" build --extras field_single field_short field_long --out sounds.js
+python3 "$SKILL/scripts/sfx.py" ambience
+python3 "$SKILL/scripts/sfx.py" ambience loop --out build/loops
+```
+
+For a preset sequence, use an uninterrupted take that fits the visible action. For variable duration, the field pack ships a separately edited `dynamic.wav`, `loop.json` and `hold.js`. Decode this WAV once, then use `GameAudioHold.start(context, buffer, timing, effectsBus)` on press and call the returned handle's `release()` on release or `stop()` on cancel, pause, blur and scene teardown. Avoid retriggering on each frame. Check rapid taps and sustained playback independently.
+
+The nature pack uses `ambience.json` with separate long tracks. Run `ambience` with an ID or keyword, optionally adding `--out` for an export with its source metadata. Stream these from the game assets on an independent bus. Honor the loop flag, fade transitions and avoid restarting an existing bed. For sample-accurate looping, decode a suitable clip to an AudioBuffer and verify its seam. Retain the original stereo channels. Check codec support on each target device.
+
 ## Optional workshop recordings
 
 [Ore.e Refineries](https://oree.storijapan.net/praxis/sound-of-work/) grants permission to edit, remix, share and use the recordings commercially. Preserve the authors and separate [COOL 1.0](https://oree.storijapan.net/cool/) notice from the workshop manifest. Do not label them CC0. Use this pack only when compatible with the requested distribution. This pack is distributed separately by the author. It is excluded from the install ZIP and default search and build. The source repository includes tools/prepare_workshop.py for preparing a local pack. Select `anvil`, `forge`, `steel`, `pulley`, `pressure`, `motor_end` or `furnace`.

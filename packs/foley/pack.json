@@ -1,0 +1,3280 @@
+{
+  "sources": {
+    "foley-actions": {
+      "title": "100 CC0 SFX #2",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/100-cc0-sfx-2",
+      "archive": "sfx_100_v2.zip",
+      "download": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+      "sha256": "0fc61b4494e2e893c0c015ced4877b3f689c7d84a48cb61daecd7ddb52db797b",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-drop": {
+      "title": "75 CC0 breaking / falling / hit sfx",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+      "archive": "sfx_breaking_and_falling.zip",
+      "download": "https://opengameart.org/sites/default/files/sfx_breaking_and_falling.zip",
+      "sha256": "e6ee04d91c5f4d30cfda1260d2c9d1faf96fda36319287215fbd07bcb1a80451",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-grain": {
+      "title": "100 CC0 metal and wood SFX",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+      "archive": "100-CC0-wood-metal-SFX.zip",
+      "download": "https://opengameart.org/sites/default/files/100-CC0-wood-metal-SFX.zip",
+      "sha256": "be6eba63b03409ac0c77787a956b1503a7c186403d04aef9725c52644a4b7878",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-mine": {
+      "title": "Wood and Metal Sound Effects: Volume 2",
+      "author": "Ogrebane",
+      "url": "https://opengameart.org/content/wood-and-metal-sound-effects-volume-2",
+      "archive": "wood_and_metal_vol.2_0.zip",
+      "download": "https://opengameart.org/sites/default/files/wood_and_metal_vol.2_0.zip",
+      "sha256": "91fd8fdac3d4f900223b96595e48610a6f3934c05cfa2bf5a4c9030f43a6f985",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-mud": {
+      "title": "25 CC0 mud sfx",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/25-cc0-mud-sfx",
+      "archive": "25-CC0-mud-sfx.zip",
+      "download": "https://opengameart.org/sites/default/files/25-CC0-mud-sfx.zip",
+      "sha256": "3f3dccc202c0a010053e1775ec257d0038b69291fc10fc49e8488a9355d4cfdf",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-steps": {
+      "title": "Different steps on wood, stone, leaves, gravel and mud",
+      "author": "TinyWorlds",
+      "url": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+      "archive": "[kdd]DifferentSteps_0.zip",
+      "download": "https://opengameart.org/sites/default/files/%5Bkdd%5DDifferentSteps_0.zip",
+      "sha256": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-water": {
+      "title": "40 CC0 water / splash / slime SFX",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+      "archive": "water-splash-slime-sfx.zip",
+      "download": "https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip",
+      "sha256": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-swish": {
+      "title": "Swishes Sound Pack",
+      "author": "artisticdude",
+      "url": "https://opengameart.org/content/swishes-sound-pack",
+      "archive": "swishes.zip",
+      "download": "https://opengameart.org/sites/default/files/swishes.zip",
+      "sha256": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-garb": {
+      "title": "Footsteps Leather, Cloth, Armor",
+      "author": "HaelDB",
+      "url": "https://opengameart.org/node/6197",
+      "archive": "footsteps.zip",
+      "download": "https://opengameart.org/sites/default/files/footsteps.zip",
+      "sha256": "94b5155d119d9378315c2b4457c00098d78a36f2a2c436d5145687d1d3bad257",
+      "license_evidence": "The creator lists CC0 and OGA-BY 3.0 as alternatives. CC0 selected under the OpenGameArt FAQ.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-home": {
+      "title": "202 More Sound Effects",
+      "author": "OwlishMedia",
+      "url": "https://opengameart.org/content/202-more-sound-effects",
+      "archive": "MoreSounds.zip",
+      "download": "https://opengameart.org/sites/default/files/MoreSounds.zip",
+      "sha256": "9428c1437137d9ea06ba94e13da12488d4c57990a1c32d83db9e7707e69fb3af",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    },
+    "foley-steps-outdoor": {
+      "title": "Essentials Series / Footsteps and Iceland Footsteps",
+      "author": "Nox_Sound_Design",
+      "url": "https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound",
+      "archive": "Essentials_Series_NOX_SOUND.zip",
+      "sha256": "0df9a98cc8d0499787cb3c29f3e278fdacd75ca3e94106828ea8b5c115ae8d3d",
+      "license_evidence": "CC0 specified by the author and in Essentials_Series_NOX_SOUND/Essentials_Series_README.pdf.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected individual takes. FFmpeg float mono, 35 Hz high-pass, 5.5 kHz treble shelf -1.8 dB, onset and tail trim, cosine fades, 35/120 ms event-level matching with sample peaks at or below 0.70. PCM16 32 kHz."
+    }
+  },
+  "events": {
+    "foley_dirt_walk": {
+      "label": "土地慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "dirt",
+        "walk",
+        "footstep",
+        "泥土",
+        "脚步"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Walk/Footsteps_DirtyGround_Walk_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Walk/Footsteps_DirtyGround_Walk_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Walk/Footsteps_DirtyGround_Walk_06.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Walk/Footsteps_DirtyGround_Walk_08.wav"
+      ],
+      "files": [
+        "foley_dirt_walk-01.wav",
+        "foley_dirt_walk-02.wav",
+        "foley_dirt_walk-03.wav",
+        "foley_dirt_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_dirt_run": {
+      "label": "土地奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "dirt",
+        "run",
+        "footstep",
+        "泥土",
+        "跑步"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Run/Footsteps_DirtyGround_Run_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Run/Footsteps_DirtyGround_Run_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Run/Footsteps_DirtyGround_Run_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Run/Footsteps_DirtyGround_Run_07.wav"
+      ],
+      "files": [
+        "foley_dirt_run-01.wav",
+        "foley_dirt_run-02.wav",
+        "foley_dirt_run-03.wav",
+        "foley_dirt_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_dirt_jump": {
+      "label": "土地起跳",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "dirt",
+        "jump",
+        "takeoff",
+        "蹬地",
+        "泥土"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Land/Footsteps_DirtyGround_Jump_Start_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Land/Footsteps_DirtyGround_Jump_Start_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Land/Footsteps_DirtyGround_Jump_Start_03.wav"
+      ],
+      "files": [
+        "foley_dirt_jump-01.wav",
+        "foley_dirt_jump-02.wav",
+        "foley_dirt_jump-03.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_dirt_land": {
+      "label": "土地落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "dirt",
+        "jump",
+        "land",
+        "着地",
+        "泥土"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Land/Footsteps_DirtyGround_Jump_Land_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Land/Footsteps_DirtyGround_Jump_Land_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_DirtyGround/Footsteps_DirtyGround_Land/Footsteps_DirtyGround_Jump_Land_03.wav"
+      ],
+      "files": [
+        "foley_dirt_land-01.wav",
+        "foley_dirt_land-02.wav",
+        "foley_dirt_land-03.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_catwalk": {
+      "label": "金属板行走",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "metal",
+        "walk",
+        "footstep",
+        "金属",
+        "脚步"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Walk/Footsteps_MetalV1_Walk_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Walk/Footsteps_MetalV1_Walk_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Walk/Footsteps_MetalV1_Walk_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Walk/Footsteps_MetalV1_Walk_07.wav"
+      ],
+      "files": [
+        "foley_catwalk-01.wav",
+        "foley_catwalk-02.wav",
+        "foley_catwalk-03.wav",
+        "foley_catwalk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_catrun": {
+      "label": "金属板奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "metal",
+        "run",
+        "footstep",
+        "金属",
+        "跑步"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Run/Footsteps_MetalV1_Run_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Run/Footsteps_MetalV1_Run_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Run/Footsteps_MetalV1_Run_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Run/Footsteps_MetalV1_Run_08.wav"
+      ],
+      "files": [
+        "foley_catrun-01.wav",
+        "foley_catrun-02.wav",
+        "foley_catrun-03.wav",
+        "foley_catrun-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_metal_land": {
+      "label": "金属板落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "metal",
+        "jump",
+        "land",
+        "金属",
+        "着地"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Jump/Footsteps_MetalV1_Jump_Land_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Jump/Footsteps_MetalV1_Jump_Land_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Jump/Footsteps_MetalV1_Jump_Land_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Jump/Footsteps_MetalV1_Jump_Land_02.wav"
+      ],
+      "files": [
+        "foley_metal_land-01.wav",
+        "foley_metal_land-02.wav",
+        "foley_metal_land-03.wav",
+        "foley_metal_land-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_tall_grass": {
+      "label": "穿过高草",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "grass",
+        "bush",
+        "rustle",
+        "草丛",
+        "穿行"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Foley_Grass/Footsteps_Grass_Tall_Movement_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Foley_Grass/Footsteps_Grass_Tall_Movement_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Foley_Grass/Footsteps_Grass_Tall_Movement_06.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Foley_Grass/Footsteps_Grass_Tall_Movement_08.wav"
+      ],
+      "files": [
+        "foley_tall_grass-01.wav",
+        "foley_tall_grass-02.wav",
+        "foley_tall_grass-03.wav",
+        "foley_tall_grass-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_sand_walk": {
+      "label": "沙地慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "sand",
+        "beach",
+        "footstep",
+        "沙滩",
+        "脚步"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Walk/Footsteps_Sand_Walk_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Walk/Footsteps_Sand_Walk_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Walk/Footsteps_Sand_Walk_06.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Walk/Footsteps_Sand_Walk_07.wav"
+      ],
+      "files": [
+        "foley_sand_walk-01.wav",
+        "foley_sand_walk-02.wav",
+        "foley_sand_walk-03.wav",
+        "foley_sand_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_tile_run": {
+      "label": "瓷砖快步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "tile",
+        "run",
+        "footstep",
+        "瓷砖",
+        "跑步"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Tile/Footsteps_Tile_Run/Footsteps_Tile_Run_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Tile/Footsteps_Tile_Run/Footsteps_Tile_Run_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Tile/Footsteps_Tile_Run/Footsteps_Tile_Run_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Tile/Footsteps_Tile_Run/Footsteps_Tile_Run_05.wav"
+      ],
+      "files": [
+        "foley_tile_run-01.wav",
+        "foley_tile_run-02.wav",
+        "foley_tile_run-03.wav",
+        "foley_tile_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_frost_walk": {
+      "label": "冻砾石脚步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "frozen",
+        "gravel",
+        "footstep",
+        "冰面",
+        "碎石",
+        "走路"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Gravel_Frozen_Mono_01.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Gravel_Frozen_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Gravel_Frozen_Mono_07.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Gravel_Frozen_Mono_08.wav"
+      ],
+      "files": [
+        "foley_frost_walk-01.wav",
+        "foley_frost_walk-02.wav",
+        "foley_frost_walk-03.wav",
+        "foley_frost_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_pebble_run": {
+      "label": "卵石滩奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "black",
+        "pebble",
+        "run",
+        "鹅卵石",
+        "跑步"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Black_Pebble_Mono_02.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Black_Pebble_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Black_Pebble_Mono_06.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Black_Pebble_Mono_07.wav"
+      ],
+      "files": [
+        "foley_pebble_run-01.wav",
+        "foley_pebble_run-02.wav",
+        "foley_pebble_run-03.wav",
+        "foley_pebble_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_pool_land": {
+      "label": "跳入浅水",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "water",
+        "jump",
+        "splash",
+        "水花",
+        "入水"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Jump/Footsteps_Water_Jump_Big_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Jump/Footsteps_Water_Jump_Big_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Jump/Footsteps_Water_Jump_Big_02.wav"
+      ],
+      "files": [
+        "foley_pool_land-01.wav",
+        "foley_pool_land-02.wav",
+        "foley_pool_land-03.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_snow_land": {
+      "label": "硬雪落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "snow",
+        "jump",
+        "land",
+        "硬雪",
+        "着地"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Jump/Footsteps_Snow_Hard_Jump_Land_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Jump/Footsteps_Snow_Hard_Jump_Land_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Jump/Footsteps_Snow_Hard_Jump_Land_05.wav"
+      ],
+      "files": [
+        "foley_snow_land-01.wav",
+        "foley_snow_land-02.wav",
+        "foley_snow_land-03.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_step_cloth": {
+      "label": "布衣轻步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "cloth",
+        "light",
+        "step",
+        "脚步",
+        "衣料"
+      ],
+      "originals": [
+        "footsteps/step_cloth1.ogg",
+        "footsteps/step_cloth2.ogg",
+        "footsteps/step_cloth3.ogg",
+        "footsteps/step_cloth4.ogg"
+      ],
+      "files": [
+        "foley_step_cloth-01.wav",
+        "foley_step_cloth-02.wav",
+        "foley_step_cloth-03.wav",
+        "foley_step_cloth-04.wav"
+      ],
+      "sources": [
+        "foley-garb"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_step_leather": {
+      "label": "皮革摩擦脚步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "leather",
+        "step",
+        "gear",
+        "脚步",
+        "皮衣"
+      ],
+      "originals": [
+        "footsteps/step_lth2.ogg",
+        "footsteps/step_lth4.ogg",
+        "footsteps/step_lth33.ogg",
+        "footsteps/step_lth1.ogg"
+      ],
+      "files": [
+        "foley_step_leather-01.wav",
+        "foley_step_leather-02.wav",
+        "foley_step_leather-03.wav",
+        "foley_step_leather-04.wav"
+      ],
+      "sources": [
+        "foley-garb"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_step_armor": {
+      "label": "甲片行进声",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "armor",
+        "metal",
+        "march",
+        "step",
+        "脚步",
+        "铠甲"
+      ],
+      "originals": [
+        "footsteps/step_metal.ogg",
+        "footsteps/step_metal (2).ogg",
+        "footsteps/step_metal (3).ogg",
+        "footsteps/step_metal (4).ogg"
+      ],
+      "files": [
+        "foley_step_armor-01.wav",
+        "foley_step_armor-02.wav",
+        "foley_step_armor-03.wav",
+        "foley_step_armor-04.wav"
+      ],
+      "sources": [
+        "foley-garb"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_step_leaves": {
+      "label": "落叶踩碎",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "footstep",
+        "forest",
+        "dry",
+        "crunch",
+        "树叶",
+        "脚步",
+        "森林"
+      ],
+      "originals": [
+        "leaves01.ogg",
+        "leaves02.ogg"
+      ],
+      "files": [
+        "foley_step_leaves-01.wav",
+        "foley_step_leaves-02.wav"
+      ],
+      "sources": [
+        "foley-steps"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_step_floor": {
+      "label": "硬木地板轻步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "footstep",
+        "floor",
+        "dry",
+        "硬底",
+        "木地板",
+        "轻步"
+      ],
+      "originals": [
+        "wood02.ogg",
+        "wood01.ogg",
+        "wood03.ogg"
+      ],
+      "files": [
+        "foley_step_floor-01.wav",
+        "foley_step_floor-02.wav",
+        "foley_step_floor-03.wav"
+      ],
+      "sources": [
+        "foley-steps"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_step_wood": {
+      "label": "踩木板的闷响",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "footstep",
+        "timber",
+        "hollow",
+        "木板",
+        "踩踏",
+        "脚步"
+      ],
+      "originals": [
+        "sfx100v2_footstep_wood_01.ogg",
+        "sfx100v2_footstep_wood_03.ogg",
+        "sfx100v2_footstep_wood_02.ogg",
+        "sfx100v2_footstep_wood_04.ogg"
+      ],
+      "files": [
+        "foley_step_wood-01.wav",
+        "foley_step_wood-02.wav",
+        "foley_step_wood-03.wav",
+        "foley_step_wood-04.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_step_wet": {
+      "label": "湿地落脚",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "puddle",
+        "splash",
+        "wet",
+        "脚步",
+        "水洼",
+        "踩水"
+      ],
+      "originals": [
+        "sfx100v2_footstep_wet_01.ogg",
+        "sfx100v2_footstep_wet_02.ogg",
+        "sfx100v2_footstep_wet_03.ogg"
+      ],
+      "files": [
+        "foley_step_wet-01.wav",
+        "foley_step_wet-02.wav",
+        "foley_step_wet-03.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_step_scrape": {
+      "label": "鞋底擦地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "footstep",
+        "scuff",
+        "skid",
+        "脚步",
+        "摩擦",
+        "滑步"
+      ],
+      "originals": [
+        "sfx100v2_footstep_01.ogg",
+        "sfx100v2_footstep_02.ogg"
+      ],
+      "files": [
+        "foley_step_scrape-01.wav",
+        "foley_step_scrape-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_swish_wide": {
+      "label": "低沉挥动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "swing",
+        "swish",
+        "whoosh",
+        "heavy",
+        "破风",
+        "甩动"
+      ],
+      "originals": [
+        "swishes/swish-3.wav",
+        "swishes/swish-1.wav",
+        "swishes/swish-7.wav",
+        "swishes/swish-5.wav",
+        "swishes/swish-9.wav",
+        "swishes/swish-8.wav"
+      ],
+      "files": [
+        "foley_swish_wide-01.wav",
+        "foley_swish_wide-02.wav",
+        "foley_swish_wide-03.wav",
+        "foley_swish_wide-04.wav",
+        "foley_swish_wide-05.wav",
+        "foley_swish_wide-06.wav"
+      ],
+      "sources": [
+        "foley-swish"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_swish_light": {
+      "label": "轻盈划过",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "swing",
+        "swish",
+        "whoosh",
+        "light",
+        "破风",
+        "快挥"
+      ],
+      "originals": [
+        "swishes/swish-10.wav",
+        "swishes/swish-11.wav",
+        "swishes/swish-12.wav",
+        "swishes/swish-13.wav"
+      ],
+      "files": [
+        "foley_swish_light-01.wav",
+        "foley_swish_light-02.wav",
+        "foley_swish_light-03.wav",
+        "foley_swish_light-04.wav"
+      ],
+      "sources": [
+        "foley-swish"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_cloth_sweep": {
+      "label": "布料翻动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "cloth",
+        "fabric",
+        "swish",
+        "抖开",
+        "衣料",
+        "摩擦"
+      ],
+      "originals": [
+        "Cloth/Cloth_02.wav",
+        "Cloth/Cloth_03.wav",
+        "Cloth/Cloth_01.wav"
+      ],
+      "files": [
+        "foley_cloth_sweep-01.wav",
+        "foley_cloth_sweep-02.wav",
+        "foley_cloth_sweep-03.wav"
+      ],
+      "sources": [
+        "foley-home"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_cloth_drop": {
+      "label": "布料闷落",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "cloth",
+        "fabric",
+        "fall",
+        "衣物",
+        "放下",
+        "落地"
+      ],
+      "originals": [
+        "Cloth/Cloth_04.wav",
+        "Cloth/Cloth_05.wav",
+        "Cloth/Cloth_07.wav"
+      ],
+      "files": [
+        "foley_cloth_drop-01.wav",
+        "foley_cloth_drop-02.wav",
+        "foley_cloth_drop-03.wav"
+      ],
+      "sources": [
+        "foley-home"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_latch": {
+      "label": "门闩拨动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "latch",
+        "handle",
+        "click",
+        "门把手",
+        "开门"
+      ],
+      "originals": [
+        "sfx100v2_door_02.ogg",
+        "sfx100v2_door_04.ogg",
+        "sfx100v2_door_05.ogg"
+      ],
+      "files": [
+        "foley_latch-01.wav",
+        "foley_latch-02.wav",
+        "foley_latch-03.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_shut": {
+      "label": "合门轻响",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "door",
+        "close",
+        "shut",
+        "木门",
+        "关门"
+      ],
+      "originals": [
+        "sfx100v2_door_01.ogg",
+        "sfx100v2_door_03.ogg"
+      ],
+      "files": [
+        "foley_shut-01.wav",
+        "foley_shut-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_hinge": {
+      "label": "门轴转动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "door",
+        "open",
+        "hinge",
+        "开门",
+        "门轴"
+      ],
+      "originals": [
+        "door_open_01.ogg",
+        "metal_open_01.ogg"
+      ],
+      "files": [
+        "foley_hinge-01.wav",
+        "foley_hinge-02.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_wood_close": {
+      "label": "木门扣合",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "wooden",
+        "door",
+        "shut",
+        "关门",
+        "木门"
+      ],
+      "originals": [
+        "wood_close_01.ogg",
+        "wood_close_02.ogg"
+      ],
+      "files": [
+        "foley_wood_close-01.wav",
+        "foley_wood_close-02.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_door_bump": {
+      "label": "木门撞框",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "door",
+        "slam",
+        "heavy",
+        "撞门",
+        "重关"
+      ],
+      "originals": [
+        "wood_slam_01.ogg",
+        "wood_slam_03.ogg",
+        "wood_slam_04.ogg"
+      ],
+      "files": [
+        "foley_door_bump-01.wav",
+        "foley_door_bump-02.wav",
+        "foley_door_bump-03.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_steel_close": {
+      "label": "铁门碰合",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "metal",
+        "shut",
+        "door",
+        "金属门",
+        "关门"
+      ],
+      "originals": [
+        "metal_close_01.ogg",
+        "metal_slam_01.ogg"
+      ],
+      "files": [
+        "foley_steel_close-01.wav",
+        "foley_steel_close-02.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_keys": {
+      "label": "钥匙串晃动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "keys",
+        "jingle",
+        "pocket",
+        "摇动",
+        "携带"
+      ],
+      "originals": [
+        "keys_04.ogg",
+        "keys_06.ogg",
+        "keys_07.ogg",
+        "keys_05.ogg"
+      ],
+      "files": [
+        "foley_keys-01.wav",
+        "foley_keys-02.wav",
+        "foley_keys-03.wav",
+        "foley_keys-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_keys_grab": {
+      "label": "抓起钥匙",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "keys",
+        "grab",
+        "pickup",
+        "拾取",
+        "金属"
+      ],
+      "originals": [
+        "keys_01.ogg",
+        "keys_03.ogg",
+        "keys_02.ogg"
+      ],
+      "files": [
+        "foley_keys_grab-01.wav",
+        "foley_keys_grab-02.wav",
+        "foley_keys_grab-03.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_parts": {
+      "label": "零件晃动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "item",
+        "inventory",
+        "rattle",
+        "移动",
+        "拾取",
+        "零件"
+      ],
+      "originals": [
+        "sfx100v2_items_01.ogg",
+        "sfx100v2_items_02.ogg"
+      ],
+      "files": [
+        "foley_parts-01.wav",
+        "foley_parts-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_clip": {
+      "label": "小扣件弹响",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "clasp",
+        "click",
+        "snap",
+        "扣子",
+        "快扣",
+        "物品"
+      ],
+      "originals": [
+        "sfx100v2_misc_14.ogg",
+        "sfx100v2_misc_17.ogg",
+        "sfx100v2_misc_19.ogg",
+        "sfx100v2_misc_20.ogg"
+      ],
+      "files": [
+        "foley_clip-01.wav",
+        "foley_clip-02.wav",
+        "foley_clip-03.wav",
+        "foley_clip-04.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_lock_slide": {
+      "label": "卡扣滑动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "slide",
+        "latch",
+        "hardware",
+        "锁扣",
+        "拉动"
+      ],
+      "originals": [
+        "sfx100v2_misc_15.ogg",
+        "sfx100v2_misc_16.ogg"
+      ],
+      "files": [
+        "foley_lock_slide-01.wav",
+        "foley_lock_slide-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_switch": {
+      "label": "拨片回弹",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "switch",
+        "snap",
+        "click",
+        "开关"
+      ],
+      "originals": [
+        "sfx100v2_switch_01.ogg",
+        "sfx100v2_switch_02.ogg"
+      ],
+      "files": [
+        "foley_switch-01.wav",
+        "foley_switch-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_open_lock": {
+      "label": "开锁转动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "lock",
+        "turn",
+        "unlock",
+        "钥匙",
+        "解锁"
+      ],
+      "originals": [
+        "sfx100v2_lock_open_01.ogg",
+        "sfx100v2_misc_13.ogg"
+      ],
+      "files": [
+        "foley_open_lock-01.wav",
+        "foley_open_lock-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_crumple": {
+      "label": "揉搓翻动",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "rustle",
+        "rummage",
+        "crinkle",
+        "翻找",
+        "背包",
+        "摩擦"
+      ],
+      "originals": [
+        "sfx100v2_misc_32.ogg",
+        "sfx100v2_misc_33.ogg",
+        "sfx100v2_misc_34.ogg",
+        "sfx100v2_misc_35.ogg"
+      ],
+      "files": [
+        "foley_crumple-01.wav",
+        "foley_crumple-02.wav",
+        "foley_crumple-03.wav",
+        "foley_crumple-04.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_scrape": {
+      "label": "短促刮擦",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "scrape",
+        "slide",
+        "metal",
+        "拉动",
+        "金属"
+      ],
+      "originals": [
+        "sfx100v2_metal_03.ogg",
+        "sfx100v2_metal_04.ogg"
+      ],
+      "files": [
+        "foley_scrape-01.wav",
+        "foley_scrape-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_hiss": {
+      "label": "短促放气",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "hiss",
+        "air",
+        "pressure",
+        "气流",
+        "放气"
+      ],
+      "originals": [
+        "sfx100v2_air_03.ogg",
+        "sfx100v2_misc_05.ogg"
+      ],
+      "files": [
+        "foley_hiss-01.wav",
+        "foley_hiss-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_pump": {
+      "label": "气流喷出",
+      "group": "foley",
+      "tags": [
+        "动作",
+        "air",
+        "jet",
+        "release",
+        "喷气",
+        "泄压"
+      ],
+      "originals": [
+        "sfx100v2_air_02.ogg",
+        "sfx100v2_misc_02.ogg"
+      ],
+      "files": [
+        "foley_pump-01.wav",
+        "foley_pump-02.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.61,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_hammer": {
+      "label": "锤击金属",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "hammer",
+        "strike",
+        "steel",
+        "锻造",
+        "铁锤"
+      ],
+      "originals": [
+        "hammer_01.ogg",
+        "hammer_04.ogg",
+        "hammer_02.ogg",
+        "hammer_03.ogg"
+      ],
+      "files": [
+        "foley_hammer-01.wav",
+        "foley_hammer-02.wav",
+        "foley_hammer-03.wav",
+        "foley_hammer-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_sheet_hit": {
+      "label": "薄金属片敲击",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "sheet",
+        "tin",
+        "strike",
+        "铁皮",
+        "敲打",
+        "薄板"
+      ],
+      "originals": [
+        "metal_sheet_01.ogg",
+        "metal_sheet_02.ogg",
+        "metal_sheet_04.ogg",
+        "metal_sheet_05.ogg"
+      ],
+      "files": [
+        "foley_sheet_hit-01.wav",
+        "foley_sheet_hit-02.wav",
+        "foley_sheet_hit-03.wav",
+        "foley_sheet_hit-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_sheet_flex": {
+      "label": "金属板震颤",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "sheet",
+        "flex",
+        "rattle",
+        "铁板",
+        "晃动"
+      ],
+      "originals": [
+        "metal_sheet_03.ogg",
+        "metal_sheet_06.ogg"
+      ],
+      "files": [
+        "foley_sheet_flex-01.wav",
+        "foley_sheet_flex-02.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_tick": {
+      "label": "金属尖响",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "metal",
+        "clink",
+        "sharp",
+        "碰击",
+        "铛"
+      ],
+      "originals": [
+        "metal_hit_02.ogg",
+        "metal_hit_04.ogg",
+        "metal_hit_05.ogg"
+      ],
+      "files": [
+        "foley_tick-01.wav",
+        "foley_tick-02.wav",
+        "foley_tick-03.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_spring": {
+      "label": "弹簧回弹",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "spring",
+        "twang",
+        "bounce",
+        "弹回",
+        "抖动"
+      ],
+      "originals": [
+        "metal_spring_01.ogg",
+        "metal_spring_02.ogg"
+      ],
+      "files": [
+        "foley_spring-01.wav",
+        "foley_spring-02.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_tool_clink": {
+      "label": "工具轻碰",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "tool",
+        "clink",
+        "tap",
+        "工具箱",
+        "小工具"
+      ],
+      "originals": [
+        "tools_01.ogg",
+        "tools_02.ogg",
+        "tools_03.ogg",
+        "tools_06.ogg"
+      ],
+      "files": [
+        "foley_tool_clink-01.wav",
+        "foley_tool_clink-02.wav",
+        "foley_tool_clink-03.wav",
+        "foley_tool_clink-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_tool_shift": {
+      "label": "工具翻动",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "tool",
+        "shift",
+        "rummage",
+        "工具箱",
+        "翻找"
+      ],
+      "originals": [
+        "tools_04.ogg",
+        "tools_05.ogg",
+        "tools_08.ogg",
+        "tools_09.ogg"
+      ],
+      "files": [
+        "foley_tool_shift-01.wav",
+        "foley_tool_shift-02.wav",
+        "foley_tool_shift-03.wav",
+        "foley_tool_shift-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_tool_scatter": {
+      "label": "工具散落",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "tool",
+        "clatter",
+        "scatter",
+        "工具",
+        "掉落"
+      ],
+      "originals": [
+        "tools_10.ogg",
+        "tools_11.ogg",
+        "tools_12.ogg"
+      ],
+      "files": [
+        "foley_tool_scatter-01.wav",
+        "foley_tool_scatter-02.wav",
+        "foley_tool_scatter-03.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_heavy_drop": {
+      "label": "金属重物落地",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "metal",
+        "heavy",
+        "fall",
+        "clatter",
+        "摔落",
+        "重物"
+      ],
+      "originals": [
+        "bfh1_metal_falling_01.ogg",
+        "bfh1_metal_falling_02.ogg"
+      ],
+      "files": [
+        "foley_heavy_drop-01.wav",
+        "foley_heavy_drop-02.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_part_drop": {
+      "label": "小金属件掉落",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "metal",
+        "drop",
+        "small",
+        "part",
+        "掉落",
+        "零件"
+      ],
+      "originals": [
+        "bfh1_metal_falling_03.ogg",
+        "bfh1_metal_falling_04.ogg",
+        "bfh1_metal_falling_05.ogg"
+      ],
+      "files": [
+        "foley_part_drop-01.wav",
+        "foley_part_drop-02.wav",
+        "foley_part_drop-03.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_clatter": {
+      "label": "金属物滚落",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "metal",
+        "rattle",
+        "fall",
+        "roll",
+        "金属",
+        "落地"
+      ],
+      "originals": [
+        "metal_falling_01.ogg",
+        "metal_falling_02.ogg"
+      ],
+      "files": [
+        "foley_clatter-01.wav",
+        "foley_clatter-02.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_dent": {
+      "label": "钝击铁器",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "metal",
+        "knock",
+        "impact",
+        "硬碰",
+        "铁器"
+      ],
+      "originals": [
+        "bfh1_metal_hit_02.ogg",
+        "bfh1_metal_hit_04.ogg",
+        "bfh1_metal_hit_05.ogg",
+        "bfh1_metal_hit_06.ogg"
+      ],
+      "files": [
+        "foley_dent-01.wav",
+        "foley_dent-02.wav",
+        "foley_dent-03.wav",
+        "foley_dent-04.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_ring": {
+      "label": "金属振铃",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "ring",
+        "chime",
+        "resonant",
+        "金属",
+        "共振"
+      ],
+      "originals": [
+        "wood_and_metal_vol.2/metal3.aif",
+        "wood_and_metal_vol.2/metal4.aif",
+        "wood_and_metal_vol.2/metal5.aif",
+        "wood_and_metal_vol.2/metal7.aif"
+      ],
+      "files": [
+        "foley_ring-01.wav",
+        "foley_ring-02.wav",
+        "foley_ring-03.wav",
+        "foley_ring-04.wav"
+      ],
+      "sources": [
+        "foley-mine"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_scrape_ring": {
+      "label": "金属划碰",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "scrape",
+        "ring",
+        "clang",
+        "铁器",
+        "刮擦"
+      ],
+      "originals": [
+        "wood_and_metal_vol.2/metal1.aif",
+        "wood_and_metal_vol.2/metal8.aif",
+        "wood_and_metal_vol.2/metal9.aif"
+      ],
+      "files": [
+        "foley_scrape_ring-01.wav",
+        "foley_scrape_ring-02.wav",
+        "foley_scrape_ring-03.wav"
+      ],
+      "sources": [
+        "foley-mine"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_tinkle": {
+      "label": "金属碎响",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "metal",
+        "jangle",
+        "small",
+        "零件",
+        "细碎"
+      ],
+      "originals": [
+        "misc_10.ogg",
+        "misc_12.ogg",
+        "misc_13.ogg",
+        "misc_16.ogg",
+        "misc_17.ogg"
+      ],
+      "files": [
+        "foley_tinkle-01.wav",
+        "foley_tinkle-02.wav",
+        "foley_tinkle-03.wav",
+        "foley_tinkle-04.wav",
+        "foley_tinkle-05.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_hard_snap": {
+      "label": "硬物脆击",
+      "group": "foley",
+      "tags": [
+        "金属",
+        "sharp",
+        "snap",
+        "hard",
+        "清脆",
+        "硬碰"
+      ],
+      "originals": [
+        "bfh1_hit_10.ogg",
+        "bfh1_hit_11.ogg",
+        "bfh1_hit_12.ogg",
+        "bfh1_hit_13.ogg"
+      ],
+      "files": [
+        "foley_hard_snap-01.wav",
+        "foley_hard_snap-02.wav",
+        "foley_hard_snap-03.wav",
+        "foley_hard_snap-04.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.62,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.039,
+      "priority": 3
+    },
+    "foley_splinter": {
+      "label": "木材劈裂",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "split",
+        "snap",
+        "木板",
+        "断裂"
+      ],
+      "originals": [
+        "wood_breaking_01.ogg",
+        "wood_breaking_02.ogg",
+        "wood_slam_02.ogg"
+      ],
+      "files": [
+        "foley_splinter-01.wav",
+        "foley_splinter-02.wav",
+        "foley_splinter-03.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_fracture": {
+      "label": "木头折断",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "crack",
+        "fracture",
+        "树枝",
+        "断裂"
+      ],
+      "originals": [
+        "bfh1_wood_breaking_01.ogg",
+        "bfh1_wood_breaking_02.ogg",
+        "bfh1_wood_breaking_03.ogg",
+        "bfh1_wood_breaking_04.ogg"
+      ],
+      "files": [
+        "foley_fracture-01.wav",
+        "foley_fracture-02.wav",
+        "foley_fracture-03.wav",
+        "foley_fracture-04.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_crack": {
+      "label": "木头细裂",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "snap",
+        "crack",
+        "木材",
+        "开裂"
+      ],
+      "originals": [
+        "wood_cracking_01.ogg",
+        "wood_cracking_03.ogg",
+        "wood_cracking_04.ogg"
+      ],
+      "files": [
+        "foley_crack-01.wav",
+        "foley_crack-02.wav",
+        "foley_crack-03.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_flex": {
+      "label": "木材挤压",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "pressure",
+        "creak",
+        "木板",
+        "吱响"
+      ],
+      "originals": [
+        "wood_squeak_01.ogg",
+        "wood_squeak_02.ogg"
+      ],
+      "files": [
+        "foley_flex-01.wav",
+        "foley_flex-02.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_knock": {
+      "label": "木面轻叩",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "rap",
+        "tap",
+        "木板",
+        "轻敲"
+      ],
+      "originals": [
+        "wood_hit_03.ogg",
+        "wood_hit_04.ogg",
+        "wood_hit_06.ogg",
+        "wood_hit_01.ogg"
+      ],
+      "files": [
+        "foley_knock-01.wav",
+        "foley_knock-02.wav",
+        "foley_knock-03.wav",
+        "foley_knock-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_hollow": {
+      "label": "空心木块碰响",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "hollow",
+        "knock",
+        "空心",
+        "撞击"
+      ],
+      "originals": [
+        "wood_hit_05.ogg",
+        "wood_hit_07.ogg",
+        "wood_hit_08.ogg",
+        "wood_hit_09.ogg"
+      ],
+      "files": [
+        "foley_hollow-01.wav",
+        "foley_hollow-02.wav",
+        "foley_hollow-03.wav",
+        "foley_hollow-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_mallet": {
+      "label": "木锤敲击",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "mallet",
+        "hit",
+        "木槌",
+        "砸木头"
+      ],
+      "originals": [
+        "wood_hammer_01.ogg",
+        "wood_hammer_02.ogg"
+      ],
+      "files": [
+        "foley_mallet-01.wav",
+        "foley_mallet-02.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_wood_drop": {
+      "label": "木件坠地",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "drop",
+        "fall",
+        "wood",
+        "木块",
+        "掉落"
+      ],
+      "originals": [
+        "wood_falling_01.ogg",
+        "wood_falling_02.ogg",
+        "wood_falling_04.ogg",
+        "wood_falling_06.ogg"
+      ],
+      "files": [
+        "foley_wood_drop-01.wav",
+        "foley_wood_drop-02.wav",
+        "foley_wood_drop-03.wav",
+        "foley_wood_drop-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_wood_roll": {
+      "label": "木块翻滚",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "roll",
+        "wood",
+        "tumble",
+        "木块",
+        "弹跳"
+      ],
+      "originals": [
+        "wood_falling_03.ogg",
+        "wood_falling_05.ogg",
+        "wood_misc_09.ogg"
+      ],
+      "files": [
+        "foley_wood_roll-01.wav",
+        "foley_wood_roll-02.wav",
+        "foley_wood_roll-03.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_wood_shift": {
+      "label": "拖动木件",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "slide",
+        "wood",
+        "scrape",
+        "木头",
+        "拖拽"
+      ],
+      "originals": [
+        "wood_misc_05.ogg",
+        "wood_misc_06.ogg",
+        "wood_misc_07.ogg",
+        "wood_misc_08.ogg"
+      ],
+      "files": [
+        "foley_wood_shift-01.wav",
+        "foley_wood_shift-02.wav",
+        "foley_wood_shift-03.wav",
+        "foley_wood_shift-04.wav"
+      ],
+      "sources": [
+        "foley-grain"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_wood_rattle": {
+      "label": "短木件摇响",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "rattle",
+        "plank",
+        "晃动",
+        "木块"
+      ],
+      "originals": [
+        "sfx100v2_wood_01.ogg",
+        "sfx100v2_wood_02.ogg",
+        "sfx100v2_wood_03.ogg"
+      ],
+      "files": [
+        "foley_wood_rattle-01.wav",
+        "foley_wood_rattle-02.wav",
+        "foley_wood_rattle-03.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_deep_hit": {
+      "label": "木板闷击",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "thump",
+        "blunt",
+        "闷响",
+        "撞击"
+      ],
+      "originals": [
+        "bfh1_wood_hit_01.ogg",
+        "bfh1_wood_hit_02.ogg",
+        "bfh1_wood_hit_03.ogg"
+      ],
+      "files": [
+        "foley_deep_hit-01.wav",
+        "foley_deep_hit-02.wav",
+        "foley_deep_hit-03.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_block": {
+      "label": "木块对碰",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "blocks",
+        "knock",
+        "木块",
+        "清脆"
+      ],
+      "originals": [
+        "wood_and_metal_vol.2/wood5.aif",
+        "wood_and_metal_vol.2/wood6.aif",
+        "wood_and_metal_vol.2/wood7.aif",
+        "wood_and_metal_vol.2/wood10.aif",
+        "wood_and_metal_vol.2/wood14.aif"
+      ],
+      "files": [
+        "foley_block-01.wav",
+        "foley_block-02.wav",
+        "foley_block-03.wav",
+        "foley_block-04.wav",
+        "foley_block-05.wav"
+      ],
+      "sources": [
+        "foley-mine"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_bounce": {
+      "label": "木块连跳",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "bounce",
+        "clack",
+        "wood",
+        "木块",
+        "弹跳"
+      ],
+      "originals": [
+        "wood_and_metal_vol.2/wood3.aif",
+        "wood_and_metal_vol.2/wood4.aif",
+        "wood_and_metal_vol.2/wood8.aif",
+        "wood_and_metal_vol.2/wood9.aif",
+        "wood_and_metal_vol.2/wood12.aif"
+      ],
+      "files": [
+        "foley_bounce-01.wav",
+        "foley_bounce-02.wav",
+        "foley_bounce-03.wav",
+        "foley_bounce-04.wav",
+        "foley_bounce-05.wav"
+      ],
+      "sources": [
+        "foley-mine"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_clack": {
+      "label": "木条弹响",
+      "group": "foley",
+      "tags": [
+        "木材",
+        "wood",
+        "click",
+        "baton",
+        "轻撞",
+        "木棍"
+      ],
+      "originals": [
+        "wood_and_metal_vol.2/wood11.aif",
+        "wood_and_metal_vol.2/wood13.aif",
+        "wood_and_metal_vol.2/wood15.aif",
+        "wood_and_metal_vol.2/wood16.aif",
+        "wood_and_metal_vol.2/wood17.aif"
+      ],
+      "files": [
+        "foley_clack-01.wav",
+        "foley_clack-02.wav",
+        "foley_clack-03.wav",
+        "foley_clack-04.wav",
+        "foley_clack-05.wav"
+      ],
+      "sources": [
+        "foley-mine"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.034,
+      "priority": 3
+    },
+    "foley_stone_snap": {
+      "label": "岩石崩碎",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "rock",
+        "break",
+        "debris",
+        "碎石",
+        "开裂"
+      ],
+      "originals": [
+        "bfh1_rock_breaking_01.ogg",
+        "bfh1_rock_breaking_02.ogg",
+        "bfh1_rock_breaking_03.ogg"
+      ],
+      "files": [
+        "foley_stone_snap-01.wav",
+        "foley_stone_snap-02.wav",
+        "foley_stone_snap-03.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_stone_roll": {
+      "label": "石块滚落",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "rock",
+        "tumble",
+        "roll",
+        "落石",
+        "滚动"
+      ],
+      "originals": [
+        "bfh1_rock_falling_01.ogg",
+        "bfh1_rock_falling_02.ogg",
+        "bfh1_rock_falling_03.ogg"
+      ],
+      "files": [
+        "foley_stone_roll-01.wav",
+        "foley_stone_roll-02.wav",
+        "foley_stone_roll-03.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_chip": {
+      "label": "石屑落下",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "chip",
+        "drop",
+        "stone",
+        "砂石",
+        "碎石"
+      ],
+      "originals": [
+        "bfh1_rock_falling_04.ogg",
+        "bfh1_rock_falling_05.ogg",
+        "bfh1_rock_falling_06.ogg",
+        "bfh1_rock_falling_07.ogg",
+        "bfh1_rock_falling_08.ogg"
+      ],
+      "files": [
+        "foley_chip-01.wav",
+        "foley_chip-02.wav",
+        "foley_chip-03.wav",
+        "foley_chip-04.wav",
+        "foley_chip-05.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_rubble": {
+      "label": "碎石相碰",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "rock",
+        "collide",
+        "rattle",
+        "碎石",
+        "落石"
+      ],
+      "originals": [
+        "sfx100v2_stones_01.ogg",
+        "sfx100v2_stones_02.ogg",
+        "sfx100v2_stones_03.ogg"
+      ],
+      "files": [
+        "foley_rubble-01.wav",
+        "foley_rubble-02.wav",
+        "foley_rubble-03.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_glass_break": {
+      "label": "玻璃碎裂",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "glass",
+        "smash",
+        "break",
+        "碎片",
+        "破裂"
+      ],
+      "originals": [
+        "bfh1_glass_breaking_01.ogg",
+        "bfh1_glass_breaking_02.ogg",
+        "bfh1_glass_breaking_04.ogg",
+        "bfh1_glass_breaking_05.ogg"
+      ],
+      "files": [
+        "foley_glass_break-01.wav",
+        "foley_glass_break-02.wav",
+        "foley_glass_break-03.wav",
+        "foley_glass_break-04.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_shards": {
+      "label": "碎玻璃散落",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "shards",
+        "scatter",
+        "glass",
+        "碎片",
+        "撒落"
+      ],
+      "originals": [
+        "bfh1_glass_falling_01.ogg",
+        "bfh1_glass_falling_02.ogg",
+        "bfh1_glass_falling_03.ogg"
+      ],
+      "files": [
+        "foley_shards-01.wav",
+        "foley_shards-02.wav",
+        "foley_shards-03.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_glass_clink": {
+      "label": "玻璃轻碰",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "glass",
+        "clink",
+        "ring",
+        "玻璃杯",
+        "轻碰"
+      ],
+      "originals": [
+        "sfx100v2_glass_04.ogg",
+        "sfx100v2_glass_05.ogg",
+        "sfx100v2_glass_06.ogg"
+      ],
+      "files": [
+        "foley_glass_clink-01.wav",
+        "foley_glass_clink-02.wav",
+        "foley_glass_clink-03.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_glass_rattle": {
+      "label": "玻璃器皿相撞",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "glass",
+        "clatter",
+        "rattle",
+        "杯子",
+        "碰撞"
+      ],
+      "originals": [
+        "sfx100v2_glass_01.ogg",
+        "sfx100v2_glass_02.ogg",
+        "sfx100v2_glass_03.ogg"
+      ],
+      "files": [
+        "foley_glass_rattle-01.wav",
+        "foley_glass_rattle-02.wav",
+        "foley_glass_rattle-03.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_break": {
+      "label": "硬物破裂",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "crack",
+        "break",
+        "crunch",
+        "碎裂",
+        "破坏"
+      ],
+      "originals": [
+        "bfh1_breaking_01.ogg",
+        "bfh1_breaking_02.ogg",
+        "bfh1_breaking_03.ogg"
+      ],
+      "files": [
+        "foley_break-01.wav",
+        "foley_break-02.wav",
+        "foley_break-03.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_topple": {
+      "label": "重物倒塌",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "crash",
+        "heavy",
+        "collapse",
+        "垮塌",
+        "重物"
+      ],
+      "originals": [
+        "bfh1_falling_04.ogg",
+        "bfh1_falling_06.ogg",
+        "bfh1_misc_07.ogg"
+      ],
+      "files": [
+        "foley_topple-01.wav",
+        "foley_topple-02.wav",
+        "foley_topple-03.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_tumble": {
+      "label": "杂物跌落",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "debris",
+        "tumble",
+        "clatter",
+        "道具",
+        "滚落"
+      ],
+      "originals": [
+        "bfh1_falling_01.ogg",
+        "bfh1_falling_02.ogg",
+        "bfh1_falling_03.ogg",
+        "bfh1_falling_07.ogg"
+      ],
+      "files": [
+        "foley_tumble-01.wav",
+        "foley_tumble-02.wav",
+        "foley_tumble-03.wav",
+        "foley_tumble-04.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_thump": {
+      "label": "低沉重撞",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "thud",
+        "body",
+        "impact",
+        "重物",
+        "受击"
+      ],
+      "originals": [
+        "bfh1_hit_02.ogg",
+        "bfh1_hit_06.ogg",
+        "bfh1_hit_07.ogg"
+      ],
+      "files": [
+        "foley_thump-01.wav",
+        "foley_thump-02.wav",
+        "foley_thump-03.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_tap": {
+      "label": "轻磕硬物",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "tap",
+        "click",
+        "small",
+        "轻触",
+        "小物件"
+      ],
+      "originals": [
+        "bfh1_hit_04.ogg",
+        "bfh1_hit_05.ogg",
+        "bfh1_hit_08.ogg",
+        "bfh1_hit_09.ogg"
+      ],
+      "files": [
+        "foley_tap-01.wav",
+        "foley_tap-02.wav",
+        "foley_tap-03.wav",
+        "foley_tap-04.wav"
+      ],
+      "sources": [
+        "foley-drop"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_smack": {
+      "label": "短促撞击",
+      "group": "foley",
+      "tags": [
+        "硬物",
+        "smack",
+        "strike",
+        "hit",
+        "拍击",
+        "受击"
+      ],
+      "originals": [
+        "sfx100v2_hit_01.ogg",
+        "sfx100v2_hit_02.ogg",
+        "sfx100v2_hit_03.ogg"
+      ],
+      "files": [
+        "foley_smack-01.wav",
+        "foley_smack-02.wav",
+        "foley_smack-03.wav"
+      ],
+      "sources": [
+        "foley-actions"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 3
+    },
+    "foley_mud_step": {
+      "label": "踩入稀泥",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "mud",
+        "squelch",
+        "step",
+        "脚步",
+        "陷入",
+        "泥地"
+      ],
+      "originals": [
+        "mud_01.ogg",
+        "mud_02.ogg",
+        "mud_04.ogg",
+        "mud_05.ogg",
+        "mud_17.ogg"
+      ],
+      "files": [
+        "foley_mud_step-01.wav",
+        "foley_mud_step-02.wav",
+        "foley_mud_step-03.wav",
+        "foley_mud_step-04.wav",
+        "foley_mud_step-05.wav"
+      ],
+      "sources": [
+        "foley-mud"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_mud_pull": {
+      "label": "拔出泥脚",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "mud",
+        "pull",
+        "suction",
+        "泥地",
+        "黏住",
+        "抬脚"
+      ],
+      "originals": [
+        "mud_12.ogg",
+        "mud_13.ogg",
+        "mud_14.ogg",
+        "mud_19.ogg",
+        "mud_20.ogg"
+      ],
+      "files": [
+        "foley_mud_pull-01.wav",
+        "foley_mud_pull-02.wav",
+        "foley_mud_pull-03.wav",
+        "foley_mud_pull-04.wav",
+        "foley_mud_pull-05.wav"
+      ],
+      "sources": [
+        "foley-mud"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_mud_flick": {
+      "label": "泥浆甩开",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "mud",
+        "flick",
+        "spatter",
+        "甩动",
+        "泥点"
+      ],
+      "originals": [
+        "mud_07.ogg",
+        "mud_09.ogg",
+        "mud_10.ogg",
+        "mud_21.ogg",
+        "mud_22.ogg"
+      ],
+      "files": [
+        "foley_mud_flick-01.wav",
+        "foley_mud_flick-02.wav",
+        "foley_mud_flick-03.wav",
+        "foley_mud_flick-04.wav",
+        "foley_mud_flick-05.wav"
+      ],
+      "sources": [
+        "foley-mud"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_mud_drop": {
+      "label": "泥团落地",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "mud",
+        "drop",
+        "wet",
+        "落泥",
+        "落地"
+      ],
+      "originals": [
+        "mud_03.ogg",
+        "mud_06.ogg",
+        "mud_15.ogg",
+        "mud_16.ogg",
+        "mud_23.ogg"
+      ],
+      "files": [
+        "foley_mud_drop-01.wav",
+        "foley_mud_drop-02.wav",
+        "foley_mud_drop-03.wav",
+        "foley_mud_drop-04.wav",
+        "foley_mud_drop-05.wav"
+      ],
+      "sources": [
+        "foley-mud"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_mud_pop": {
+      "label": "泥泡轻爆",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "mud",
+        "pop",
+        "bubble",
+        "泥浆",
+        "冒泡"
+      ],
+      "originals": [
+        "mud_08.ogg",
+        "mud_11.ogg",
+        "mud_18.ogg",
+        "mud_24.ogg",
+        "mud_25.ogg"
+      ],
+      "files": [
+        "foley_mud_pop-01.wav",
+        "foley_mud_pop-02.wav",
+        "foley_mud_pop-03.wav",
+        "foley_mud_pop-04.wav",
+        "foley_mud_pop-05.wav"
+      ],
+      "sources": [
+        "foley-mud"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_bubble": {
+      "label": "水泡翻涌",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "bubble",
+        "gurgle",
+        "水泡",
+        "气泡"
+      ],
+      "originals": [
+        "bubble_01.ogg",
+        "bubble_02.ogg",
+        "bubble_03.ogg"
+      ],
+      "files": [
+        "foley_bubble-01.wav",
+        "foley_bubble-02.wav",
+        "foley_bubble-03.wav"
+      ],
+      "sources": [
+        "foley-water"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_sticky": {
+      "label": "黏液拉开",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "slime",
+        "sticky",
+        "stretch",
+        "拉丝",
+        "黏液"
+      ],
+      "originals": [
+        "slime_01.ogg",
+        "slime_02.ogg",
+        "slime_07.ogg",
+        "slime_11.ogg",
+        "slime_12.ogg"
+      ],
+      "files": [
+        "foley_sticky-01.wav",
+        "foley_sticky-02.wav",
+        "foley_sticky-03.wav",
+        "foley_sticky-04.wav",
+        "foley_sticky-05.wav"
+      ],
+      "sources": [
+        "foley-water"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_slap": {
+      "label": "黏液拍落",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "slime",
+        "wet",
+        "slap",
+        "黏稠",
+        "拍打"
+      ],
+      "originals": [
+        "slime_04.ogg",
+        "slime_05.ogg",
+        "slime_08.ogg",
+        "slime_09.ogg",
+        "slime_10.ogg"
+      ],
+      "files": [
+        "foley_slap-01.wav",
+        "foley_slap-02.wav",
+        "foley_slap-03.wav",
+        "foley_slap-04.wav",
+        "foley_slap-05.wav"
+      ],
+      "sources": [
+        "foley-water"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_ooze": {
+      "label": "黏液挤出",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "slime",
+        "ooze",
+        "squeeze",
+        "黏液",
+        "流动"
+      ],
+      "originals": [
+        "slime_03.ogg",
+        "slime_06.ogg",
+        "slime_13.ogg",
+        "slime_15.ogg",
+        "slime_16.ogg"
+      ],
+      "files": [
+        "foley_ooze-01.wav",
+        "foley_ooze-02.wav",
+        "foley_ooze-03.wav",
+        "foley_ooze-04.wav",
+        "foley_ooze-05.wav"
+      ],
+      "sources": [
+        "foley-water"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_water_drop": {
+      "label": "水滴轻落",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "drop",
+        "water",
+        "drip",
+        "水珠",
+        "水滴"
+      ],
+      "originals": [
+        "splash_09.ogg",
+        "splash_10.ogg"
+      ],
+      "files": [
+        "foley_water_drop-01.wav",
+        "foley_water_drop-02.wav"
+      ],
+      "sources": [
+        "foley-water"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_water_land": {
+      "label": "落水扑通",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "water",
+        "plunge",
+        "splash",
+        "入水",
+        "溅起"
+      ],
+      "originals": [
+        "splash_02.ogg",
+        "splash_03.ogg",
+        "splash_05.ogg",
+        "splash_11.ogg",
+        "splash_13.ogg"
+      ],
+      "files": [
+        "foley_water_land-01.wav",
+        "foley_water_land-02.wav",
+        "foley_water_land-03.wav",
+        "foley_water_land-04.wav",
+        "foley_water_land-05.wav"
+      ],
+      "sources": [
+        "foley-water"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_spray": {
+      "label": "水花飞散",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "water",
+        "spray",
+        "scatter",
+        "飞溅",
+        "水花"
+      ],
+      "originals": [
+        "splash_01.ogg",
+        "splash_06.ogg",
+        "splash_07.ogg",
+        "splash_08.ogg",
+        "splash_15.ogg"
+      ],
+      "files": [
+        "foley_spray-01.wav",
+        "foley_spray-02.wav",
+        "foley_spray-03.wav",
+        "foley_spray-04.wav",
+        "foley_spray-05.wav"
+      ],
+      "sources": [
+        "foley-water"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "foley_splash": {
+      "label": "液体泼出",
+      "group": "foley",
+      "tags": [
+        "泥水",
+        "water",
+        "slosh",
+        "splash",
+        "泼水",
+        "倒水"
+      ],
+      "originals": [
+        "splash_04.ogg",
+        "splash_12.ogg",
+        "splash_14.ogg"
+      ],
+      "files": [
+        "foley_splash-01.wav",
+        "foley_splash-02.wav",
+        "foley_splash-03.wav"
+      ],
+      "sources": [
+        "foley-water"
+      ],
+      "gain": 0.6,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    }
+  }
+}
