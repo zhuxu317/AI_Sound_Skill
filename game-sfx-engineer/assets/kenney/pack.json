@@ -1,0 +1,158 @@
+{
+  "sources": {
+    "kenney-impact": {
+      "title": "Impact Sounds",
+      "author": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Selected 20 one-shots from kenney_impact-sounds.zip v1.0 (License.txt). Mapped impactMining to stone. Mixed down to mono, trimmed quiet tails and late reflections, smoothed the attack edges, faded out, and peak-normalized each sample to -3 dBFS. Exported as 44.1 kHz 16-bit PCM WAV."
+    }
+  },
+  "events": {
+    "stone": {
+      "tags": [
+        "stone",
+        "石头",
+        "rock",
+        "岩石",
+        "mining",
+        "敲石"
+      ],
+      "files": [
+        "stone-1.wav",
+        "stone-2.wav",
+        "stone-3.wav",
+        "stone-4.wav"
+      ],
+      "originals": [
+        "Audio/impactMining_001.ogg",
+        "Audio/impactMining_004.ogg",
+        "Audio/impactMining_002.ogg",
+        "Audio/impactMining_000.ogg"
+      ],
+      "sources": [
+        "kenney-impact"
+      ],
+      "gain": 0.7,
+      "pitch": 0.03,
+      "voices": 4,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "glass": {
+      "tags": [
+        "glass",
+        "玻璃",
+        "glass tap",
+        "轻敲玻璃"
+      ],
+      "files": [
+        "glass-1.wav",
+        "glass-2.wav",
+        "glass-3.wav",
+        "glass-4.wav"
+      ],
+      "originals": [
+        "Audio/impactGlass_light_000.ogg",
+        "Audio/impactGlass_light_003.ogg",
+        "Audio/impactGlass_light_001.ogg",
+        "Audio/impactGlass_light_004.ogg"
+      ],
+      "sources": [
+        "kenney-impact"
+      ],
+      "gain": 0.64,
+      "pitch": 0.025,
+      "voices": 4,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "wood": {
+      "tags": [
+        "wood",
+        "木头",
+        "木材",
+        "wood knock",
+        "敲木"
+      ],
+      "files": [
+        "wood-1.wav",
+        "wood-2.wav",
+        "wood-3.wav",
+        "wood-4.wav"
+      ],
+      "originals": [
+        "Audio/impactWood_medium_003.ogg",
+        "Audio/impactWood_medium_001.ogg",
+        "Audio/impactWood_medium_002.ogg",
+        "Audio/impactWood_medium_004.ogg"
+      ],
+      "sources": [
+        "kenney-impact"
+      ],
+      "gain": 0.78,
+      "pitch": 0.035,
+      "voices": 4,
+      "cooldown": 0.035,
+      "priority": 2
+    },
+    "plank": {
+      "tags": [
+        "plank",
+        "木板",
+        "board",
+        "木板撞击"
+      ],
+      "files": [
+        "plank-1.wav",
+        "plank-2.wav",
+        "plank-3.wav",
+        "plank-4.wav"
+      ],
+      "originals": [
+        "Audio/impactPlank_medium_000.ogg",
+        "Audio/impactPlank_medium_003.ogg",
+        "Audio/impactPlank_medium_002.ogg",
+        "Audio/impactPlank_medium_001.ogg"
+      ],
+      "sources": [
+        "kenney-impact"
+      ],
+      "gain": 0.65,
+      "pitch": 0.03,
+      "voices": 4,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "soft": {
+      "tags": [
+        "soft",
+        "软物",
+        "cushion",
+        "软垫",
+        "闷响"
+      ],
+      "files": [
+        "soft-1.wav",
+        "soft-2.wav",
+        "soft-3.wav",
+        "soft-4.wav"
+      ],
+      "originals": [
+        "Audio/impactSoft_heavy_000.ogg",
+        "Audio/impactSoft_heavy_003.ogg",
+        "Audio/impactSoft_heavy_001.ogg",
+        "Audio/impactSoft_heavy_004.ogg"
+      ],
+      "sources": [
+        "kenney-impact"
+      ],
+      "gain": 0.57,
+      "pitch": 0.04,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    }
+  }
+}

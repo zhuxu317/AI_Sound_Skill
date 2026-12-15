@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game SFX Engineer"
+  short_description: "为游戏接入实录拟音和分层音效，处理重复、空间感和混音问题"
+  default_prompt: "用 $game-sfx-engineer 为这个游戏制作贴合动作和材质的音效，并验证连续触发时的听感。"

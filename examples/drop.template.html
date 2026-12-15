@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>落球实验 · SFX LAB</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#183839;--line:#d1dcd7;--paper:#f3f5ef;--brass:#ffb56b}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1040px;width:93%;margin:clamp(18px,5vh,64px) auto}
+header,footer,.band,.tune,.switch{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1,p{margin:0}h1{font-size:clamp(30px,4.2vw,54px);line-height:1.25;font-weight:700;letter-spacing:.02em}
+.small{font:600 12px ui-monospace,monospace;letter-spacing:.16em;display:flex;gap:11px;align-items:center;margin-bottom:12px}
+.small:before{content:"";width:25px;height:15px;background:repeating-linear-gradient(90deg,#d26a37 0 3px,transparent 3px 6px);transform:skew(-15deg)}
+header p{margin-top:10px;color:#506962}
+button,input{font:inherit;cursor:pointer;touch-action:manipulation;color:inherit}
+button{border:0;background:transparent;border-radius:9px;padding:11px 20px;font-weight:600;transition:background .14s}
+button:focus-visible,input:focus-visible{outline:3px solid #de742f;outline-offset:3px}
+.switch{gap:4px;flex-wrap:nowrap;padding:4px;background:#e3e9e4;border-radius:13px}
+.switch button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #16343721}
+.stage{position:relative;background:linear-gradient(155deg,#254d4c,#143332 80%);border-radius:24px;overflow:hidden;margin:26px 0 18px;
+box-shadow:0 12px 30px -16px #12393677}
+.stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#afc9b728 .95px,transparent 1.2px);background-size:20px 20px;pointer-events:none}
+canvas{display:block;width:100%;height:clamp(285px,46vh,476px)}
+#pads{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr)}
+#pads button{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:5px;padding:22px 0 16px;border-radius:0;min-width:0;color:#f2f6eb}
+#pads button+button{border-left:1px solid #a3bdb41f}
+#pads kbd{font:500 14px ui-monospace,monospace;color:#dfede3;border:1px solid #9ebbb66b;border-radius:7px;padding:4px 8px}
+#pads span{font-size:17px;letter-spacing:.05em}
+#pads small{display:block;font:11px ui-monospace,monospace;color:#adc6bf;letter-spacing:.1em;margin-top:4px}
+@media(hover:hover){#pads button:hover{background:#ecffff0b}.switch button:hover,#clear:hover{background:#ffffff88}}
+#pads button:active{background:#ffd5a914}
+#pads button:active kbd{color:var(--brass);border-color:currentColor}
+.band{padding:8px 0 22px;border-bottom:1px solid var(--line)}
+#run{background:var(--ink);color:white}#run b{font-size:12px;margin-right:9px;color:var(--brass)}
+#clear{border:1px solid var(--line)}
+.tune{gap:10px}
+label{display:flex;align-items:center;gap:10px;font-size:14px}
+input{accent-color:var(--ink);width:clamp(86px,12vw,150px)}
+output{font:14px ui-monospace,monospace;min-width:4ch;text-align:right}
+footer{font-size:13px;color:#526d67;margin-top:18px}
+#log{font-weight:550;color:#28584b}
+@media(max-width:690px){.switch{width:100%}.switch button,.tune button{flex:1;padding:10px 6px}.stage{margin:14px 0 8px}
+#pads span{font-size:15px}#pads small{font-size:10px}#pads button{padding:14px 0}.tune{width:100%}label{width:100%}input{flex:1}
+header p{font-size:14px}.small{margin:0 0 6px}.band{gap:13px;padding-bottom:14px}footer{gap:6px;margin-top:12px}}
+</style>
+<main>
+  <header>
+    <div><div class="small">SFX LAB / 02</div><h1>落球实验</h1><p>点击轨道或按 1–5 落球。越靠上，碰撞越重。</p></div>
+    <div class="switch" role="group" aria-label="音源">
+      <button id="tone" aria-pressed="false">A　简单电子声</button>
+      <button id="foley" aria-pressed="true">B　材质采样</button>
+    </div>
+  </header>
+  <div class="stage">
+    <canvas id="board" aria-hidden="true"></canvas>
+    <div id="pads"></div>
+  </div>
+  <div class="band">
+    <div class="tune"><button id="run"><b>▶</b>依次落球</button><button id="clear">停止</button></div>
+    <label>音量<input type="range" min="0" max="100" value="55" id="volume"><output id="level">55%</output></label>
+  </div>
+  <footer><span>戴上耳机，听球从左到右落下，再切换音源重播。</span><span id="log" role="status">等待落球</span></footer>
+</main>
+<!--SFX_BUNDLE-->
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id), canvas = $('board'), c = canvas.getContext('2d');
+  const pads = [
+    ['wood','木块',.51,'#e4b277','#89522e'],
+    ['glass','玻璃',.66,'#afe6ea','#569aab'],
+    ['stone','石头',.44,'#b2b6ae','#686f6a'],
+    ['metal','金属',.62,'#d9e4e7','#627680'],
+    ['soft','软垫',.17,'#ff975c','#b54e2e']
+  ];
+  const balls = [], tones = new Set(), flash = pads.map(()=>0);
+  let W=0, H=0, w, floor, r, time=0, last, frame=0, batch=0, sound, ctx, bus, useSamples=true;
+  const clamp = (v,a,b) => Math.max(a,Math.min(b,v));
+  const box = (x,y,b,h,d) => {c.beginPath(); c.roundRect(x,y,b,h,d)};
+  function paintPad(i) {
+    const [id,,,light,dark]=pads[i], x=(i+.5)*w, width=w*.78, y=floor;
+    c.save(); c.translate(x,y);
+    c.shadowColor='#0006';c.shadowBlur=10;c.shadowOffsetY=6;
+    const gradient = c.createLinearGradient(0,0,0,27);
+    gradient.addColorStop(0,light);gradient.addColorStop(.23,light);gradient.addColorStop(.24,dark);gradient.addColorStop(1,dark);
+    box(-width/2,0,width,25,id==='soft'?11:4); c.fillStyle=gradient; c.fill(); c.shadowColor='transparent';
+    c.clip();
+    if(id==='glass'||id==='metal'){
+      const shine=c.createLinearGradient(-width/2,0,width/2,-30);
+      for(const [a,v] of [[0,.07],[.27,.65],[.36,.14],[.68,.12],[.71,.63],[.83,.14],[1,.3]]) shine.addColorStop(a,'rgba(255,255,255,'+v+')');
+      c.fillStyle=shine;c.fillRect(-width/2,0,width,25);
+    } else if(id==='wood'){
+      c.strokeStyle='#582d1777';c.lineWidth=1;
+      for(let k=1;k<=4;k++){c.beginPath();c.moveTo(-width/2,6*k);c.bezierCurveTo(-14,6*k-4,0,6*k+2,width/2,6*k-1);c.stroke()}
+    } else {
+      for(let k=0;k<width*1.4;k++){
+        c.fillStyle=k%2?'#ffffff40':'#341c181f';
+        const grid=id==='soft'; c.fillRect(-width/2+(grid?(k*5)%Math.round(width):Math.abs(Math.sin(k*19.32))*width),
+          grid?7+5*Math.floor(k*5/width):(k*7.85)%25,1.6,1.6);
+      }
+    }
+    c.restore();
+    if(flash[i]>0){
+      c.save(); c.strokeStyle='rgba(255,208,137,'+flash[i]+')'; c.lineWidth=2;
+      c.beginPath(); c.ellipse(x,y-1,width*(.23+.26*(1-flash[i])),3+7*(1-flash[i]),0,0,Math.PI*2); c.stroke(); c.restore();
+    }
+  }
+  function draw(){
+    c.clearRect(0,0,W,H);
+    for(let i=0;i<pads.length;i++){
+      const x=(i+.5)*w;
+      c.beginPath();c.setLineDash([2,6]);c.moveTo(x,59);c.lineTo(x,floor);c.strokeStyle='#cae2de35';c.stroke();c.setLineDash([]);
+      paintPad(i);
+      if(!balls.some(b=>b.i===i)){
+        c.strokeStyle='#f2d59d99'; c.lineWidth=1.5; c.beginPath();c.arc(x,75,r,0,Math.PI*2);c.stroke();
+        c.beginPath();c.moveTo(x,75+r+8);c.lineTo(x,75+r+24);c.lineTo(x+4,75+r+20);c.moveTo(x,75+r+24);c.lineTo(x-4,75+r+20);c.stroke();
+      }
+    }
+    for(const b of balls){
+      if(b.at>time)continue;
+      const x=(b.i+.5)*w, y=floor-r-b.height; c.save(); c.globalAlpha=b.alpha;
+      const grad=c.createRadialGradient(x-r*.33,y-r*.44,r*.04,x,y,r);
+      grad.addColorStop(0,'#fffce9');grad.addColorStop(.25,'#ffcd77');grad.addColorStop(.78,'#f28536');grad.addColorStop(1,'#ac5028');
+      c.fillStyle=grad;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill();c.restore();
+    }
+  }
+  function resize(){
+    const d=Math.min(2,window.devicePixelRatio||1);
+    W=canvas.clientWidth; H=canvas.clientHeight; canvas.width=Math.round(W*d);canvas.height=Math.round(H*d);
+    c.setTransform(d,0,0,d,0,0);w=W/5;floor=H-89;r=clamp(w*.108,8,17);draw();
+  }
+  function hit(i,velocity){
+    const [id,name]=pads[i],pan=(i-2)*.39, power=clamp(velocity/Math.sqrt(2*gravity*(floor-r-62)),.08,1);
+    flash[i]=power;
+    if(useSamples) sound.play(id,{power,pan});
+    else {
+      const t=ctx.currentTime, osc=ctx.createOscillator(), amp=ctx.createGain(), stereo=ctx.createStereoPanner();
+      // A deliberately uses the same short pitch sweep on every surface.
+      osc.frequency.setValueAtTime(620,t); osc.frequency.exponentialRampToValueAtTime(215,t+.094);
+      amp.gain.setValueAtTime(0,t);amp.gain.linearRampToValueAtTime(.21*power,t+.002);
+      amp.gain.exponentialRampToValueAtTime(.0001,t+.13);stereo.pan.value=pan;
+      osc.connect(amp).connect(stereo).connect(bus);tones.add(osc);
+      osc.onended=()=>{tones.delete(osc);osc.disconnect();amp.disconnect();stereo.disconnect()};
+      osc.start(t);osc.stop(t+.14);
+    }
+    $('log').textContent=name+' · 碰撞强度 '+Math.round(power*100)+'%';
+  }
+  const gravity=1940;
+  function tick(ms){
+    let delta=last===undefined?0:Math.min(.05,(ms-last)/1000); last=ms;
+    while(delta>0){
+      const dt=Math.min(delta,1/240);time+=dt;delta-=dt;
+      for(let i=0;i<5;i++)flash[i]=Math.max(0,flash[i]-dt*4.3);
+      for(let j=balls.length-1;j>=0;j--){
+        const b=balls[j]; if(time<b.at)continue;
+        if(b.rest){b.alpha-=dt*4;if(b.alpha<=0)balls.splice(j,1);continue}
+        b.height+=b.v*dt-.5*gravity*dt*dt; b.v-=gravity*dt;
+        if(b.height<=0){
+          const speed=Math.sqrt(Math.max(0,b.v*b.v+2*gravity*b.height));
+          hit(b.i,speed); b.height=0; b.v=speed*pads[b.i][2]; b.rest=b.v<96;
+        }
+      }
+    }
+    draw();
+    if(balls.length||flash.some(Boolean))frame=requestAnimationFrame(tick);
+    else{frame=0;last=undefined}
+  }
+  function clear(){
+    batch++; balls.length=0;flash.fill(0);sound?.stopAll();
+    for(const osc of tones)osc.stop();tones.clear();$('log').textContent='等待落球';
+    cancelAnimationFrame(frame);frame=0;last=undefined;draw();
+  }
+  async function drop(indices, y=75){
+    const token=batch;
+    try{
+      if(!ctx){
+        ctx=new (globalThis.AudioContext||globalThis.webkitAudioContext)();
+        bus=ctx.createGain();bus.gain.value=+$('volume').value/100;bus.connect(ctx.destination);
+        sound=GameSFX.create({context:ctx,output:bus,volume:.82,maxVoices:10});
+      }
+      if(!await sound.unlock()||batch!==token)return;
+      indices.forEach((i,n)=>balls.push({i,height:clamp(floor-r-y,22,floor-r-55),at:time+n*.49,v:0,alpha:1}));
+      if(balls.length>24)balls.splice(0,balls.length-24);
+      if(!frame)frame=requestAnimationFrame(tick);
+    }catch(e){$('log').textContent='浏览器无法播放声音';console.warn(e)}
+  }
+  pads.forEach(([id,name],i)=>{
+    const pad=document.createElement('button');
+    pad.innerHTML='<kbd>'+(i+1)+'</kbd><span>'+name+'<small>'+id.toUpperCase()+'</small></span>';
+    pad.onclick=e=>drop([i],e.detail?e.clientY-pad.getBoundingClientRect().top:75);
+    $('pads').appendChild(pad);
+  });
+  for(const id of ['tone','foley'])$(id).onclick=()=>{
+    clear(); useSamples=id==='foley';
+    $('tone').setAttribute('aria-pressed',String(!useSamples));$('foley').setAttribute('aria-pressed',String(useSamples));
+  };
+  $('run').onclick=()=>{clear();drop([0,1,2,3,4])};
+  $('clear').onclick=clear;
+  $('volume').oninput=()=>{$('level').value=$('volume').value+'%'; if(bus)bus.gain.setTargetAtTime(+$('volume').value/100,ctx.currentTime,.006)};
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)clear()});
+  document.addEventListener('keydown',e=>{
+    if(e.repeat||e.altKey||e.ctrlKey||e.metaKey)return;
+    if(e.key==='Escape')clear();
+    if(/^[1-5]$/.test(e.key))drop([Number(e.key)-1]);
+  });
+  window.addEventListener('resize',resize);resize();
+})();
+</script>
+</html>

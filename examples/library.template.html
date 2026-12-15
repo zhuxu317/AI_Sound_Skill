@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>游戏拟音库 · SFX LAB</title>
+<style>
+:root{color-scheme:light;--ink:#262923;--muted:#626963;--edge:#dfe2da;--rust:#a6330d;--orange:#ff7944}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f3ef;color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{margin:clamp(24px,5vh,60px) auto;width:min(93%,1050px)}
+header,.toolbar,.take,.title,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{align-items:flex-end;margin-bottom:24px}
+h1,h2,p{margin:0}h1{font-size:clamp(30px,4vw,44px);line-height:1.2}
+h2{font-size:18px;font-weight:640}
+header p{color:var(--muted);margin-top:10px;font-size:14px}
+mark{display:block;background:none;color:var(--rust);font:650 13px ui-monospace,monospace;letter-spacing:.15em;margin-bottom:12px}
+a{color:inherit;text-decoration-color:#b9bfb3;text-underline-offset:4px}
+a:hover{color:var(--rust);text-decoration-color:currentColor}
+button,input{font:inherit;color:inherit}
+button,.download{font-size:14px;cursor:pointer;border:1px solid var(--edge);background:white;border-radius:9px;padding:8px 13px;font-weight:560;touch-action:manipulation}
+button:hover,.download:hover{border-color:var(--orange);color:var(--rust)}
+button[aria-pressed=true]{background:#ffe8dc;border-color:var(--orange);color:var(--rust)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #1f8ddc;outline-offset:2px}
+.toolbar{background:var(--ink);color:white;padding:16px 18px;border-radius:15px;position:sticky;top:10px;z-index:1;box-shadow:0 3px 10px #15191c16}
+input[type=search]{flex:1;background:#ffffff0d;border:1px solid #ffffff40;padding:10px 14px;border-radius:9px;min-width:120px;max-width:470px}
+input::placeholder{color:#c8ccbf}
+#stop{color:var(--ink);background:var(--orange);border-color:transparent;min-width:80px}
+label{display:flex;gap:10px;align-items:center;font-size:14px}input[type=range]{accent-color:var(--orange);width:110px}
+#num{font:14px ui-monospace,monospace;color:var(--muted)}
+#status{color:var(--rust);font-size:14px}
+.foot{padding:21px 3px 12px}
+article{background:#fff;border:1px solid var(--edge);padding:18px 22px;border-radius:15px;margin-bottom:10px}
+.take{gap:7px}button b{color:var(--rust);font-size:11px;margin-right:5px}
+code{font:13px ui-monospace,monospace;color:var(--muted);margin-left:9px}
+.download{background:#f3f5f0;text-decoration:none}
+.meta{display:flex;gap:6px 15px;align-items:baseline;margin-top:13px;flex-wrap:wrap;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.details{font-size:12px;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
+footer{padding:18px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:720px){.toolbar{gap:10px;padding:12px;top:4px}.toolbar input[type=search]{flex-basis:100%;max-width:100%}
+article{padding:13px}.take{width:100%;gap:4px;flex-wrap:nowrap}.download,button{padding:9px 6px;font-size:13px;text-align:center;white-space:nowrap}
+.take button{flex:1}.meta{gap:4px 8px}code{font-size:12px}header p,.foot,#status{font-size:13px}.download{padding-inline:9px}}
+</style>
+<main>
+<header>
+<div><mark>SFX LAB / 03</mark><h1>游戏拟音库</h1><p>点击编号试听，下载当前选中的 WAV。每条录音下方都有原始出处。</p></div>
+<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0 ↗</a>
+</header>
+<div class="toolbar">
+  <input type="search" id="query" aria-label="查找音效" placeholder="搜索名称、材质或作者，例如 金属、glass">
+  <label>音量<input id="volume" type="range" min="0" max="100" value="47"></label>
+  <button id="stop">■　停止</button>
+</div>
+<div class="foot"><span id="num"></span><span id="status" role="status">按 Esc 可停止</span></div>
+<div id="list"></div>
+<footer>这里播放的是剪辑后的单条采样，未加入游戏运行时的音高变化和距离衰减。</footer>
+</main>
+<!--SFX_BUNDLE-->
+<script>
+(() => {
+  const $=id=>document.getElementById(id), {sources,events}=GameSFXBank;
+  const labels={shot:'枪声',metal:'刀剑碰撞',step:'脚步',swing:'破风',pickup:'金币拾取',ui:'按键',
+    water:'水滴',boom:'爆炸',wood:'木块',plank:'木板',glass:'玻璃',stone:'石头',soft:'软垫'};
+  const cards=[], urls=new Map(), voice=new Audio();
+  let current;
+  function url(id,i){
+    const key=id+'/'+i;
+    if(urls.has(key))return urls.get(key);
+    const {rate,pcm}=events[id].clips[i], data=Uint8Array.from(atob(pcm),c=>c.charCodeAt(0));
+    const head=new DataView(new ArrayBuffer(44));
+    const tag=(i,s)=>[...s].forEach((v,j)=>head.setUint8(i+j,v.charCodeAt(0)));
+    const u32=(i,v)=>head.setUint32(i,v,true), u16=(i,v)=>head.setUint16(i,v,true);
+    tag(0,"RIFF");u32(4,data.length+36);tag(8,"WAVEfmt ");u32(16,16);u16(20,1);u16(22,1);
+    u32(24,rate);u32(28,2*rate);u16(32,2);u16(34,16);tag(36,"data");u32(40,data.length);
+    const href=URL.createObjectURL(new Blob([head.buffer,data],{type:"audio/wav"}));
+    urls.set(key,href);return href;
+  }
+  function stop(){
+    current=null;voice.pause();$('status').textContent='已停止';
+  }
+  function create(tag,parent,text){
+    const el=document.createElement(tag);parent.appendChild(el);
+    if(text!==undefined)el.textContent=text;
+    return el;
+  }
+  voice.onended=()=>{$('status').textContent='播放结束';current=null};
+  $('stop').onclick=stop;
+  $('volume').oninput=()=>voice.volume=Number($('volume').value)/100;
+  $('volume').oninput();
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')stop()});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+  for(const [id,label] of Object.entries(labels)){
+    const ev=events[id], sourcesUsed=ev.sources.map(k=>sources[k]);
+    const article=create('article',$('list'));article.dataset.id=id;
+    const top=create('div',article);top.className='title';
+    const title=create('h2',top,label);create('code',title,id);
+    const take=create('div',top);take.className='take';
+    const buttons=ev.clips.map((clip,i)=>{
+      const b=create('button',take);create('b',b,'▶');b.append(String(i+1).padStart(2,'0'));
+      b.setAttribute('aria-label',label+' '+(i+1));
+      b.onclick=async()=>{
+        stop();select(i);current=b;
+        voice.src=dl.href;
+        $('status').textContent='正在播放　'+dl.download;
+        try{await voice.play()}catch(e){if(current===b)$('status').textContent='无法播放，请检查浏览器权限'}
+      };
+      return b;
+    });
+    const dl=create('a',take,'↓ WAV');dl.className='download';
+    const meta=create('div',article);meta.className='meta';
+    const spec=create('span',meta);
+    for(const src of sourcesUsed){
+      const link=create('a',meta,src.author+' ↗');link.href=src.url;link.target='_blank';link.rel='noopener';link.title=src.title;
+    }
+    const origin=create('div',article);origin.className='details';
+    function select(i){
+      buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+      const clip=ev.clips[i];
+      dl.href=url(id,i);dl.download=id+'-'+String(i+1).padStart(2,'0')+'.wav';
+      dl.setAttribute('aria-label','下载 '+dl.download);
+      spec.textContent=Math.round(atob(clip.pcm).length*500/clip.rate)+' ms · '+clip.rate/1000+' kHz';
+      origin.textContent=ev.originals[i];
+    }
+    select(0);
+    cards.push({article,count:buttons.length,keys:[id,label,...ev.tags,...sourcesUsed.map(s=>s.author+' '+s.title)].join(' ').toLowerCase()});
+  }
+  $('query').oninput=()=>{
+    const terms=$('query').value.toLowerCase().trim().split(/\s+/);
+    let n=0,total=0;
+    for(const row of cards){
+      row.article.hidden=!terms.every(x=>row.keys.includes(x));
+      if(!row.article.hidden){n++;total+=row.count}
+    }
+    $('num').textContent=n+' 类 / '+total+' 条采样';
+    if(current?.closest('article')?.hidden)stop();
+  };
+  $('query').oninput();
+})();
+</script>
+</html>

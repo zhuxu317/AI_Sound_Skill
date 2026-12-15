@@ -1,0 +1,268 @@
+{
+  "sources": {
+    "tinysized": {
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "Fantasy Sound Effects (Tinysized SFX)",
+      "author": "Vehicle / Jan Schupke",
+      "url": "https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx",
+      "archive": "tinysized.zip",
+      "sha256": "7f00e2b1dae15e68db0e1d6096767f03755e9e7c247128afc3e935e63774d7db",
+      "changes": "Excerpted, downmixed, filtered, layered, time-scaled, faded and levelled. Files under sfx-cc0/."
+    },
+    "prepared": {
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "The Free Firearm Sound Library",
+      "author": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+      "url": "https://opengameart.org/node/21826",
+      "archive": "Prepared SFX Library.7z",
+      "sha256": "cc1ab5a99a0a365105c7c5dd783f4b0b1fe90938114d3ceec53856bfe005f7d6",
+      "changes": "Short excerpts, downmixed and layered with other takes, filtered, resampled, faded and levelled. Offsets in seconds."
+    }
+  },
+  "events": {
+    "shot": {
+      "tags": [
+        "gunshot",
+        "shot",
+        "report",
+        "枪声",
+        "射击",
+        "连发"
+      ],
+      "files": [
+        "shot-01.wav",
+        "shot-02.wav",
+        "shot-03.wav",
+        "shot-04.wav"
+      ],
+      "originals": [
+        "C_28P.wav @ 0.56–1.21s + L_17P.wav @ 0.55–1.49s + D_24P.wav @ 3.85–4.33s",
+        "C_28P.wav @ 3.2–3.85s + L_17P.wav @ 4.32–5.26s + D_24P.wav @ 3.85–4.33s",
+        "C_28P.wav @ 5.96–6.61s + L_17P.wav @ 0.55–1.49s + D_24P.wav @ 0.5–0.98s",
+        "C_28P.wav @ 9.1–9.75s + L_17P.wav @ 4.32–5.26s + D_24P.wav @ 0.5–0.98s"
+      ],
+      "sources": [
+        "prepared"
+      ],
+      "gain": 0.88,
+      "pitch": 0.021,
+      "voices": 7,
+      "cooldown": 0.028,
+      "priority": 4
+    },
+    "metal": {
+      "tags": [
+        "clash",
+        "sword",
+        "metal",
+        "parry",
+        "steel",
+        "金属",
+        "碰撞",
+        "刀剑",
+        "格挡",
+        "打铁"
+      ],
+      "files": [
+        "metal-01.wav",
+        "metal-02.wav",
+        "metal-03.wav",
+        "metal-04.wav"
+      ],
+      "originals": [
+        "sword-clash-01.wav + metal-hammer-hit-01.wav + drawer-close-01.wav @ 0.1–0.3s",
+        "sword-clash-02.wav + metal-hammer-hit-02.wav + drawer-close-01.wav @ 0.1–0.3s",
+        "sword-clash-04.wav + metal-hammer-hit-01.wav + drawer-close-01.wav @ 0.1–0.3s",
+        "sword-clash-05.wav + metal-hammer-hit-02.wav + drawer-close-01.wav @ 0.1–0.3s"
+      ],
+      "sources": [
+        "tinysized"
+      ],
+      "gain": 0.79,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.038,
+      "priority": 4
+    },
+    "swing": {
+      "tags": [
+        "swing",
+        "whoosh",
+        "swipe",
+        "挥动",
+        "挥剑",
+        "破风"
+      ],
+      "files": [
+        "swing-01.wav",
+        "swing-02.wav",
+        "swing-03.wav",
+        "swing-04.wav"
+      ],
+      "originals": [
+        "tube-plastic-whoosh-01.wav + tin-whistle-whoosh-01.wav",
+        "tube-plastic-whoosh-02.wav + tin-whistle-whoosh-01.wav",
+        "tube-plastic-whoosh-01.wav + tin-whistle-whoosh-02.wav",
+        "tube-plastic-whoosh-02.wav + tin-whistle-whoosh-02.wav"
+      ],
+      "sources": [
+        "tinysized"
+      ],
+      "gain": 0.57,
+      "pitch": 0.038,
+      "voices": 3,
+      "cooldown": 0.055,
+      "priority": 2
+    },
+    "step": {
+      "tags": [
+        "footstep",
+        "boots",
+        "dirt",
+        "walk",
+        "run",
+        "脚步",
+        "鞋底",
+        "走路",
+        "泥土"
+      ],
+      "files": [
+        "step-01.wav",
+        "step-02.wav",
+        "step-03.wav",
+        "step-04.wav"
+      ],
+      "originals": [
+        "soil-steps-01.wav @ 0.13–0.44s + boots-leather-step-01.wav",
+        "mud-steps-04.wav @ 0.17–0.48s + boots-leather-jump-01.wav",
+        "soil-steps-01.wav @ 0.74–1.05s + boots-leather-step-01.wav",
+        "mud-steps-04.wav @ 0.84–1.15s + boots-leather-jump-01.wav"
+      ],
+      "sources": [
+        "tinysized"
+      ],
+      "gain": 0.5,
+      "pitch": 0.031,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1
+    },
+    "pickup": {
+      "tags": [
+        "coin",
+        "collect",
+        "reward",
+        "拾取",
+        "金币",
+        "奖励"
+      ],
+      "files": [
+        "pickup-01.wav",
+        "pickup-02.wav",
+        "pickup-03.wav"
+      ],
+      "originals": [
+        "coinflip-01.wav + coins-shake-01.wav @ 0.23–0.4s",
+        "coinflip-01.wav + coins-shake-01.wav @ 0.44–0.61s",
+        "coinflip-01.wav + coins-shake-01.wav @ 0.82–0.99s"
+      ],
+      "sources": [
+        "tinysized"
+      ],
+      "gain": 0.6,
+      "pitch": 0.015,
+      "voices": 3,
+      "cooldown": 0.05,
+      "priority": 3
+    },
+    "ui": {
+      "tags": [
+        "button",
+        "click",
+        "menu",
+        "switch",
+        "确认",
+        "按键",
+        "点击",
+        "菜单"
+      ],
+      "files": [
+        "ui-01.wav",
+        "ui-02.wav",
+        "ui-03.wav"
+      ],
+      "originals": [
+        "scissors-close-01.wav + handcuffs-metal-lock-01.wav @ 0.04–0.15s",
+        "scissors-close-01.wav + handcuffs-metal-lock-01.wav @ 0.25–0.36s",
+        "scissors-close-01.wav + handcuffs-metal-lock-02.wav @ 0.145–0.255s"
+      ],
+      "sources": [
+        "tinysized"
+      ],
+      "gain": 0.6,
+      "pitch": 0.006,
+      "voices": 2,
+      "cooldown": 0.042,
+      "priority": 3
+    },
+    "water": {
+      "tags": [
+        "water",
+        "drop",
+        "drip",
+        "水滴",
+        "滴水"
+      ],
+      "files": [
+        "water-01.wav",
+        "water-02.wav",
+        "water-03.wav"
+      ],
+      "originals": [
+        "water-drop-01.wav",
+        "water-drop-02.wav",
+        "water-drop-03.wav"
+      ],
+      "sources": [
+        "tinysized"
+      ],
+      "gain": 0.84,
+      "pitch": 0.036,
+      "voices": 4,
+      "cooldown": 0.042,
+      "priority": 1
+    },
+    "boom": {
+      "tags": [
+        "boom",
+        "explosion",
+        "rumble",
+        "debris",
+        "爆炸",
+        "轰鸣",
+        "碎屑"
+      ],
+      "files": [
+        "boom-01.wav",
+        "boom-02.wav",
+        "boom-03.wav"
+      ],
+      "originals": [
+        "M_26P.wav @ 1.08–2.4s + N_26P.wav @ 0.74–2.12s + wood-twigs-break-01.wav + wood-twigs-break-01.wav + wood-twigs-break-01.wav",
+        "M_26P.wav @ 6.05–7.37s + N_26P.wav @ 4.52–5.9s + wood-twigs-break-01.wav + wood-twigs-break-01.wav + wood-twigs-break-01.wav",
+        "M_26P.wav @ 10.68–12s + N_26P.wav @ 7.89–9.27s + wood-twigs-break-01.wav + wood-twigs-break-01.wav + wood-twigs-break-01.wav"
+      ],
+      "sources": [
+        "prepared",
+        "tinysized"
+      ],
+      "gain": 0.87,
+      "pitch": 0.032,
+      "voices": 3,
+      "cooldown": 0.09,
+      "priority": 4
+    }
+  }
+}
