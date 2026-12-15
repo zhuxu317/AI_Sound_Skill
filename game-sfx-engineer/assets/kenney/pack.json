@@ -38,7 +38,9 @@
       "pitch": 0.03,
       "voices": 4,
       "cooldown": 0.035,
-      "priority": 2
+      "priority": 2,
+      "label": "石头",
+      "group": "impact"
     },
     "glass": {
       "tags": [
@@ -66,7 +68,9 @@
       "pitch": 0.025,
       "voices": 4,
       "cooldown": 0.035,
-      "priority": 2
+      "priority": 2,
+      "label": "玻璃",
+      "group": "impact"
     },
     "wood": {
       "tags": [
@@ -95,7 +99,9 @@
       "pitch": 0.035,
       "voices": 4,
       "cooldown": 0.035,
-      "priority": 2
+      "priority": 2,
+      "label": "木块",
+      "group": "impact"
     },
     "plank": {
       "tags": [
@@ -123,7 +129,9 @@
       "pitch": 0.03,
       "voices": 4,
       "cooldown": 0.045,
-      "priority": 2
+      "priority": 2,
+      "label": "木板",
+      "group": "impact"
     },
     "soft": {
       "tags": [
@@ -152,7 +160,9 @@
       "pitch": 0.04,
       "voices": 4,
       "cooldown": 0.05,
-      "priority": 2
+      "priority": 2,
+      "label": "软垫",
+      "group": "impact"
     }
   }
 }

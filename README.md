@@ -2,9 +2,21 @@
 
 给 Codex 做游戏用的音效工具。用同一组脚步、挥动、刀剑碰撞、枪声和拾取动作，比较简单电子声、分层合成与实录采样混音。三个示例都能离线打开，运行时不需要 API、服务器或外部音频文件。
 
-**[先听 15 秒对比](examples/compare.wav)**　·　[三种音源对比](examples/listen.html)　·　[落球实验](examples/drop.html)　·　[48 条音效与出处](examples/library.html)
+**[先听 15 秒对比](examples/compare.wav)**　·　[三种音源对比](examples/listen.html)　·　[落球实验](examples/drop.html)　·　[317 条 CC0 音效](examples/library.html)
 
-在 GitHub 上下载对应文件后直接打开。每个 HTML 都是完整的独立示例。建议先调低音量。
+**[新素材串听 · 30 秒](examples/tour.wav)**　·　[高质量音源与开放视频取声初稿](research/README.md)
+
+在 GitHub 上下载对应文件后直接打开。每个 HTML 都可以独立播放，若要使用页面之间的跳转，请把几个 HTML 保存在同一目录。建议先调低音量。
+
+## 核心版
+
+核心版收录 **87 类事件、317 条 CC0 音效**。原创代码及文档采用 [MIT](LICENSE)，声音的许可和出处见[音频说明](game-sfx-engineer/AUDIO.md)。另有两个不计入游戏短音数量的立体声视频样本，[鸥鸣拍岸](research/video-demo/mission-creek-gulls-waves.wav)和[林间风声](research/video-demo/darke-lake-wind.wav)。
+
+30 秒串听每隔 6 秒换场，依次是五种路面、探索旧屋、奇幻遭遇、太空舱和桌游。点击[素材库](examples/library.html)顶部的场景名称可逐段试听，再通过分类和搜索找到单个 WAV。
+
+![按分类筛选与试听](examples/library-preview.png)
+
+## 原版听感对比
 
 | 时间 | 音源 | 建议关注 |
 | --- | --- | --- |
@@ -24,12 +36,13 @@
 
 ## 在 Codex 里使用
 
-将 [game-sfx-engineer](game-sfx-engineer) 整个目录放到 Codex 的 skills 目录。macOS 或 Linux 可在仓库根目录执行以下命令。它会跳过已存在的同名目录。
+在仓库根目录用 Python 3.9 或更新版本生成独立安装包。脚本只收录指定的代码、文档和三个已核查的 CC0 素材目录，生成 ZIP 和同名 SHA-256 校验文件。macOS 或 Linux 可按以下步骤安装，已有同名目录时会跳过安装。
 
 ```sh
+python3 tools/package_skill.py
 skills="${CODEX_HOME:-$HOME/.codex}/skills"
 mkdir -p "$skills"
-test -e "$skills/game-sfx-engineer" || cp -R game-sfx-engineer "$skills/"
+test -e "$skills/game-sfx-engineer" || python3 -m zipfile -e dist/game-sfx-engineer.zip "$skills"
 ```
 
 在新的游戏对话中可直接这样说。
@@ -42,7 +55,9 @@ test -e "$skills/game-sfx-engineer" || cp -R game-sfx-engineer "$skills/"
 
 ```sh
 SFX=game-sfx-engineer/scripts/sfx.py
-python3 "$SFX" search
+python3 "$SFX" search --groups
+python3 "$SFX" search @steps
+python3 "$SFX" build @steps door_open --out build/walk.js
 python3 "$SFX" build shot metal --out build/action.js
 python3 "$SFX" build shot metal --mode synth --out build/compact.js
 python3 "$SFX" build metal swing step --wav --out build/native
@@ -54,17 +69,22 @@ python3 "$SFX" build metal swing step --wav --out build/native
 - [浏览器接入示例](game-sfx-engineer/references/web-audio.md)涵盖首次手势、混音、限流和销毁。
 - [扩展音效包](game-sfx-engineer/references/sources.md)说明如何导入自己的录音或已获授权的生成音频。PCM16 WAV 可直接处理，其他格式可使用本机 FFmpeg。
 
-## 音效与署名
+## 许可与署名
 
-内置 13 类共 48 条单声道 PCM16 WAV。每类有 3–4 条变体。另有 8 类程序合成配方，每类 4 种变体。音效作为游戏素材使用，未接入在线生成服务。
+原创代码与文档使用 [MIT](LICENSE)。请随代码副本保留版权和许可声明，打包脚本已将其写入导出的 JS 和 HTML。音频采用独立的[许可说明](game-sfx-engineer/AUDIO.md)。外部扩展和自带录音按各自许可处理。
+
+默认库有 9 个分类，87 类事件，每类有 2–5 条单声道 PCM16 WAV。另有 8 类程序合成配方，每类 4 种变体。音效作为游戏素材使用，未接入在线生成服务。
 
 | 素材来源及原作者 | 使用范围 | 发布页许可 |
 | --- | --- | --- |
 | [Fantasy Sound Effects / Tinysized SFX](https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx) · Vehicle / Jan Schupke | 金属、挥动、脚步、按键、拾取、水滴、碎屑 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [The Free Firearm Sound Library](https://opengameart.org/node/21826) · Ben Jaszczak、Brian Nelson、Kevin Heras、Matthew Nanney | 游戏枪声、爆炸层 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| [Impact Sounds](https://kenney.nl/assets/impact-sounds) · Kenney | 木块、木板、玻璃、石头、软垫 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Impact Sounds](https://kenney.nl/assets/impact-sounds) · Kenney | 脚步、金属、木材、玻璃、石头、软垫 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [RPG Audio](https://kenney.nl/assets/rpg-audio)、[Casino Audio](https://kenney.nl/assets/casino-audio) · Kenney | 开关门、书本、布料、桌游、骰子 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Interface Sounds](https://kenney.nl/assets/interface-sounds)、[Sci-Fi Sounds](https://kenney.nl/assets/sci-fi-sounds)、[Digital Audio](https://kenney.nl/assets/digital-audio) · Kenney | 界面、太空、科幻与街机反馈 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [80 CC0 RPG SFX](https://opengameart.org/node/86018) · rubberduck | 生物、法术、物品、锁链、碎石 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
-[核心素材清单](game-sfx-engineer/assets/core/pack.json)与 [Kenney 清单](game-sfx-engineer/assets/kenney/pack.json)逐条记录原文件名、剪辑来源和处理方式。爆炸是录音与程序化低频的混合。生成的 JS 会保留用到的来源信息，可通过 `GameSFXBank.sources` 查看。上表许可说明针对所引用的素材。
+[核心清单](game-sfx-engineer/assets/core/pack.json)、[扩展清单](game-sfx-engineer/assets/expansion/pack.json)与 [Kenney 清单](game-sfx-engineer/assets/kenney/pack.json)逐条记录原文件名、剪辑来源和处理方式。爆炸是录音与程序化低频的混合。生成的 JS 会保留用到的来源信息，可通过 `GameSFXBank.sources` 查看。上表许可说明针对所引用的素材。
 
 ## 复现与检查
 
@@ -75,8 +95,24 @@ node --test tests/*.test.cjs
 # 下列开发检查需要本机可用的 Playwright 和 Chromium
 node tests/browser.cjs
 node tools/preview.cjs
+node tools/tour.cjs
 ```
 
 测试覆盖音频格式、采样起音、来源映射、构建一致性、去重复、并发、静音、取消排程和浏览器实际渲染。浏览器检查采用离线 Chromium，包括窄屏视口。Safari、真实手机和扬声器听感还需单独确认。
 
 仓库已经包含处理后的音频。若要重做核心录音，可使用安装了 NumPy、SciPy 的 Python 环境运行 `tools/prepare_core.py`，传入原版 tinysized.zip 和已解压的 Prepared SFX Library 目录。常规打包与试听不需要这些原始大文件。
+
+[扩展包脚本](tools/prepare_expansion.py)读取扩展清单中的 7 个 ZIP，依赖 NumPy 和 FFmpeg，会核对压缩包哈希。默认库的多个来源为有损 OGG，导出 WAV 便于游戏引擎使用，音质仍受原文件限制。
+
+
+## 仅在本地试用的扩展
+
+[Ore.e Refineries 的铁匠铺录音](https://oree.storijapan.net/praxis/sound-of-work/)由 Eero Yli-Vakkuri 与 Jesse Sipola 发布，使用 [COOL 1.0](https://oree.storijapan.net/cool/) 及随包授权。项目只提供[处理脚本](tools/prepare_workshop.py)。仓库与安装 ZIP 都不含这组录音、试听 WAV 或内嵌音频的扩展页面。若接受其条件，可从作者处取得独立短音包，在装有 NumPy 和 SciPy 的环境中执行以下命令。
+
+```sh
+python3 tools/prepare_workshop.py /path/to/sow-blacksmith-ed1-oneshots.zip
+python3 tools/build_examples.py
+python3 game-sfx-engineer/scripts/sfx.py build anvil steel --pack game-sfx-engineer/optional/workshop/pack.json --out build/forge.js
+```
+
+脚本会核对压缩包哈希。生成的 `examples/workshop.html` 和 `examples/workshop.wav` 可在本地试听，扩展需要显式传入 `--pack` 才会参与游戏构建。

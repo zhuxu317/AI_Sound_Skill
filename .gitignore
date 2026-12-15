@@ -7,3 +7,8 @@ build/
 dist/
 *.7z
 *.zip
+
+# Locally prepared audio under separate terms
+/game-sfx-engineer/optional/
+/examples/workshop.wav
+/examples/workshop.html

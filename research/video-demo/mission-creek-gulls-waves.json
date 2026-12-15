@@ -1,0 +1,25 @@
+{
+  "author": "Extemporalist",
+  "source": "https://commons.wikimedia.org/w/index.php?title=File:After_Sunset_on_the_Sandbar_at_the_Mouth_of_Mission_Creek.webm&oldid=948987582",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "rights_note": "Own work, file marked CC0. Author identifies the gull calls and waves in the soundtrack. No clear speech or music in the reviewed excerpt.",
+  "original_sha256": "76a0ff6efca9f129e8a3888225abc0b5921ee69a9a206d6e9d739a13dab07a03",
+  "audio_stream": 0,
+  "start_seconds": 12.0,
+  "duration_seconds": 4.0,
+  "processing": [
+    "aresample=48000",
+    "atrim=start_sample=576000:end_sample=768000",
+    "asetpts=PTS-STARTPTS",
+    "highpass=f=70:p=2",
+    "afade=t=in:ss=0:ns=1920:curve=hsin",
+    "afade=t=out:ss=187200:ns=4800:curve=hsin",
+    "volume=24dB"
+  ],
+  "decoder": "ffmpeg version 9.0",
+  "output": "mission-creek-gulls-waves.wav",
+  "format": "PCM16 stereo 48000 Hz",
+  "output_sha256": "f933132e381083212f50bb042e283d2865641068348635604895e95c14d56442",
+  "sample_peak_dbfs": -3.61
+}

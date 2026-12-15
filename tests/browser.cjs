@@ -26,13 +26,15 @@ const screenshotDir=process.env.SFX_SCREENSHOTS;
         return start.apply(this,args);
       };
     });
-    for(const demo of ['listen','drop','library']){
+    const demos=['listen','drop','library'];
+    if(fs.existsSync(path.join(root,'examples/workshop.html'))) demos.push('workshop');
+    for(const demo of demos){
       await page.goto(pathToFileURL(path.join(root,'examples',demo+'.html')).href);
       for(const [width,height] of [[320,680],[390,844],[768,920],[1280,850]]){
         await page.setViewportSize({width,height});
         await page.waitForTimeout(80);
         assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),demo+' width '+width);
-        if(screenshotDir&&[390,1280].includes(width))await page.screenshot({path:path.join(screenshotDir,demo+'-'+width+'.png'),fullPage:true});
+        if(screenshotDir&&[390,1280].includes(width))await page.screenshot({path:path.join(screenshotDir,demo+'-'+width+'.png'),fullPage:!['workshop','library'].includes(demo)});
       }
       assert.equal(await page.evaluate(()=>plays.length),0);
       if(demo==='listen'){
@@ -61,9 +63,18 @@ const screenshotDir=process.env.SFX_SCREENSHOTS;
         await page.click('#foley');
         await page.click('#pads button:nth-child(4)');
         await page.waitForFunction(()=>document.getElementById('log').textContent.includes('金属'));
+      }else if(demo==='workshop'){
+        assert.equal(await page.locator('article').count(),7);
+        assert.equal(await page.locator('#terms').textContent(),'COOL 1.0 ↗');
+        for (let i=1; i<=2; i++){
+          const n=await page.evaluate(()=>plays.length);
+          await page.click('#scenes button:nth-child('+i+')');
+          await page.waitForFunction(n=>plays.length>n+3,n);
+          await page.click('#stop');
+        }
       }else{
-        assert.equal(await page.locator('article').count(),13);
-        await page.fill('#query','刀剑');
+        assert.equal(await page.locator('article').count(),87);
+        await page.fill('#query','刀剑碰撞');
         assert.equal(await page.locator('article:visible').count(),1);
         await page.click('article:visible button:nth-child(2)');
         await page.waitForFunction(()=>document.querySelector('#status').textContent==='播放结束');
@@ -73,7 +84,20 @@ const screenshotDir=process.env.SFX_SCREENSHOTS;
         });
         assert.deepEqual(Buffer.from(bytes),fs.readFileSync(path.join(root,'game-sfx-engineer/assets/core/metal-02.wav')));
         await page.fill('#query','kenney');
-        assert.equal(await page.locator('article:visible').count(),5);
+        assert.equal(await page.locator('article:visible').count(),64);
+        await page.fill('#query','');
+        await page.click('button[data-group=steps]');
+        assert.equal(await page.locator('article:visible').count(),7);
+        for (let i=1; i<=5; i++){
+          const n=await page.evaluate(()=>plays.length);
+          await page.click('#scenes button:nth-child('+i+')');
+          await page.waitForFunction(n=>plays.length>n+5,n);
+          await page.keyboard.press('Escape');
+          assert.equal(await page.locator('#scenes [aria-pressed=true]').count(),0);
+        }
+        await page.click('#scenes button:first-child');
+        await page.waitForFunction(()=>document.querySelector('#status').textContent==='播放结束',null,{timeout:8500});
+        assert.equal(await page.locator('#scenes [aria-pressed=true]').count(),0);
       }
       console.log(demo,'offline passed, buffer starts',await page.evaluate(()=>plays.length));
     }
@@ -86,7 +110,7 @@ const screenshotDir=process.env.SFX_SCREENSHOTS;
         const peaks={};
         for(const id of Object.keys(GameSFXBank.events)){
           const c=new OfflineAudioContext(2,48000,48000);
-          const s=GameSFX.create({context:c,random:()=>.4});
+          const s=GameSFX.create({context:c,bank:{events:{[id]:GameSFXBank.events[id]}},random:()=>.4});
           if(!await s.unlock()||!s.play(id,{pan:-1}))throw Error(id);
           const output=await c.startRendering();
           const peak=k=>output.getChannelData(k).reduce((a,x)=>Math.max(a,Math.abs(x)),0);
@@ -100,7 +124,7 @@ const screenshotDir=process.env.SFX_SCREENSHOTS;
         const bus=(await c.startRendering()).getChannelData(0);
         return [Object.keys(peaks).length,bus.reduce((a,x)=>Math.max(a,Math.abs(x)),0)];
       });
-      assert.equal(results[0],mode==='sample'?13:8);
+      assert.equal(results[0],mode==='sample'?87:8);
       assert.ok(results[1]>.1&&results[1]<=.876);
       console.log(mode,'events rendered, loud mix peak',results);
     }

@@ -32,6 +32,11 @@ SOURCES = {
         changes="Short excerpts, downmixed and layered with other takes, filtered, resampled, faded and levelled. Offsets in seconds.")
 }
 # Per-event mix, not a target loudness for every individual clip.
+CATALOG = {
+    "shot": ("枪声", "impact"), "metal": ("刀剑碰撞", "impact"), "swing": ("破风", "impact"),
+    "step": ("泥土脚步", "steps"), "pickup": ("金币拾取", "loot"), "ui": ("机械按键", "interface"),
+    "water": ("水滴", "room"), "boom": ("爆炸", "impact"),
+}
 SETTINGS = {
     "shot": ("gunshot shot report 枪声 射击 连发", .88, .021, 7, .028, 4),
     "metal": ("clash sword metal parry steel 金属 碰撞 刀剑 格挡 打铁", .79, .028, 5, .038, 4),
@@ -175,6 +180,8 @@ def build(archive, prepared, dest):
         save("boom", mix(1.66, (0, .84, attack), (.009, .79, filt(bed, 1200)), (0, 1.16, rumble),
                          (.086, .22, filt(attack, 780)), *debris), 1.75, .29)
 
+    for key, event in events.items():
+        event["label"], event["group"] = CATALOG[key]
     tiny.close()
     (dest / "pack.json").write_text(json.dumps({"sources": SOURCES, "events": events},
                                               ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

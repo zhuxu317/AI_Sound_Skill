@@ -1,0 +1,2270 @@
+{
+  "sources": {
+    "more-impact": {
+      "title": "Impact Sounds",
+      "author": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "kenney_impact-sounds.zip",
+      "sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+      "changes": "Selected, downmixed, high-pass filtered, trimmed, faded and levelled. PCM16 mono at 44.1 kHz."
+    },
+    "more-room": {
+      "title": "RPG Audio",
+      "author": "Kenney",
+      "url": "https://kenney.nl/assets/rpg-audio",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "kenney_rpg-audio.zip",
+      "sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b",
+      "changes": "Selected, downmixed, high-pass filtered, trimmed, faded and levelled. PCM16 mono at 44.1 kHz."
+    },
+    "more-fantasy": {
+      "title": "80 CC0 RPG SFX",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/node/86018",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "80-CC0-RPG-SFX_0.zip",
+      "sha256": "1c2f06ff4e8563b5b8b745b23cf213c1474142a69bb82bd8f5e10d9b3f7a7bbd",
+      "changes": "Selected, downmixed, high-pass filtered, trimmed, faded and levelled. PCM16 mono at 44.1 kHz."
+    },
+    "more-table": {
+      "title": "Casino Audio",
+      "author": "Kenney",
+      "url": "https://kenney.nl/assets/casino-audio",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "kenney_casino-audio.zip",
+      "sha256": "f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18",
+      "changes": "Selected, downmixed, high-pass filtered, trimmed, faded and levelled. PCM16 mono at 44.1 kHz."
+    },
+    "more-interface": {
+      "title": "Interface Sounds",
+      "author": "Kenney",
+      "url": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "kenney_interface-sounds.zip",
+      "sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+      "changes": "Selected, downmixed, high-pass filtered, trimmed, faded and levelled. PCM16 mono at 44.1 kHz."
+    },
+    "more-space": {
+      "title": "Sci-Fi Sounds",
+      "author": "Kenney",
+      "url": "https://kenney.nl/assets/sci-fi-sounds",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "kenney_sci-fi-sounds.zip",
+      "sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04",
+      "changes": "Selected, downmixed, high-pass filtered, trimmed, faded and levelled. PCM16 mono at 44.1 kHz. Thruster cues use the first 0.88 seconds after onset."
+    },
+    "more-digital": {
+      "title": "Digital Audio",
+      "author": "Kenney",
+      "url": "https://kenney.nl/assets/digital-audio",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "kenney_digital-audio.zip",
+      "sha256": "24e6ce28b76a6d8c89cff4d331e0965ff5c3de8a73c612028e9d363cc64e4f06",
+      "changes": "Selected, downmixed, high-pass filtered, trimmed, faded and levelled. PCM16 mono at 44.1 kHz."
+    }
+  },
+  "events": {
+    "step_grass": {
+      "label": "草地脚步",
+      "group": "steps",
+      "tags": [
+        "grass",
+        "lawn",
+        "草坪"
+      ],
+      "originals": [
+        "Audio/footstep_grass_000.ogg",
+        "Audio/footstep_grass_001.ogg",
+        "Audio/footstep_grass_002.ogg",
+        "Audio/footstep_grass_003.ogg",
+        "Audio/footstep_grass_004.ogg"
+      ],
+      "files": [
+        "step_grass-01.wav",
+        "step_grass-02.wav",
+        "step_grass-03.wav",
+        "step_grass-04.wav",
+        "step_grass-05.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.58,
+      "pitch": 0.03,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 1
+    },
+    "step_concrete": {
+      "label": "水泥脚步",
+      "group": "steps",
+      "tags": [
+        "concrete",
+        "sidewalk",
+        "石板",
+        "硬地",
+        "混凝土"
+      ],
+      "originals": [
+        "Audio/footstep_concrete_000.ogg",
+        "Audio/footstep_concrete_001.ogg",
+        "Audio/footstep_concrete_002.ogg",
+        "Audio/footstep_concrete_003.ogg",
+        "Audio/footstep_concrete_004.ogg"
+      ],
+      "files": [
+        "step_concrete-01.wav",
+        "step_concrete-02.wav",
+        "step_concrete-03.wav",
+        "step_concrete-04.wav",
+        "step_concrete-05.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.58,
+      "pitch": 0.03,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 1
+    },
+    "step_wood": {
+      "label": "木地板脚步",
+      "group": "steps",
+      "tags": [
+        "wood",
+        "floor",
+        "木板",
+        "室内"
+      ],
+      "originals": [
+        "Audio/footstep_wood_000.ogg",
+        "Audio/footstep_wood_001.ogg",
+        "Audio/footstep_wood_002.ogg",
+        "Audio/footstep_wood_003.ogg",
+        "Audio/footstep_wood_004.ogg"
+      ],
+      "files": [
+        "step_wood-01.wav",
+        "step_wood-02.wav",
+        "step_wood-03.wav",
+        "step_wood-04.wav",
+        "step_wood-05.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.58,
+      "pitch": 0.03,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 1
+    },
+    "step_carpet": {
+      "label": "地毯脚步",
+      "group": "steps",
+      "tags": [
+        "carpet",
+        "indoor",
+        "室内",
+        "轻步"
+      ],
+      "originals": [
+        "Audio/footstep_carpet_000.ogg",
+        "Audio/footstep_carpet_001.ogg",
+        "Audio/footstep_carpet_003.ogg"
+      ],
+      "files": [
+        "step_carpet-01.wav",
+        "step_carpet-02.wav",
+        "step_carpet-03.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.58,
+      "pitch": 0.03,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 1
+    },
+    "step_snow": {
+      "label": "雪地脚步",
+      "group": "steps",
+      "tags": [
+        "snow",
+        "winter",
+        "踩雪",
+        "冰雪"
+      ],
+      "originals": [
+        "Audio/footstep_snow_000.ogg",
+        "Audio/footstep_snow_001.ogg",
+        "Audio/footstep_snow_002.ogg",
+        "Audio/footstep_snow_003.ogg",
+        "Audio/footstep_snow_004.ogg"
+      ],
+      "files": [
+        "step_snow-01.wav",
+        "step_snow-02.wav",
+        "step_snow-03.wav",
+        "step_snow-04.wav",
+        "step_snow-05.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.58,
+      "pitch": 0.03,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 1
+    },
+    "step_boot": {
+      "label": "靴子脚步",
+      "group": "steps",
+      "tags": [
+        "boots",
+        "shoes",
+        "靴子",
+        "皮鞋"
+      ],
+      "originals": [
+        "Audio/footstep00.ogg",
+        "Audio/footstep01.ogg",
+        "Audio/footstep02.ogg",
+        "Audio/footstep03.ogg",
+        "Audio/footstep04.ogg"
+      ],
+      "files": [
+        "step_boot-01.wav",
+        "step_boot-02.wav",
+        "step_boot-03.wav",
+        "step_boot-04.wav",
+        "step_boot-05.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.58,
+      "pitch": 0.03,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 1
+    },
+    "punch": {
+      "label": "身体受击",
+      "group": "impact",
+      "tags": [
+        "punch",
+        "hit",
+        "拳击",
+        "打击",
+        "中"
+      ],
+      "originals": [
+        "Audio/impactPunch_medium_000.ogg",
+        "Audio/impactPunch_medium_001.ogg",
+        "Audio/impactPunch_medium_002.ogg",
+        "Audio/impactPunch_medium_003.ogg"
+      ],
+      "files": [
+        "punch-01.wav",
+        "punch-02.wav",
+        "punch-03.wav",
+        "punch-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "punch_heavy": {
+      "label": "重击",
+      "group": "impact",
+      "tags": [
+        "punch",
+        "hit",
+        "heavy",
+        "重拳",
+        "打击"
+      ],
+      "originals": [
+        "Audio/impactPunch_heavy_000.ogg",
+        "Audio/impactPunch_heavy_001.ogg",
+        "Audio/impactPunch_heavy_002.ogg",
+        "Audio/impactPunch_heavy_003.ogg"
+      ],
+      "files": [
+        "punch_heavy-01.wav",
+        "punch_heavy-02.wav",
+        "punch_heavy-03.wav",
+        "punch_heavy-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "metal_tap": {
+      "label": "金属轻碰",
+      "group": "impact",
+      "tags": [
+        "metal",
+        "tap",
+        "clang",
+        "金属",
+        "轻击"
+      ],
+      "originals": [
+        "Audio/impactMetal_light_000.ogg",
+        "Audio/impactMetal_light_001.ogg",
+        "Audio/impactMetal_light_002.ogg",
+        "Audio/impactMetal_light_003.ogg"
+      ],
+      "files": [
+        "metal_tap-01.wav",
+        "metal_tap-02.wav",
+        "metal_tap-03.wav",
+        "metal_tap-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "metal_heavy": {
+      "label": "金属重击",
+      "group": "impact",
+      "tags": [
+        "metal",
+        "impact",
+        "heavy",
+        "金属",
+        "硬碰"
+      ],
+      "originals": [
+        "Audio/impactMetal_heavy_000.ogg",
+        "Audio/impactMetal_heavy_001.ogg",
+        "Audio/impactMetal_heavy_002.ogg",
+        "Audio/impactMetal_heavy_003.ogg"
+      ],
+      "files": [
+        "metal_heavy-01.wav",
+        "metal_heavy-02.wav",
+        "metal_heavy-03.wav",
+        "metal_heavy-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "plate": {
+      "label": "金属板撞击",
+      "group": "impact",
+      "tags": [
+        "armor",
+        "shield",
+        "plate",
+        "装甲",
+        "盾牌"
+      ],
+      "originals": [
+        "Audio/impactPlate_heavy_000.ogg",
+        "Audio/impactPlate_heavy_001.ogg",
+        "Audio/impactPlate_heavy_002.ogg",
+        "Audio/impactPlate_heavy_003.ogg"
+      ],
+      "files": [
+        "plate-01.wav",
+        "plate-02.wav",
+        "plate-03.wav",
+        "plate-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "bell": {
+      "label": "钟声",
+      "group": "impact",
+      "tags": [
+        "bell",
+        "toll",
+        "金属",
+        "敲钟"
+      ],
+      "originals": [
+        "Audio/impactBell_heavy_000.ogg",
+        "Audio/impactBell_heavy_001.ogg",
+        "Audio/impactBell_heavy_002.ogg"
+      ],
+      "files": [
+        "bell-01.wav",
+        "bell-02.wav",
+        "bell-03.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "tin": {
+      "label": "铁罐撞击",
+      "group": "impact",
+      "tags": [
+        "tin",
+        "hollow",
+        "碰撞",
+        "空心"
+      ],
+      "originals": [
+        "Audio/impactTin_medium_000.ogg",
+        "Audio/impactTin_medium_001.ogg",
+        "Audio/impactTin_medium_002.ogg"
+      ],
+      "files": [
+        "tin-01.wav",
+        "tin-02.wav",
+        "tin-03.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "glass_heavy": {
+      "label": "玻璃重碰",
+      "group": "impact",
+      "tags": [
+        "glass",
+        "heavy",
+        "impact",
+        "玻璃",
+        "撞击"
+      ],
+      "originals": [
+        "Audio/impactGlass_heavy_000.ogg",
+        "Audio/impactGlass_heavy_001.ogg",
+        "Audio/impactGlass_heavy_002.ogg",
+        "Audio/impactGlass_heavy_003.ogg"
+      ],
+      "files": [
+        "glass_heavy-01.wav",
+        "glass_heavy-02.wav",
+        "glass_heavy-03.wav",
+        "glass_heavy-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "wood_tap": {
+      "label": "木头轻敲",
+      "group": "impact",
+      "tags": [
+        "wood",
+        "tap",
+        "轻碰"
+      ],
+      "originals": [
+        "Audio/impactWood_light_000.ogg",
+        "Audio/impactWood_light_001.ogg",
+        "Audio/impactWood_light_002.ogg",
+        "Audio/impactWood_light_003.ogg"
+      ],
+      "files": [
+        "wood_tap-01.wav",
+        "wood_tap-02.wav",
+        "wood_tap-03.wav",
+        "wood_tap-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "wood_heavy": {
+      "label": "木头重击",
+      "group": "impact",
+      "tags": [
+        "wood",
+        "heavy",
+        "撞击"
+      ],
+      "originals": [
+        "Audio/impactWood_heavy_000.ogg",
+        "Audio/impactWood_heavy_001.ogg",
+        "Audio/impactWood_heavy_002.ogg",
+        "Audio/impactWood_heavy_003.ogg"
+      ],
+      "files": [
+        "wood_heavy-01.wav",
+        "wood_heavy-02.wav",
+        "wood_heavy-03.wav",
+        "wood_heavy-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "soft_tap": {
+      "label": "软物轻撞",
+      "group": "impact",
+      "tags": [
+        "soft",
+        "thud",
+        "软垫"
+      ],
+      "originals": [
+        "Audio/impactSoft_medium_000.ogg",
+        "Audio/impactSoft_medium_001.ogg",
+        "Audio/impactSoft_medium_002.ogg",
+        "Audio/impactSoft_medium_003.ogg"
+      ],
+      "files": [
+        "soft_tap-01.wav",
+        "soft_tap-02.wav",
+        "soft_tap-03.wav",
+        "soft_tap-04.wav"
+      ],
+      "sources": [
+        "more-impact"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "blade": {
+      "label": "短促刃响",
+      "group": "impact",
+      "tags": [
+        "blade",
+        "sword",
+        "slash",
+        "刀剑",
+        "斩击"
+      ],
+      "originals": [
+        "blade_01.ogg",
+        "blade_02.ogg",
+        "blade_03.ogg"
+      ],
+      "files": [
+        "blade-01.wav",
+        "blade-02.wav",
+        "blade-03.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "draw": {
+      "label": "金属抽出",
+      "group": "impact",
+      "tags": [
+        "draw",
+        "unsheathe",
+        "blade",
+        "出鞘",
+        "金属"
+      ],
+      "originals": [
+        "Audio/drawKnife1.ogg",
+        "Audio/drawKnife2.ogg",
+        "Audio/drawKnife3.ogg"
+      ],
+      "files": [
+        "draw-01.wav",
+        "draw-02.wav",
+        "draw-03.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "rubble": {
+      "label": "碎石滚落",
+      "group": "impact",
+      "tags": [
+        "stone",
+        "rock",
+        "debris",
+        "石块",
+        "碎石"
+      ],
+      "originals": [
+        "stones_01.ogg",
+        "stones_02.ogg",
+        "stones_03.ogg",
+        "stones_04.ogg"
+      ],
+      "files": [
+        "rubble-01.wav",
+        "rubble-02.wav",
+        "rubble-03.wav",
+        "rubble-04.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.72,
+      "pitch": 0.028,
+      "voices": 5,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "door_open": {
+      "label": "开门",
+      "group": "room",
+      "tags": [
+        "door",
+        "open",
+        "开门",
+        "房间"
+      ],
+      "originals": [
+        "Audio/doorOpen_1.ogg",
+        "Audio/doorOpen_2.ogg"
+      ],
+      "files": [
+        "door_open-01.wav",
+        "door_open-02.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "door_close": {
+      "label": "关门",
+      "group": "room",
+      "tags": [
+        "door",
+        "shut",
+        "close",
+        "关门",
+        "房间"
+      ],
+      "originals": [
+        "Audio/doorClose_1.ogg",
+        "Audio/doorClose_2.ogg",
+        "Audio/doorClose_3.ogg",
+        "Audio/doorClose_4.ogg"
+      ],
+      "files": [
+        "door_close-01.wav",
+        "door_close-02.wav",
+        "door_close-03.wav",
+        "door_close-04.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "creak": {
+      "label": "木头吱响",
+      "group": "room",
+      "tags": [
+        "wood",
+        "hinge",
+        "creak",
+        "木门",
+        "地板"
+      ],
+      "originals": [
+        "Audio/creak1.ogg",
+        "Audio/creak2.ogg",
+        "Audio/creak3.ogg"
+      ],
+      "files": [
+        "creak-01.wav",
+        "creak-02.wav",
+        "creak-03.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "chain": {
+      "label": "链条晃动",
+      "group": "room",
+      "tags": [
+        "rattle",
+        "metal",
+        "铁链",
+        "锁链"
+      ],
+      "originals": [
+        "chain_01.ogg",
+        "chain_02.ogg",
+        "chain_03.ogg"
+      ],
+      "files": [
+        "chain-01.wav",
+        "chain-02.wav",
+        "chain-03.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "lock": {
+      "label": "锁扣响动",
+      "group": "room",
+      "tags": [
+        "unlock",
+        "latch",
+        "key",
+        "开锁",
+        "钥匙",
+        "上锁"
+      ],
+      "originals": [
+        "lock_01.ogg",
+        "lock_02.ogg",
+        "lock_03.ogg"
+      ],
+      "files": [
+        "lock-01.wav",
+        "lock-02.wav",
+        "lock-03.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "page": {
+      "label": "翻书",
+      "group": "room",
+      "tags": [
+        "book",
+        "page",
+        "flip",
+        "纸张",
+        "翻页"
+      ],
+      "originals": [
+        "Audio/bookFlip1.ogg",
+        "Audio/bookFlip2.ogg",
+        "Audio/bookFlip3.ogg"
+      ],
+      "files": [
+        "page-01.wav",
+        "page-02.wav",
+        "page-03.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "paper": {
+      "label": "纸页摩擦",
+      "group": "room",
+      "tags": [
+        "book",
+        "paper",
+        "rustle",
+        "纸张",
+        "翻页"
+      ],
+      "originals": [
+        "book_01.ogg",
+        "book_02.ogg",
+        "book_03.ogg",
+        "book_04.ogg"
+      ],
+      "files": [
+        "paper-01.wav",
+        "paper-02.wav",
+        "paper-03.wav",
+        "paper-04.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "book_put": {
+      "label": "放下书本",
+      "group": "room",
+      "tags": [
+        "book",
+        "place",
+        "drop",
+        "书本"
+      ],
+      "originals": [
+        "Audio/bookPlace1.ogg",
+        "Audio/bookPlace2.ogg",
+        "Audio/bookPlace3.ogg"
+      ],
+      "files": [
+        "book_put-01.wav",
+        "book_put-02.wav",
+        "book_put-03.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "cloth": {
+      "label": "衣料摩擦",
+      "group": "room",
+      "tags": [
+        "fabric",
+        "rustle",
+        "衣服",
+        "布料"
+      ],
+      "originals": [
+        "Audio/cloth1.ogg",
+        "Audio/cloth2.ogg",
+        "Audio/cloth3.ogg",
+        "Audio/cloth4.ogg"
+      ],
+      "files": [
+        "cloth-01.wav",
+        "cloth-02.wav",
+        "cloth-03.wav",
+        "cloth-04.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "pot": {
+      "label": "金属锅碰撞",
+      "group": "room",
+      "tags": [
+        "pot",
+        "clang",
+        "kitchen",
+        "锅碗",
+        "厨房"
+      ],
+      "originals": [
+        "Audio/metalPot1.ogg",
+        "Audio/metalPot2.ogg",
+        "Audio/metalPot3.ogg"
+      ],
+      "files": [
+        "pot-01.wav",
+        "pot-02.wav",
+        "pot-03.wav"
+      ],
+      "sources": [
+        "more-room"
+      ],
+      "gain": 0.65,
+      "pitch": 0.018,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 2
+    },
+    "coins": {
+      "label": "钱币碰撞",
+      "group": "loot",
+      "tags": [
+        "coins",
+        "loot",
+        "money",
+        "金币",
+        "拾取"
+      ],
+      "originals": [
+        "item_coins_01.ogg",
+        "item_coins_02.ogg",
+        "item_coins_03.ogg"
+      ],
+      "files": [
+        "coins-01.wav",
+        "coins-02.wav",
+        "coins-03.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.57,
+      "pitch": 0.016,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "gem": {
+      "label": "宝石拾取",
+      "group": "loot",
+      "tags": [
+        "gem",
+        "jewel",
+        "crystal",
+        "水晶",
+        "奖励"
+      ],
+      "originals": [
+        "item_gem_01.ogg",
+        "item_gem_02.ogg",
+        "item_gem_03.ogg",
+        "item_gem_04.ogg"
+      ],
+      "files": [
+        "gem-01.wav",
+        "gem-02.wav",
+        "gem-03.wav",
+        "gem-04.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.57,
+      "pitch": 0.016,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "take_wood": {
+      "label": "收集木料",
+      "group": "loot",
+      "tags": [
+        "wood",
+        "inventory",
+        "木材",
+        "资源",
+        "拾取"
+      ],
+      "originals": [
+        "item_wood_01.ogg",
+        "item_wood_02.ogg",
+        "item_wood_03.ogg"
+      ],
+      "files": [
+        "take_wood-01.wav",
+        "take_wood-02.wav",
+        "take_wood-03.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.57,
+      "pitch": 0.016,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "take_stone": {
+      "label": "收集石料",
+      "group": "loot",
+      "tags": [
+        "stone",
+        "inventory",
+        "石材",
+        "资源",
+        "拾取"
+      ],
+      "originals": [
+        "item_stone_01.ogg",
+        "item_stone_02.ogg",
+        "item_stone_03.ogg",
+        "item_stone_04.ogg"
+      ],
+      "files": [
+        "take_stone-01.wav",
+        "take_stone-02.wav",
+        "take_stone-03.wav",
+        "take_stone-04.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.57,
+      "pitch": 0.016,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "cast": {
+      "label": "施法",
+      "group": "fantasy",
+      "tags": [
+        "spell",
+        "magic",
+        "cast",
+        "魔法",
+        "法术"
+      ],
+      "originals": [
+        "spell_01.ogg",
+        "spell_02.ogg"
+      ],
+      "files": [
+        "cast-01.wav",
+        "cast-02.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.69,
+      "pitch": 0.023,
+      "voices": 4,
+      "cooldown": 0.07,
+      "priority": 3
+    },
+    "fire": {
+      "label": "火焰法术",
+      "group": "fantasy",
+      "tags": [
+        "spell",
+        "magic",
+        "fire",
+        "火球",
+        "魔法"
+      ],
+      "originals": [
+        "spell_fire_01.ogg",
+        "spell_fire_02.ogg",
+        "spell_fire_03.ogg",
+        "spell_fire_04.ogg",
+        "spell_fire_05.ogg"
+      ],
+      "files": [
+        "fire-01.wav",
+        "fire-02.wav",
+        "fire-03.wav",
+        "fire-04.wav",
+        "fire-05.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.69,
+      "pitch": 0.023,
+      "voices": 4,
+      "cooldown": 0.07,
+      "priority": 3
+    },
+    "roar": {
+      "label": "野兽咆哮",
+      "group": "fantasy",
+      "tags": [
+        "monster",
+        "creature",
+        "roar",
+        "怪物",
+        "吼叫"
+      ],
+      "originals": [
+        "creature_roar_01.ogg",
+        "creature_roar_02.ogg",
+        "creature_roar_03.ogg"
+      ],
+      "files": [
+        "roar-01.wav",
+        "roar-02.wav",
+        "roar-03.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.69,
+      "pitch": 0.023,
+      "voices": 4,
+      "cooldown": 0.07,
+      "priority": 3
+    },
+    "slime": {
+      "label": "黏液怪",
+      "group": "fantasy",
+      "tags": [
+        "slime",
+        "creature",
+        "史莱姆",
+        "怪物"
+      ],
+      "originals": [
+        "creature_slime_01.ogg",
+        "creature_slime_02.ogg",
+        "creature_slime_03.ogg",
+        "creature_slime_04.ogg"
+      ],
+      "files": [
+        "slime-01.wav",
+        "slime-02.wav",
+        "slime-03.wav",
+        "slime-04.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.69,
+      "pitch": 0.023,
+      "voices": 4,
+      "cooldown": 0.07,
+      "priority": 3
+    },
+    "beast": {
+      "label": "怪物低吼",
+      "group": "fantasy",
+      "tags": [
+        "creature",
+        "monster",
+        "野兽"
+      ],
+      "originals": [
+        "creature_monster_01.ogg",
+        "creature_monster_02.ogg",
+        "creature_monster_03.ogg",
+        "creature_monster_04.ogg"
+      ],
+      "files": [
+        "beast-01.wav",
+        "beast-02.wav",
+        "beast-03.wav",
+        "beast-04.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.69,
+      "pitch": 0.023,
+      "voices": 4,
+      "cooldown": 0.07,
+      "priority": 3
+    },
+    "creature_hurt": {
+      "label": "生物受伤",
+      "group": "fantasy",
+      "tags": [
+        "creature",
+        "hurt",
+        "hit",
+        "怪物",
+        "受击"
+      ],
+      "originals": [
+        "creature_hurt_01.ogg",
+        "creature_hurt_02.ogg"
+      ],
+      "files": [
+        "creature_hurt-01.wav",
+        "creature_hurt-02.wav"
+      ],
+      "sources": [
+        "more-fantasy"
+      ],
+      "gain": 0.69,
+      "pitch": 0.023,
+      "voices": 4,
+      "cooldown": 0.07,
+      "priority": 3
+    },
+    "card_place": {
+      "label": "落牌",
+      "group": "table",
+      "tags": [
+        "card",
+        "place",
+        "poker",
+        "出牌",
+        "扑克"
+      ],
+      "originals": [
+        "Audio/card-place-1.ogg",
+        "Audio/card-place-2.ogg",
+        "Audio/card-place-3.ogg",
+        "Audio/card-place-4.ogg"
+      ],
+      "files": [
+        "card_place-01.wav",
+        "card_place-02.wav",
+        "card_place-03.wav",
+        "card_place-04.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "card_slide": {
+      "label": "滑牌",
+      "group": "table",
+      "tags": [
+        "card",
+        "slide",
+        "draw",
+        "抽牌",
+        "发牌"
+      ],
+      "originals": [
+        "Audio/card-slide-1.ogg",
+        "Audio/card-slide-2.ogg",
+        "Audio/card-slide-3.ogg",
+        "Audio/card-slide-4.ogg",
+        "Audio/card-slide-5.ogg"
+      ],
+      "files": [
+        "card_slide-01.wav",
+        "card_slide-02.wav",
+        "card_slide-03.wav",
+        "card_slide-04.wav",
+        "card_slide-05.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "card_push": {
+      "label": "推牌",
+      "group": "table",
+      "tags": [
+        "card",
+        "shove",
+        "move",
+        "移动",
+        "手牌"
+      ],
+      "originals": [
+        "Audio/card-shove-1.ogg",
+        "Audio/card-shove-2.ogg",
+        "Audio/card-shove-3.ogg",
+        "Audio/card-shove-4.ogg"
+      ],
+      "files": [
+        "card_push-01.wav",
+        "card_push-02.wav",
+        "card_push-03.wav",
+        "card_push-04.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "card_fan": {
+      "label": "展开手牌",
+      "group": "table",
+      "tags": [
+        "fan",
+        "spread",
+        "cards",
+        "扇形"
+      ],
+      "originals": [
+        "Audio/card-fan-1.ogg",
+        "Audio/card-fan-2.ogg"
+      ],
+      "files": [
+        "card_fan-01.wav",
+        "card_fan-02.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "pack_open": {
+      "label": "拆卡包",
+      "group": "table",
+      "tags": [
+        "deck",
+        "booster",
+        "open",
+        "拆包"
+      ],
+      "originals": [
+        "Audio/cards-pack-open-1.ogg",
+        "Audio/cards-pack-open-2.ogg"
+      ],
+      "files": [
+        "pack_open-01.wav",
+        "pack_open-02.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "chip": {
+      "label": "筹码落桌",
+      "group": "table",
+      "tags": [
+        "chip",
+        "token",
+        "棋子"
+      ],
+      "originals": [
+        "Audio/chip-lay-1.ogg",
+        "Audio/chip-lay-2.ogg",
+        "Audio/chip-lay-3.ogg"
+      ],
+      "files": [
+        "chip-01.wav",
+        "chip-02.wav",
+        "chip-03.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "chips": {
+      "label": "筹码相碰",
+      "group": "table",
+      "tags": [
+        "chips",
+        "collide",
+        "token",
+        "碰撞"
+      ],
+      "originals": [
+        "Audio/chips-collide-1.ogg",
+        "Audio/chips-collide-2.ogg",
+        "Audio/chips-collide-3.ogg",
+        "Audio/chips-collide-4.ogg"
+      ],
+      "files": [
+        "chips-01.wav",
+        "chips-02.wav",
+        "chips-03.wav",
+        "chips-04.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "stack": {
+      "label": "筹码堆叠",
+      "group": "table",
+      "tags": [
+        "stack",
+        "tokens",
+        "叠放"
+      ],
+      "originals": [
+        "Audio/chips-stack-1.ogg",
+        "Audio/chips-stack-2.ogg",
+        "Audio/chips-stack-3.ogg",
+        "Audio/chips-stack-4.ogg"
+      ],
+      "files": [
+        "stack-01.wav",
+        "stack-02.wav",
+        "stack-03.wav",
+        "stack-04.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "dice_shake": {
+      "label": "摇骰子",
+      "group": "table",
+      "tags": [
+        "dice",
+        "shake",
+        "骰盅"
+      ],
+      "originals": [
+        "Audio/dice-shake-1.ogg",
+        "Audio/dice-shake-2.ogg",
+        "Audio/dice-shake-3.ogg"
+      ],
+      "files": [
+        "dice_shake-01.wav",
+        "dice_shake-02.wav",
+        "dice_shake-03.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "dice_roll": {
+      "label": "掷骰子",
+      "group": "table",
+      "tags": [
+        "dice",
+        "roll",
+        "throw",
+        "骰子",
+        "投掷"
+      ],
+      "originals": [
+        "Audio/dice-throw-1.ogg",
+        "Audio/dice-throw-2.ogg",
+        "Audio/dice-throw-3.ogg"
+      ],
+      "files": [
+        "dice_roll-01.wav",
+        "dice_roll-02.wav",
+        "dice_roll-03.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "die_roll": {
+      "label": "单骰落桌",
+      "group": "table",
+      "tags": [
+        "die",
+        "roll",
+        "单个骰子"
+      ],
+      "originals": [
+        "Audio/die-throw-1.ogg",
+        "Audio/die-throw-2.ogg",
+        "Audio/die-throw-3.ogg",
+        "Audio/die-throw-4.ogg"
+      ],
+      "files": [
+        "die_roll-01.wav",
+        "die_roll-02.wav",
+        "die_roll-03.wav",
+        "die_roll-04.wav"
+      ],
+      "sources": [
+        "more-table"
+      ],
+      "gain": 0.63,
+      "pitch": 0.016,
+      "voices": 5,
+      "cooldown": 0.025,
+      "priority": 2
+    },
+    "confirm": {
+      "label": "确认",
+      "group": "interface",
+      "tags": [
+        "confirm",
+        "success",
+        "成功",
+        "接受"
+      ],
+      "originals": [
+        "Audio/confirmation_001.ogg",
+        "Audio/confirmation_002.ogg",
+        "Audio/confirmation_003.ogg",
+        "Audio/confirmation_004.ogg"
+      ],
+      "files": [
+        "confirm-01.wav",
+        "confirm-02.wav",
+        "confirm-03.wav",
+        "confirm-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "cancel": {
+      "label": "返回",
+      "group": "interface",
+      "tags": [
+        "back",
+        "cancel",
+        "取消",
+        "后退"
+      ],
+      "originals": [
+        "Audio/back_001.ogg",
+        "Audio/back_002.ogg",
+        "Audio/back_003.ogg",
+        "Audio/back_004.ogg"
+      ],
+      "files": [
+        "cancel-01.wav",
+        "cancel-02.wav",
+        "cancel-03.wav",
+        "cancel-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "error": {
+      "label": "错误提示",
+      "group": "interface",
+      "tags": [
+        "error",
+        "denied",
+        "failure",
+        "失败",
+        "禁止"
+      ],
+      "originals": [
+        "Audio/error_001.ogg",
+        "Audio/error_002.ogg",
+        "Audio/error_003.ogg",
+        "Audio/error_004.ogg"
+      ],
+      "files": [
+        "error-01.wav",
+        "error-02.wav",
+        "error-03.wav",
+        "error-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "select": {
+      "label": "选中",
+      "group": "interface",
+      "tags": [
+        "select",
+        "choose",
+        "菜单",
+        "选择"
+      ],
+      "originals": [
+        "Audio/select_001.ogg",
+        "Audio/select_002.ogg",
+        "Audio/select_003.ogg",
+        "Audio/select_004.ogg"
+      ],
+      "files": [
+        "select-01.wav",
+        "select-02.wav",
+        "select-03.wav",
+        "select-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "switch": {
+      "label": "拨动开关",
+      "group": "interface",
+      "tags": [
+        "switch",
+        "button",
+        "机械",
+        "按钮"
+      ],
+      "originals": [
+        "Audio/switch_001.ogg",
+        "Audio/switch_002.ogg",
+        "Audio/switch_003.ogg",
+        "Audio/switch_004.ogg"
+      ],
+      "files": [
+        "switch-01.wav",
+        "switch-02.wav",
+        "switch-03.wav",
+        "switch-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "toggle": {
+      "label": "切换",
+      "group": "interface",
+      "tags": [
+        "toggle",
+        "on",
+        "off",
+        "开关"
+      ],
+      "originals": [
+        "Audio/toggle_001.ogg",
+        "Audio/toggle_002.ogg",
+        "Audio/toggle_003.ogg",
+        "Audio/toggle_004.ogg"
+      ],
+      "files": [
+        "toggle-01.wav",
+        "toggle-02.wav",
+        "toggle-03.wav",
+        "toggle-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "menu_open": {
+      "label": "展开菜单",
+      "group": "interface",
+      "tags": [
+        "menu",
+        "open",
+        "打开",
+        "窗口"
+      ],
+      "originals": [
+        "Audio/open_001.ogg",
+        "Audio/open_002.ogg",
+        "Audio/open_003.ogg",
+        "Audio/open_004.ogg"
+      ],
+      "files": [
+        "menu_open-01.wav",
+        "menu_open-02.wav",
+        "menu_open-03.wav",
+        "menu_open-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "menu_close": {
+      "label": "收起菜单",
+      "group": "interface",
+      "tags": [
+        "menu",
+        "close",
+        "关闭",
+        "窗口"
+      ],
+      "originals": [
+        "Audio/close_001.ogg",
+        "Audio/close_002.ogg",
+        "Audio/close_003.ogg",
+        "Audio/close_004.ogg"
+      ],
+      "files": [
+        "menu_close-01.wav",
+        "menu_close-02.wav",
+        "menu_close-03.wav",
+        "menu_close-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "tick": {
+      "label": "刻度轻点",
+      "group": "interface",
+      "tags": [
+        "tick",
+        "slider",
+        "dial",
+        "滑块",
+        "调节"
+      ],
+      "originals": [
+        "Audio/tick_001.ogg",
+        "Audio/tick_002.ogg",
+        "Audio/tick_004.ogg"
+      ],
+      "files": [
+        "tick-01.wav",
+        "tick-02.wav",
+        "tick-03.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "prompt": {
+      "label": "询问提示",
+      "group": "interface",
+      "tags": [
+        "dialog",
+        "popup",
+        "问号",
+        "通知"
+      ],
+      "originals": [
+        "Audio/question_001.ogg",
+        "Audio/question_002.ogg",
+        "Audio/question_003.ogg",
+        "Audio/question_004.ogg"
+      ],
+      "files": [
+        "prompt-01.wav",
+        "prompt-02.wav",
+        "prompt-03.wav",
+        "prompt-04.wav"
+      ],
+      "sources": [
+        "more-interface"
+      ],
+      "gain": 0.49,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.035,
+      "priority": 3
+    },
+    "airlock_open": {
+      "label": "舱门开启",
+      "group": "space",
+      "tags": [
+        "sci-fi",
+        "airlock",
+        "door",
+        "open",
+        "气闸",
+        "开门"
+      ],
+      "originals": [
+        "Audio/doorOpen_000.ogg",
+        "Audio/doorOpen_001.ogg",
+        "Audio/doorOpen_002.ogg"
+      ],
+      "files": [
+        "airlock_open-01.wav",
+        "airlock_open-02.wav",
+        "airlock_open-03.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.66,
+      "pitch": 0.019,
+      "voices": 5,
+      "cooldown": 0.04,
+      "priority": 3
+    },
+    "airlock_close": {
+      "label": "舱门关闭",
+      "group": "space",
+      "tags": [
+        "sci-fi",
+        "airlock",
+        "door",
+        "close",
+        "气闸",
+        "关门"
+      ],
+      "originals": [
+        "Audio/doorClose_000.ogg",
+        "Audio/doorClose_001.ogg",
+        "Audio/doorClose_002.ogg"
+      ],
+      "files": [
+        "airlock_close-01.wav",
+        "airlock_close-02.wav",
+        "airlock_close-03.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.66,
+      "pitch": 0.019,
+      "voices": 5,
+      "cooldown": 0.04,
+      "priority": 3
+    },
+    "shield": {
+      "label": "能量护盾",
+      "group": "space",
+      "tags": [
+        "shield",
+        "field",
+        "force",
+        "力场",
+        "防护"
+      ],
+      "originals": [
+        "Audio/forceField_000.ogg",
+        "Audio/forceField_001.ogg",
+        "Audio/forceField_002.ogg",
+        "Audio/forceField_003.ogg"
+      ],
+      "files": [
+        "shield-01.wav",
+        "shield-02.wav",
+        "shield-03.wav",
+        "shield-04.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.66,
+      "pitch": 0.019,
+      "voices": 5,
+      "cooldown": 0.04,
+      "priority": 3
+    },
+    "laser": {
+      "label": "轻型光束",
+      "group": "space",
+      "tags": [
+        "laser",
+        "small",
+        "beam",
+        "激光"
+      ],
+      "originals": [
+        "Audio/laserSmall_000.ogg",
+        "Audio/laserSmall_001.ogg",
+        "Audio/laserSmall_002.ogg",
+        "Audio/laserSmall_003.ogg"
+      ],
+      "files": [
+        "laser-01.wav",
+        "laser-02.wav",
+        "laser-03.wav",
+        "laser-04.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.66,
+      "pitch": 0.019,
+      "voices": 5,
+      "cooldown": 0.04,
+      "priority": 3
+    },
+    "laser_heavy": {
+      "label": "重型光束",
+      "group": "space",
+      "tags": [
+        "laser",
+        "large",
+        "beam",
+        "激光"
+      ],
+      "originals": [
+        "Audio/laserLarge_000.ogg",
+        "Audio/laserLarge_001.ogg",
+        "Audio/laserLarge_002.ogg",
+        "Audio/laserLarge_003.ogg"
+      ],
+      "files": [
+        "laser_heavy-01.wav",
+        "laser_heavy-02.wav",
+        "laser_heavy-03.wav",
+        "laser_heavy-04.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.66,
+      "pitch": 0.019,
+      "voices": 5,
+      "cooldown": 0.04,
+      "priority": 3
+    },
+    "hull": {
+      "label": "舰体撞击",
+      "group": "space",
+      "tags": [
+        "metal",
+        "hull",
+        "hit",
+        "飞船",
+        "金属"
+      ],
+      "originals": [
+        "Audio/impactMetal_000.ogg",
+        "Audio/impactMetal_001.ogg",
+        "Audio/impactMetal_002.ogg",
+        "Audio/impactMetal_003.ogg"
+      ],
+      "files": [
+        "hull-01.wav",
+        "hull-02.wav",
+        "hull-03.wav",
+        "hull-04.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.66,
+      "pitch": 0.019,
+      "voices": 5,
+      "cooldown": 0.04,
+      "priority": 3
+    },
+    "rupture": {
+      "label": "舰体破裂",
+      "group": "space",
+      "tags": [
+        "explosion",
+        "crunch",
+        "debris",
+        "爆炸"
+      ],
+      "originals": [
+        "Audio/explosionCrunch_000.ogg",
+        "Audio/explosionCrunch_001.ogg",
+        "Audio/explosionCrunch_002.ogg"
+      ],
+      "files": [
+        "rupture-01.wav",
+        "rupture-02.wav",
+        "rupture-03.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.66,
+      "pitch": 0.019,
+      "voices": 5,
+      "cooldown": 0.04,
+      "priority": 3
+    },
+    "thrust": {
+      "label": "推进器点火",
+      "group": "space",
+      "tags": [
+        "thruster",
+        "burst",
+        "飞船",
+        "加速"
+      ],
+      "originals": [
+        "Audio/thrusterFire_000.ogg",
+        "Audio/thrusterFire_001.ogg",
+        "Audio/thrusterFire_002.ogg"
+      ],
+      "files": [
+        "thrust-01.wav",
+        "thrust-02.wav",
+        "thrust-03.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.66,
+      "pitch": 0.019,
+      "voices": 5,
+      "cooldown": 0.04,
+      "priority": 3
+    },
+    "warp": {
+      "label": "空间跳跃",
+      "group": "arcade",
+      "tags": [
+        "warp",
+        "phase",
+        "teleport",
+        "传送",
+        "复古"
+      ],
+      "originals": [
+        "Audio/phaseJump1.ogg",
+        "Audio/phaseJump2.ogg",
+        "Audio/phaseJump3.ogg",
+        "Audio/phaseJump4.ogg"
+      ],
+      "files": [
+        "warp-01.wav",
+        "warp-02.wav",
+        "warp-03.wav",
+        "warp-04.wav"
+      ],
+      "sources": [
+        "more-digital"
+      ],
+      "gain": 0.54,
+      "pitch": 0.006,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "power": {
+      "label": "强化奖励",
+      "group": "arcade",
+      "tags": [
+        "power",
+        "up",
+        "bonus",
+        "增益",
+        "升级"
+      ],
+      "originals": [
+        "Audio/powerUp1.ogg",
+        "Audio/powerUp2.ogg",
+        "Audio/powerUp3.ogg",
+        "Audio/powerUp4.ogg"
+      ],
+      "files": [
+        "power-01.wav",
+        "power-02.wav",
+        "power-03.wav",
+        "power-04.wav"
+      ],
+      "sources": [
+        "more-digital"
+      ],
+      "gain": 0.54,
+      "pitch": 0.006,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "zap": {
+      "label": "复古光束",
+      "group": "arcade",
+      "tags": [
+        "laser",
+        "retro",
+        "激光",
+        "街机"
+      ],
+      "originals": [
+        "Audio/laserRetro_000.ogg",
+        "Audio/laserRetro_001.ogg",
+        "Audio/laserRetro_002.ogg",
+        "Audio/laserRetro_003.ogg"
+      ],
+      "files": [
+        "zap-01.wav",
+        "zap-02.wav",
+        "zap-03.wav",
+        "zap-04.wav"
+      ],
+      "sources": [
+        "more-space"
+      ],
+      "gain": 0.54,
+      "pitch": 0.006,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "rise": {
+      "label": "能量上升",
+      "group": "arcade",
+      "tags": [
+        "rise",
+        "charge",
+        "充能"
+      ],
+      "originals": [
+        "Audio/phaserUp1.ogg",
+        "Audio/phaserUp2.ogg",
+        "Audio/phaserUp3.ogg"
+      ],
+      "files": [
+        "rise-01.wav",
+        "rise-02.wav",
+        "rise-03.wav"
+      ],
+      "sources": [
+        "more-digital"
+      ],
+      "gain": 0.54,
+      "pitch": 0.006,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "descend": {
+      "label": "能量下降",
+      "group": "arcade",
+      "tags": [
+        "fall",
+        "drain",
+        "耗尽"
+      ],
+      "originals": [
+        "Audio/phaserDown1.ogg",
+        "Audio/phaserDown2.ogg",
+        "Audio/phaserDown3.ogg"
+      ],
+      "files": [
+        "descend-01.wav",
+        "descend-02.wav",
+        "descend-03.wav"
+      ],
+      "sources": [
+        "more-digital"
+      ],
+      "gain": 0.54,
+      "pitch": 0.006,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    }
+  }
+}

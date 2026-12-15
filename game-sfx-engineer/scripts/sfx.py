@@ -12,6 +12,9 @@ ASSETS = Path(__file__).resolve().parents[1] / "assets"
 SYNTH = ("shot", "metal", "swing", "step", "ui", "boom", "pickup", "water")
 # Relative DSP trims from a frequency-weighted energy comparison of four takes.
 TRIM = dict(shot=.99, metal=1.19, swing=.79, step=.93, ui=.87, pickup=.58, water=.36)
+GROUPS = {"steps": "脚步", "impact": "动作碰撞", "room": "场景互动", "loot": "物品拾取",
+          "fantasy": "奇幻", "space": "科幻", "table": "桌游", "interface": "界面", "arcade": "街机",
+          "workshop": "铁匠铺"}
 FIELDS = {"gain": (0, 1.5), "pitch": (0, .3), "voices": (1, 32),
           "cooldown": (0, 2), "priority": (0, 100)}
 MARK = "<!--SFX_BUNDLE-->"
@@ -68,9 +71,18 @@ def serialize(data):
 
 def select(args):
     sources, events, roots = read_pack(args.pack)
-    keys = list(dict.fromkeys(args.events))
-    if keys == ["all"]:
-        keys = list(SYNTH) if args.mode != "sample" else list(events)
+    keys = []
+    for token in args.events:
+        if token.startswith("@"):
+            group = token[1:]
+            members = [k for k, e in events.items() if e.get("group") == group]
+            validate(members, f"Unknown group {token}. Run search --groups.")
+            keys.extend(members)
+        elif token == "all":
+            keys.extend(SYNTH if args.mode != "sample" else events)
+        else:
+            keys.append(token)
+    keys = list(dict.fromkeys(keys))
     chosen, credits, audio = {}, {}, {}
     for key in keys:
         synth_only = args.mode == "synth"
@@ -79,6 +91,8 @@ def select(args):
         event = events[key]
         item = {k: event[k] for k in FIELDS}
         item["tags"] = event["tags"]
+        item["label"] = event.get("label", key)
+        item["group"] = event.get("group", "custom")
         if args.mode != "sample":
             item["synthGain"] = TRIM.get(key, 1)
         item["sources"] = [] if synth_only else event["sources"]
@@ -88,7 +102,9 @@ def select(args):
         clips = [] if synth_only else event["files"][:args.variants]
         audio[key] = [read_clip(roots[key], f) for f in clips]
         chosen[key] = item
-    return {"sources": credits, "events": chosen}, audio
+    groups = {e["group"] for e in chosen.values()}
+    return {"sources": credits, "events": chosen,
+            "groups": {g: name for g, name in GROUPS.items() if g in groups}}, audio
 
 
 def bundle(args):
@@ -96,7 +112,9 @@ def bundle(args):
     for key, item in bank["events"].items():
         item["clips"] = [{"rate": rate, "pcm": base64.b64encode(pcm).decode("ascii")}
                          for rate, pcm in audio[key]]
-    parts = ["// Game SFX Engineer. See GameSFXBank.sources for credits.",
+    license_text = (ASSETS.parent / "LICENSE").read_text(encoding="utf-8").strip()
+    parts = [f"/*! Engine code\n{license_text}\n*/",
+             "// Game SFX Engineer. Audio terms and credits: GameSFXBank.sources.",
              "globalThis.GameSFXBank=" + serialize(bank) + ";"]
     if args.mode != "sample":
         parts.append((ASSETS / "synth.js").read_text(encoding="utf-8"))
@@ -141,10 +159,11 @@ def main():
     sub = parser.add_subparsers(dest="action", required=True)
     search = sub.add_parser("search", help="Search tags or list all events")
     search.add_argument("terms", nargs="*")
+    search.add_argument("--groups", action="store_true", help="Summarize built-in categories")
     pack = sub.add_parser("build", help="Make a standalone JS bank, HTML or WAV folder")
     for command in (search, pack):
         command.add_argument("--pack", action="append", default=[], type=Path, help="Additional local pack.json")
-    pack.add_argument("events", nargs="+", help="One or more IDs, or all")
+    pack.add_argument("events", nargs="+", help="IDs, @groups, or all")
     pack.add_argument("--out", required=True, type=Path)
     pack.add_argument("--template", type=Path, help=f"HTML containing {MARK}")
     pack.add_argument("--mode", choices=("sample", "synth", "both"), default="sample")
@@ -154,14 +173,24 @@ def main():
     args = parser.parse_args()
     if args.action == "search":
         sources, events, _ = read_pack(args.pack)
+        if args.groups:
+            for group, label in GROUPS.items():
+                members = [e for e in events.values() if e.get("group") == group]
+                if not members:
+                    continue
+                print(f"@{group:<12} {label}  {len(members)} events / {sum(len(e['files']) for e in members)} WAV")
+            return
         results = 0
         for key, item in sorted(events.items()):
             tags = " ".join(item["tags"])
             authors = ", ".join(sources[s]["author"] for s in item["sources"])
-            if all(t.casefold() in f"{key} {tags} {authors}".casefold() for t in args.terms):
+            group = item.get("group", "custom")
+            label = item.get("label", key)
+            text = f"{key} {tags} {authors} {label} {GROUPS.get(group, group)}".casefold()
+            if all((t[1:] == group if t.startswith("@") else t.casefold() in text) for t in args.terms):
                 results += 1
                 kind = "+DSP" if key in SYNTH else "    "
-                print(f"{key:<15} {len(item['files'])} WAV {kind}  {tags}  ·  {authors}")
+                print(f"{key:<15} {len(item['files'])} WAV {kind}  {label} @{group}  {tags}  ·  {authors}")
         if not results:
             print("No matching events.", file=sys.stderr)
         return

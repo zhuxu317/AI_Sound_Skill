@@ -15,6 +15,8 @@ python3 "$SKILL/scripts/sfx.py" build swing metal step --template game.template.
 python3 "$SKILL/scripts/sfx.py" build shot metal --mode synth --out small-sfx.js
 ```
 
+Use `search --groups` and select a group such as `build @steps door_open --out home.js` when the whole collection is useful. For smaller games explicitly bundle only the surfaces in the level. Coordinate code and bank IDs to prevent a silently missing cue.
+
 Keep a source template separate from a generated page. The builder refuses to overwrite a file unless given `--force`. For an existing single-file game, edit a working copy first and preserve any existing asset pipeline. Use a single bundle per page. Its globals are `GameSFXBank`, `GameSFX`, and, when enabled, `synthSfx`. Wrap or adapt them if the host already uses those names.
 
 `--variants 2` reduces recorded size while retaining alternation. `--mode both` allows a runtime comparison via `GameSFX.create({mode:"synth"})` or the default sample mode. Both synth-capable modes accept only IDs marked +DSP in search. In synth-only bundles the default player automatically uses DSP. The first synthesis of a variant consumes CPU, so prefer predecoded samples for timing-critical cues on a slow device.

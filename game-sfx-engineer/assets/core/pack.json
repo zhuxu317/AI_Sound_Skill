@@ -50,7 +50,9 @@
       "pitch": 0.021,
       "voices": 7,
       "cooldown": 0.028,
-      "priority": 4
+      "priority": 4,
+      "label": "枪声",
+      "group": "impact"
     },
     "metal": {
       "tags": [
@@ -84,7 +86,9 @@
       "pitch": 0.028,
       "voices": 5,
       "cooldown": 0.038,
-      "priority": 4
+      "priority": 4,
+      "label": "刀剑碰撞",
+      "group": "impact"
     },
     "swing": {
       "tags": [
@@ -114,7 +118,9 @@
       "pitch": 0.038,
       "voices": 3,
       "cooldown": 0.055,
-      "priority": 2
+      "priority": 2,
+      "label": "破风",
+      "group": "impact"
     },
     "step": {
       "tags": [
@@ -147,7 +153,9 @@
       "pitch": 0.031,
       "voices": 3,
       "cooldown": 0.06,
-      "priority": 1
+      "priority": 1,
+      "label": "泥土脚步",
+      "group": "steps"
     },
     "pickup": {
       "tags": [
@@ -175,7 +183,9 @@
       "pitch": 0.015,
       "voices": 3,
       "cooldown": 0.05,
-      "priority": 3
+      "priority": 3,
+      "label": "金币拾取",
+      "group": "loot"
     },
     "ui": {
       "tags": [
@@ -205,7 +215,9 @@
       "pitch": 0.006,
       "voices": 2,
       "cooldown": 0.042,
-      "priority": 3
+      "priority": 3,
+      "label": "机械按键",
+      "group": "interface"
     },
     "water": {
       "tags": [
@@ -232,7 +244,9 @@
       "pitch": 0.036,
       "voices": 4,
       "cooldown": 0.042,
-      "priority": 1
+      "priority": 1,
+      "label": "水滴",
+      "group": "room"
     },
     "boom": {
       "tags": [
@@ -262,7 +276,9 @@
       "pitch": 0.032,
       "voices": 3,
       "cooldown": 0.09,
-      "priority": 4
+      "priority": 4,
+      "label": "爆炸",
+      "group": "impact"
     }
   }
 }
