@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 136" width="1120" height="136" role="img" aria-labelledby="brand">
+  <title id="brand">AI Sound Skill</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".2"><stop stop-color="#102936"/><stop offset=".52" stop-color="#101921"/><stop offset="1" stop-color="#142925"/></linearGradient>
+    <linearGradient id="wave"><stop stop-color="#38adc6"/><stop offset=".32" stop-color="#99f7f6"/><stop offset=".68" stop-color="#e0ff76"/><stop offset="1" stop-color="#6dcd88"/></linearGradient>
+    <pattern id="marks" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#c5f5fe" opacity=".11"/></pattern>
+  </defs>
+  <rect width="1120" height="136" rx="18" fill="url(#bg)"/>
+  <rect width="1120" height="136" rx="18" fill="url(#marks)"/>
+  <path d="M20 67v2M25 67v2M30 57v22M35 50v36M40 56v24M45 59v18M50 59v18M55 58v20M60 58v20M65 57v22M70 61v14M75 60v16M80 61v14M85 35v66M90 38v60M95 49v38M100 55v26M105 54v28M110 52v32M115 54v28M120 55v26M125 59v18M130 59v18M135 61v14M140 63v10M145 66v4M150 67v2M155 67v2M160 67v2M165 67v2M170 67v2M175 67v2M180 67v2M185 49v38M190 46v44M195 50v36M200 57v22M205 59v18M210 61v14M215 62v12M220 63v10M225 65v6M230 67v2M235 52v32M240 60v16M245 64v8M250 65v6M255 66v4M260 66v4M265 67v2M270 67v2M275 67v2M280 67v2M285 67v2M290 67v2M295 67v2M300 67v2M305 67v2M310 67v2M315 67v2M320 67v2M325 67v2M330 67v2M335 67v2M785 67v2M790 67v2M795 67v2M800 67v2M805 67v2M810 67v2M815 67v2M820 67v2M825 67v2M830 67v2M835 63v10M840 51v34M845 50v36M850 53v30M855 60v16M860 66v4M865 43v50M870 42v52M875 35v66M880 45v46M885 50v36M890 52v32M895 54v28M900 56v24M905 56v24M910 57v22M915 57v22M920 58v20M925 59v18M930 59v18M935 59v18M940 60v16M945 60v16M950 45v46M955 48v40M960 52v32M965 61v14M970 26v84M975 42v52M980 45v46M985 53v30M990 57v22M995 58v20M1000 60v16M1005 61v14M1010 62v12M1015 62v12M1020 63v10M1025 63v10M1030 64v8M1035 64v8M1040 64v8M1045 65v6M1050 65v6M1055 65v6M1060 66v4M1065 66v4M1070 66v4M1075 66v4M1080 67v2M1085 67v2M1090 67v2M1095 67v2M1100 67v2" fill="none" stroke="url(#wave)" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(366 35) scale(1.65)">
+    <rect width="40" height="40" rx="11" fill="#dcfc71"/>
+    <path d="M8 18v5m6-11v16m6-21v26m6-20v14m6-9v4" stroke="#111614" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="451" y="87" fill="#fff" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="700" font-size="53" letter-spacing="-1.6">AI Sound Skill</text>
+</svg>

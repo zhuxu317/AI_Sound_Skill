@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Sound Skill · A / B</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color-scheme:dark;background:#0d151b;color:#f5f7ef;font:16px/1.5 system-ui,sans-serif;--mint:#dcfc71}
+main{width:min(94%,1000px);margin:0 auto;padding:24px 0 32px}
+header,nav,section,footer,a.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,section,footer{justify-content:space-between}
+header{margin-bottom:22px}h1{font-size:20px;margin:0;letter-spacing:-.6px}
+a{color:var(--mint);text-decoration:none}.brand{color:inherit}
+select,button,.go{font:inherit;cursor:pointer;border:1px solid #39444a;background:#17242c;color:#fff;border-radius:9px;padding:9px 13px}
+button{font-weight:630}button:hover,select:hover{border-color:var(--mint)}
+.screen{position:relative}
+#launch{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(46px,10%,94px);aspect-ratio:1;padding:0;background:#0d151bcc;border-radius:50%;border:2px solid white}
+video[poster]+#launch{left:37.8%}
+#launch:hover{background:#0d151bee;border-color:var(--mint)}
+#launch svg{display:block;margin:auto}
+video{background:#070f16;display:block;width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid #283438}
+nav{margin:14px 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+nav button{min-width:0;padding:10px 4px;overflow-wrap:anywhere;font-size:14px}
+nav button small{display:block;font:12px/1.5 ui-monospace,monospace;color:#a7b8bd;margin-bottom:3px}
+nav button[aria-pressed=true]{background:#233629;border-color:#9bb570;color:var(--mint)}
+section{justify-content:flex-start;margin-top:13px}
+section button{min-width:132px}
+section button[aria-pressed=true],.go{color:#0d151b;background:var(--mint)}
+#a[aria-pressed=true]{background:#ffd299}
+.go{font-weight:680;margin-left:auto;text-align:center}footer{margin-top:20px;border-top:1px solid #30404d;padding-top:18px;font-size:14px}footer a{color:#b9c8ce}
+small{color:#a7b8bd}#label{font-size:17px;font-weight:600}
+@media(max-width:780px){main{padding:12px 0}body{font-size:14px}header{margin-bottom:12px}nav{grid-template-columns:repeat(3,minmax(0,1fr))}h1{font-size:16px}select{max-width:125px;padding:7px}section{gap:7px}section button{min-width:0;flex:1}.go{width:100%}#label{display:none}}
+</style></head><body>
+<main>
+<header><a class="brand" href="https://github.com/zhuxu317/AI_Sound_Skill">
+<svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#dcfc71"/><path d="M8 18v5m6-11v16m6-21v26m6-20v14m6-9v4" stroke="#111614" stroke-width="3" stroke-linecap="round"/></svg><h1>AI Sound Skill</h1></a>
+<div id="label" data-ui="watch"></div><select id="language" aria-label="Language / 语言"></select></header>
+<div class="screen"><video controls playsinline poster="poster.jpg" src="showreel.mp4?v=sports-duel" preload="metadata" data-aria="watch"></video>
+<button id="launch" data-aria="watch"><svg width="45%" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 1L23 12 5 23Z" fill="white"/></svg></button></div>
+<section><button id="a"></button><button id="b"></button><small>2 s + 2 s</small><a class="go" id="go"></a></section>
+<nav id="chapters" data-aria="clip"></nav>
+<footer><a data-page="sports.html" data-ui="sports"></a><a data-page="duel.html" data-ui="duel"></a><a href="packs.html" data-ui="link"></a><a href="showreel.mp4?v=sports-duel" download="showreel.mp4">MP4 ↓</a><a href="showreel.wav" download>WAV ↓</a><a href="https://github.com/zhuxu317/AI_Sound_Skill/blob/main/examples/showreel-credits.md" data-ui="credits"></a></footer>
+</main>
+<script src="games-ui.js"></script>
+<script>
+const $=id=>document.getElementById(id),v=document.querySelector('video');
+const keys=['s0','s2','s1','s3','s4','duel'],tr=UI.t;
+const names=['basketball','tennis','football','ping','golf','duel'];
+let index=-1,side=-1;
+v.volume=.64;
+$('launch').onclick=()=>v.play().catch(()=>{$('launch').hidden=true;v.controls=true});
+v.addEventListener('play',()=>{$('launch').hidden=true});
+function playAt(t){
+ v.currentTime=t;
+ v.play().catch(()=>{v.controls=true});
+ mark();
+}
+function mark(){
+ const next=Math.min(5,Math.floor(v.currentTime/4)),mix=v.ended?1:Math.floor(v.currentTime/2)%2;
+ if(next!==index){
+   index=next;
+   chapters.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)));
+   const url=new URL(index===5?'duel.html':'sports.html',location.href);
+   url.searchParams.set('lang',UI.lang);
+   if(index!==5)url.searchParams.set('sport',keys[index].slice(1));
+   $('go').href=url.href;$('go').textContent=tr('play')+'  ·  '+tr(keys[index])+'  ↗';
+ }
+ if(side!==mix){
+   side=mix;
+   $('a').setAttribute('aria-pressed',String(!side));$('b').setAttribute('aria-pressed',String(!!side));
+ }
+}
+const chapters=keys.map((key,i)=>{
+ const el=document.createElement('button');
+ el.onclick=()=>playAt(4*i);
+ $('chapters').appendChild(el);return el;
+});
+function switchTo(k){
+ const t=v.currentTime;
+ playAt(Math.min(5,Math.floor(t/4))*4+2*k+(v.ended?0:t%2));
+}
+$('a').onclick=()=>switchTo(0);$('b').onclick=()=>switchTo(1);
+addEventListener('keydown',e=>{
+ if(e.target.matches('select')||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(['Digit1','Digit2','KeyA','KeyB'].includes(e.code)){e.preventDefault();switchTo(['Digit1','KeyA'].includes(e.code)?0:1)}
+});
+for(const type of ['timeupdate','seeking','seeked','ended'])v.addEventListener(type,mark);
+v.addEventListener('play',()=>{function step(){mark();if(!v.paused)requestAnimationFrame(step)}step()});
+UI.init(()=>{
+ document.title=tr('watch')+' · AI Sound Skill';
+ $('a').textContent='A   /   '+tr('synth');$('b').textContent='B   /   '+tr('skill');
+ chapters.forEach((el,i)=>{el.innerHTML='<small>00:'+String(4*i).padStart(2,'0')+'</small>';el.append(tr(keys[i]))});
+ index=-1;mark();
+});
+const chapter=names.indexOf(new URL(location.href).searchParams.get('scene'));
+if(chapter>0){v.removeAttribute('poster');v.currentTime=chapter*4}
+</script></body></html>

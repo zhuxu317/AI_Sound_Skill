@@ -1,22 +1,16 @@
 [English](../README.md) · [简体中文](zh-CN.md) · **繁體中文** · [日本語](ja.md) · [한국어](ko.md) · [Deutsch](de.md) · [Français](fr.md) · [Español](es.md) · [Português](pt-BR.md) · [Italiano](it.md)
 
-# AI Sound Skill
+<p align="center">
+  <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
+</p>
 
-**把遊戲或短劇交給 AI，讓它挑選音效、對準動作，再混出一版給你試聽。**
+<p align="center"><strong>讓 Codex 為遊戲和短劇挑選音效、對準動作，混出一版給你聽。</strong></p>
 
-**[▶ 線上玩運動五合一](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [試聽音效](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 24 秒聽差異</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">瀏覽音效庫</a></p>
 
-[精簡版 · 317 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完整版 · 1,601 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  程式碼 MIT · 音效庫 CC0
+[![24 秒聽差異 · 五項挑戰 / 月下交鋒](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW)
 
-[![空港槍戰 · 海岸賽車 · 月下交鋒 · 賭場牌局](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
-
-**[▶ 開啟或下載 24 秒示範影片](../examples/showreel.mp4?raw=true)**　·　[純音訊示範 ↗](../examples/compare.wav?raw=true)
-
-空港槍戰 · 海岸賽車 · 月下交鋒 · 賭場牌局
-
-每個場景先聽 3 秒 **A · 基礎合成**，再用相同畫面聽 3 秒 **B · Skill 混音**。兩版已調到相近的響度。
-
-[三種音效比較 · 僅限非商用](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+每個動作播兩次，先聽 2 秒合成音（A），再聽 2 秒 Skill 實錄（B）。兩版已對齊響度。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 ## 複製一段提示詞就能試
 
@@ -45,6 +39,12 @@ https://github.com/zhuxu317/AI_Sound_Skill
 ```
 
 若 AI 無法存取儲存庫，請下載並解壓縮專案，再將資料夾加入工作區。
+
+## 下載與安裝
+
+[精簡版 · 317 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完整版 · 1,601 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  程式碼 MIT · 音效庫 CC0
+
+[三種音效比較 · 僅限非商用](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ---
 

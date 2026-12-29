@@ -1,22 +1,16 @@
 [English](../README.md) · [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [日本語](ja.md) · [한국어](ko.md) · [Deutsch](de.md) · [Français](fr.md) · [Español](es.md) · [Português](pt-BR.md) · **Italiano**
 
-# AI Sound Skill
+<p align="center">
+  <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
+</p>
 
-**La tua IA sceglie gli effetti per giochi e cortometraggi, li sincronizza con le immagini e prepara un primo mix.**
+<p align="center"><strong>Codex sceglie gli effetti sonori per giochi e cortometraggi e li sincronizza con le azioni.</strong></p>
 
-**[▶ Prova la demo sportiva](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [Ascolta gli effetti](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=it">▶ Confronta in 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=it">Cinque sport</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=it">Duello al chiaro di luna</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Libreria audio</a></p>
 
-[Base · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Completa · 1.601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  Codice MIT · Suoni CC0
+[![Confronta in 24 s · Cinque sport / Duello al chiaro di luna](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=it)
 
-[![Combattimento aereo · Gara automobilistica · Duello di spade · Poker](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
-
-**[▶ Guarda o scarica la demo di 24 secondi](../examples/showreel.mp4?raw=true)**　·　[Demo audio ↗](../examples/compare.wav?raw=true)
-
-Combattimento aereo · Gara automobilistica · Duello di spade · Poker
-
-Ogni scena si ripete a volume percepito simile. Ascolta 3 secondi di **A · sintesi di base**, poi 3 di **B · mix con lo Skill**.
-
-[Game Lab · solo per uso non commerciale](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+Ogni azione si ripete allo stesso volume. Ascolta 2 s di sintesi (A), poi 2 s del mix di Skill (B).　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 ## Copia un prompt per iniziare
 
@@ -45,6 +39,12 @@ Se non puoi esportare il video, dammi un elenco con i codici temporali e i file 
 ```
 
 Se l’IA non può accedere al repository, scaricalo, decomprimilo e aggiungi la cartella allo spazio di lavoro.
+
+## Download
+
+[Base · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Completa · 1.601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  Codice MIT · Suoni CC0
+
+[Game Lab · solo per uso non commerciale](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ---
 

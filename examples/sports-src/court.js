@@ -2,7 +2,7 @@
 const Court=(()=>{
  const canvas=document.querySelector('#view'),ctx=canvas.getContext('2d');
  const sports=['篮球','足球','网球','乒乓球','高尔夫'],actions=['跳投','射门','回球','对拉','挥杆'];
- const titles=['HOOPS','GOAL','TENNIS','RALLY','GOLF'],lime='#e1ff79',white='#fffce9',ink='#101e2a';
+ const lime='#e1ff79',white='#fffce9',ink='#101e2a';
  let c=ctx,seed=714;
  const rng=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),cache=[];
  const clamp=x=>Math.max(0,Math.min(1,x)),mix=(a,b,t)=>a+(b-a)*t;
@@ -13,7 +13,7 @@ const Court=(()=>{
  function line(s,w,...a){c.beginPath();c.moveTo(a[0],a[1]);for(let i=2;i<a.length;i+=2)c.lineTo(a[i],a[i+1]);c.lineWidth=w;c.strokeStyle=s;c.stroke()}
  function poly(s,...a){c.beginPath();for(let i=0;i<a.length;i+=2)c.lineTo(a[i],a[i+1]);c.closePath();fill(s)}
  function at(x,y,rot,fn){c.save();c.translate(x,y);c.rotate(rot);fn();c.restore()}
- function label(str,x,y,n,color=white,align='left',font='system-ui'){c.fillStyle=color;c.font='bold '+n+'px '+font;c.textAlign=align;c.textBaseline='middle';c.fillText(str,x,y)}
+ function label(str,x,y,n,color=white,align='left',font='system-ui'){c.fillStyle=color;c.font='bold '+n+'px '+font;c.textAlign=align;c.textBaseline='middle';c.fillText(str,x,y,x===512?505:x===93?127:x===88?210:x===831?86:1024)}
  function sky(){
    box(0,0,1024,335,grad(0,290,'#4b9ce4','#a9e5e9','#fff3c8'));
    for(let j=0;j<8;j++){
@@ -302,25 +302,26 @@ const Court=(()=>{
      for(let k=0;k<16;k++){const a=k*2.4,rr=22+h*(60+k*3);
        at(x+rr*Math.cos(a),y-42+rr*Math.sin(a),a+5*h,()=>box(-2,-5,5,10,k%3?lime:white,1))}
    }
-   box(24,21,211,59,'#0c1c2be8',14);box(36,32,40,37,lime,8);
-   label('0'+(i+1),56,51,20,ink,'center','monospace');label(sports[i],88,51,24);
-   label(titles[i],223,52,13,'#b5c3ca','right','monospace');
-   box(826,21,174,59,'#0c1c2be8',14);
-   label('命中',843,51,18,'#bed0d5');label(score+' / '+attempts,977,51,25,lime,'right','monospace');
+   if(options.clean)return;
+   const tr=UI.t,move=tr((power?'p':'a')+i);
+   box(24,21,292,59,'#0c1c2be8',14);box(36,32,40,37,lime,8);
+   label('0'+(i+1),56,51,20,ink,'center','monospace');label(tr('s'+i),88,51,24);
+   box(811,21,189,59,'#0c1c2be8',14);
+   label(tr('score'),831,51,18,'#bed0d5');label(score+' / '+attempts,977,51,23,lime,'right','monospace');
    if(!film){
      box(244,474,536,78,'#0b1a25eb',17);
      if(idle){
-       label('指针进入亮区时，点击'+(power?strong[i]:actions[i]),512,497,20,white,'center');
+       label(tr('ready'),512,497,20,white,'center');
        box(278,518,468,12,'#465563',6);box(278+468*(zone-half),518,936*half,12,lime,6);
        box(274+marker*468,511,8,26,'#fff',4);
      }else{
-       label(t<1.24?(power?strong[i]:actions[i])+'中…':win?(options.replay?'好球 · 重听':'好球！ +1'):'差一点，再试一次',512,511,26,win?lime:white,'center');
+       label(t<1.24?move+'…':win?(options.replay?tr('repeat'):tr('good')+' +1'):tr('retry'),512,511,26,win?lime:white,'center');
      }
      box(24,500,139,43,'#0c1c2be8',11);
-     label(mode==='B'?'B   实录版':'A   合成声',93,521,19,mode==='B'?lime:'#ffce90','center');
+     label(mode==='B'?'B   '+tr('skill'):'A   '+tr('synth'),93,521,19,mode==='B'?lime:'#ffce90','center');
    }else{
-     box(356,483,312,58,'#0c1c2be8',15);
-     label(['重运两次  /  空心入网','大力抽射  /  球网振动','甜区重击  /  落地','正手扣杀  /  落台','挥杆  /  入洞'][i],512,513,21,white,'center')
+     box(246,483,532,58,'#0c1c2be8',15);
+     label(move,512,513,21,white,'center')
    }
  }
  return {make,draw,sports,actions,strong,contact};

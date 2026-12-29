@@ -96,7 +96,7 @@ class Release(unittest.TestCase):
         responses = packs.read_json(packs.PACKS/'rooms'/'rooms.json')
         self.assertEqual(len(responses), 6)
         extra -= {'packs/rooms/'+r['file'] for r in responses.values()}
-        self.assertEqual(extra, {'packs/field/dynamic.wav','examples/tour.wav','examples/compare.wav',
+        self.assertEqual(extra, {'packs/field/dynamic.wav','examples/tour.wav','examples/compare.wav','examples/showreel.wav',
                                  'research/video-demo/albany_birdsong.wav',
                                  'research/video-demo/mission-creek-gulls-waves.wav',
                                  'research/video-demo/darke-lake-wind.wav'})
@@ -118,6 +118,8 @@ class Release(unittest.TestCase):
 
     def test_translated_homepages(self):
         public = release.reviewed_files()
+        # catalog.csv is created during staging, after reviewed_files().
+        included = set(public) | {'catalog.csv'}
         pages = {'README.md'} | {'docs/' + name for name in release.PUBLIC['docs'].split()}
         self.assertEqual(len(pages), 10)
         for name in pages:
@@ -128,12 +130,23 @@ class Release(unittest.TestCase):
             self.assertEqual({path(url) for url in languages}, pages - {name})
             for target in re.findall(r'\]\(([^)]+)\)', text):
                 if not target.startswith(('https://', '#')):
-                    self.assertIn(path(target), public)
+                    self.assertIn(path(target), included)
+            lang = 'en' if name=='README.md' else Path(name).stem
+            for demo in ('sports','duel','showreel'):
+                self.assertIn(f'/examples/{demo}.html?lang={lang}"',text)
+            for src in re.findall(r'<img src="([^"]+)"', text):
+                self.assertIn(path(src), public)
+            self.assertIn('showreel.wav?raw=true',text)
             prompts = re.findall(r'```text\n(.*?)\n```', text, flags=re.S)
             self.assertEqual(len(prompts), 2)
             for prompt in prompts:
                 self.assertIn('$game-sfx-engineer', prompt)
                 self.assertIn('game-sfx-engineer/SKILL.md', prompt)
+
+    def test_distinct_previews(self):
+        for name, seconds in [('compare',15), ('showreel',24)]:
+            with wave.open(str(ROOT/'examples'/f'{name}.wav')) as audio:
+                self.assertEqual(audio.getnframes(),seconds*audio.getframerate())
 
     def test_displayed_credits(self):
         page = ('<script type="application/ld+json">Author: Site owner Sound number: 3,598</script>'

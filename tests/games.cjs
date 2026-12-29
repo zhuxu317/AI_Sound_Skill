@@ -1,0 +1,110 @@
+// Offline checks for the two playable HTML files and the comparison player.
+// Install Playwright with Chromium. Set BROWSER=webkit for a second engine.
+const {chromium,webkit}=require('playwright');
+const {pathToFileURL}=require('node:url');
+const path=require('node:path'),assert=require('node:assert/strict');
+const base=process.env.DEMO_URL||pathToFileURL(path.resolve(__dirname,'../examples')+path.sep).href;
+const langs=['en','zh-CN','zh-TW','ja','ko','de','fr','es','pt-BR','it'];
+const engine=process.env.BROWSER==='webkit'?webkit:chromium;
+(async()=>{
+ const options=engine===chromium?{args:['--mute-audio']}:{};
+ if(base.startsWith('https:')&&process.env.HTTPS_PROXY)options.proxy={server:process.env.HTTPS_PROXY};
+ const browser=await engine.launch(options);
+ try{
+  const p=await browser.newPage({locale:'zh-CN'});
+  if(base.startsWith('file:'))await p.route(/^https?:/,r=>r.abort());
+  p.setDefaultTimeout(8500);
+  const errors=[];
+  p.on('pageerror',e=>errors.push(e.message));
+  const change=lang=>p.selectOption('#language',lang);
+  const open=async(name,query='')=>{
+    const url=new URL(name+'.html'+query,base);
+    if(process.env.DEMO_VERSION)url.searchParams.set('v',process.env.DEMO_VERSION);
+    await p.goto(url.href,{waitUntil:'domcontentloaded',timeout:45000});
+    await p.waitForFunction(()=>document.querySelector('#language')?.options.length===10);
+  };
+  const languages=async name=>{
+    for(const width of [375,1120]){
+      await p.setViewportSize({width,height:870});
+      const titles=new Set();
+      for(const lang of langs){
+        await change(lang);
+        const page=await p.evaluate(()=>({
+          lang:document.documentElement.lang,title:document.title,
+          overflow:document.documentElement.scrollWidth>innerWidth+1,
+          labels:[...document.querySelectorAll('button,h1,[data-ui],[data-page],#games,[role=status]')]
+           .filter(e=>e.getClientRects().length).map(e=>e.innerText).join(' '),
+          bad:[...document.querySelectorAll('a[data-page]')].some(a=>new URL(a.href).searchParams.get('lang')!==UI.lang)
+        }));
+        assert.equal(page.lang,lang);
+        assert(!page.overflow&&!page.bad,name+' '+lang+' '+width);
+        if(!['zh-CN','zh-TW','ja'].includes(lang))assert.doesNotMatch(page.labels,/[\u4e00-\u9fff]/);
+        titles.add(page.title);
+      }
+      assert.equal(titles.size,10);
+    }
+    await change('zh-CN');
+    console.log(name,'10 languages at 375 and 1120 px');
+  };
+  await open('sports','?lang=de&sport=2');
+  assert.equal(await p.inputValue('#language'),'de');
+  assert.equal(await p.evaluate(()=>stageSound.state.profile),2);
+  await languages('sports');
+  assert.equal(await p.locator('#pads button').count(),25);
+  await p.click('#compare');
+  await p.waitForFunction(()=>stageSound.ctx?.state==='running');
+  await p.click('#stop');
+  await p.click('#games button');
+  await p.locator('canvas').click();
+  await p.waitForFunction(()=>stageSound.count>0);
+  await change('fr');
+  await p.waitForFunction(()=>!document.querySelector('#again').disabled);
+  await p.keyboard.press('r');
+  assert.equal(await p.evaluate(()=>stageSound.mode),'A');
+  await p.waitForFunction(()=>!document.querySelector('#again').disabled);
+  assert.equal(await p.evaluate(()=>stageSound.scores[0][1]),1);
+  await p.keyboard.press('2');
+  assert.equal(await p.evaluate(()=>stageSound.mode),'B');
+  await open('duel','?lang=ko');
+  assert.equal(await p.inputValue('#language'),'ko');
+  await languages('duel');
+  await p.click('#start');
+  await p.waitForFunction(()=>stageSound.ctx?.state==='running');
+  await p.keyboard.press('1');
+  assert.equal(await p.evaluate(()=>stageSound.mode),'A');
+  await change('ja');
+  await p.keyboard.press('2');
+  assert.equal(await p.evaluate(()=>stageSound.mode),'B');
+  await p.waitForFunction(()=>{const r=stageSound.round;return r.phase==='wait'&&r.left<.3&&r.left>.045});
+  await p.keyboard.press('Space');
+  await p.waitForFunction(()=>stageSound.round.phase==='counter');
+  await p.keyboard.press('j');
+  await p.waitForFunction(()=>stageSound.round.foe===4);
+  await open('showreel','?lang=fr&scene=duel');
+  await p.waitForFunction(()=>document.querySelector('video').readyState>=1);
+  await p.waitForFunction(()=>document.querySelector('#go').href.includes('duel.html?lang=fr'));
+  assert(Math.abs(await p.evaluate(()=>document.querySelector('video').duration)-24)<.1);
+  await p.click('#launch');
+  await p.waitForFunction(()=>!v.paused&&v.currentTime>20&&document.querySelector('#launch').hidden);
+  await p.evaluate(()=>v.pause());
+  await languages('showreel');
+  for(const [i,s] of [0,2,1,3,4,null].entries()){
+    await p.locator('#chapters button').nth(i).click();
+    await p.waitForFunction(t=>!v.paused&&!v.seeking&&v.currentTime>t&&v.currentTime<t+2,i*4);
+    const link=new URL(await p.getAttribute('#go','href'));
+    assert.equal(link.searchParams.get('lang'),'zh-CN');
+    assert.equal(link.searchParams.get('sport'),s===null?null:String(s));
+    assert(link.pathname.endsWith(s===null?'duel.html':'sports.html'));
+    await p.click('#b');
+    await p.waitForFunction(t=>!v.seeking&&v.currentTime>=t&&v.currentTime<t+2,i*4+2);
+    await p.click('#a');
+    await p.waitForFunction(t=>!v.seeking&&v.currentTime>=t&&v.currentTime<t+2,i*4);
+  }
+  await change('it');
+  await p.click('#go');
+  await p.waitForFunction(()=>window.stageSound?.round?.phase==='intro');
+  assert.equal(await p.inputValue('#language'),'it');
+  assert.deepEqual(errors,[]);
+  console.log('Sports replay, duel counter, six A/B scenes and handoff OK');
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

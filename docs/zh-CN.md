@@ -1,52 +1,69 @@
 [English](../README.md) · **简体中文** · [繁體中文](zh-TW.md) · [日本語](ja.md) · [한국어](ko.md) · [Deutsch](de.md) · [Français](fr.md) · [Español](es.md) · [Português](pt-BR.md) · [Italiano](it.md)
 
-# AI Sound Skill
+<p align="center">
+  <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
+</p>
 
-**把游戏或短剧交给 AI。它会挑选音效、对齐动作，再混出一版给你试听。**
+<p align="center"><strong>让 Codex 为游戏和短剧选音效、对准动作，混出一版给你听。</strong></p>
 
-**[▶ 在线玩体育五合一](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [试听音效](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN">▶ 24 秒听对比</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-CN">五项挑战</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-CN">月下拼刀</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">浏览音效库</a></p>
 
-[精简版 · 317 条](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完整版 · 1,601 条](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  代码 MIT · 音效库 CC0
+[![24 秒听对比 · 五项挑战 / 月下拼刀](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN)
 
-[![空港枪战 · 海岸赛车 · 月下拼刀 · 赌场牌局](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
+每个动作放两遍，先听 2 秒合成声（A），再听 2 秒 Skill 实录（B）。两版已匹配响度。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
-**[▶ 打开或下载 24 秒对比视频](../examples/showreel.mp4?raw=true)**　·　[只听音频 ↗](../examples/compare.wav?raw=true)
+| 想听什么 | 点开就能玩 |
+| :--- | :--- |
+| 篮球砸地的闷响，接着是球鞋急停的摩擦声 | [五项挑战](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-CN) · 在亮区出手，按 **R** 换轨重听同一球 |
+| 刀刃相撞时的脆响，和格挡后渐弱的金属余音 | [月下拼刀](https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-CN) · 按 **空格** 格挡，按 **J** 反击 |
 
-空港枪战 · 海岸赛车 · 月下拼刀 · 赌场牌局
+也可以直接听 [网球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=tennis) · [足球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=football) · [乒乓球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=ping) · [高尔夫](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=golf)。两款游戏都支持十种语言，按 **1 / 2** 切换音效。
 
-每个场景先听 3 秒 **A · 基础合成**，再用同一段画面听 3 秒 **B · Skill 混音**。两版已匹配响度。
+## 给自己的项目配音效
 
-[下载体育五合一](../examples/sports.html?raw=true)，保存后用浏览器打开。点「连听四项」比较普通和强击，按 **T** 切换力度。看准亮区出手，按 **R** 用另一条音轨重听同一球。[查看 74 条体育音效](../packs/sports/README.md)。
+在 Codex 中打开游戏项目，或附上一段短剧。选下面一段提示词，点代码框右上角复制。
 
-[三档音效实验室 · 仅限非商用](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
-
-## 复制一段提示词就能试
-
-在 Codex 里打开项目。做短剧时附上视频，再复制下面对应的提示词。选音和混音交给 AI。
-
-### 给游戏配音效
-
-```text
-请用 $game-sfx-engineer 改进这个游戏的音效。
-若未安装，请先阅读以下仓库的 game-sfx-engineer/SKILL.md 并按其中说明使用素材。
-https://github.com/zhuxu317/AI_Sound_Skill
-根据动作和接触材质自动选音，连续动作交替使用不同录音。
-让声音对准实际接触的瞬间，保留玩法、音量和静音设置。
-用同一段游戏画面做一份修改前后的试听，尽量匹配两版响度。
-```
-
-### 给短剧配音效
+### 游戏 · 保留玩法，换一套声音
 
 ```text
-请用 $game-sfx-engineer 为我附上的短剧片段配音效。
-若未安装，请先阅读以下仓库的 game-sfx-engineer/SKILL.md 并按其中说明使用素材。
+请用 $game-sfx-engineer 为这个游戏重新配音效。
+如果还没安装，请先阅读这个仓库的 game-sfx-engineer/SKILL.md 并按说明使用素材。
 https://github.com/zhuxu317/AI_Sound_Skill
-按画面安排脚步、道具声和环境声。对白出现时，把音效压低。
-保留原片，另存预览视频，并单独导出音效轨。
-如果无法渲染视频，请提供标好时间码的音效清单和对应的 WAV 文件。
+
+找出玩家最常触发的动作，按材质、力度和距离选择 CC0 录音。
+让声音在碰撞发生时响起。连续动作要有变化，避免反复播放同一条录音。
+保留玩法、音量和静音设置。让我能在游戏里切换原声和新版，比较同一段操作。
 ```
 
-如果 AI 无法访问仓库，下载并解压项目，把文件夹加入当前工作区即可。
+### 短剧 · 让脚步和道具声跟上画面
+
+```text
+请用 $game-sfx-engineer 给附上的短剧片段配音效。
+如果还没安装，请先阅读这个仓库的 game-sfx-engineer/SKILL.md 并按说明使用素材。
+https://github.com/zhuxu317/AI_Sound_Skill
+
+按画面给脚步、开门、物品落地等动作配上 CC0 录音，补上贴合场景的环境声。
+有对白时压低音效，保留原片，另存一份预览视频并单独导出音效轨。
+如果无法渲染视频，请给我带时间码的音效清单和对应的 WAV 文件。
+```
+
+## 选一个版本，装进 Codex
+
+| 下载 | 适合什么项目 | 包内音效 |
+| :--- | :--- | ---: |
+| [精简版 · 8.5 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) | 先试一个小游戏，给按键、脚步和碰撞配音 | 317 条 |
+| [完整版 · 216 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip) | 包含精简版，另有体育、街景、自然环境和更多拟音 | 1,601 条 |
+
+解压后，将 `game-sfx-engineer` 文件夹放入 `~/.codex/skills/`。如果 Codex 无法访问 GitHub，也可以把解压后的文件夹放到项目里，让它读取其中的 `SKILL.md`。
+
+**代码采用 MIT 许可，以上两版的音效均为 CC0。** [查阅逐条出处](../catalog.csv) · [查看 74 条体育录音与剪辑说明](../packs/sports/README.md)
+
+<details>
+<summary>另有非商用对比包，下载前请看许可</summary>
+
+[下载三档音效实验室 · v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) 可比较原版、Skill 版和非商用增强版。增强录音需要署名，仅限非商用，未包含在上面的两个安装包里。[查看许可与署名要求](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+
+</details>
 
 ---
 

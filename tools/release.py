@@ -28,13 +28,15 @@ PREFIX = 'AI_Sound_Skill/'
 # rights and contents have been reviewed, even if Git already tracks it.
 PUBLIC = {
     '': '.gitignore .nojekyll LICENSE AUDIO.md README.md GUIDE.md CONTRIBUTING.md index.html',
+    'docs/assets': 'signal.svg',
     'docs': 'de.md es.md fr.md it.md ja.md ko.md pt-BR.md zh-CN.md zh-TW.md',
-    'examples': ('showreel.jpg showreel.mp4 showreel-credits.md '
-                 'compare.wav tour.wav listening-desk.png library-preview.png '
+    'examples': ('games-ui.js duel.html showreel.html poster.jpg showreel.jpg showreel.mp4 showreel-credits.md '
+                 'showreel.wav compare.wav tour.wav listening-desk.png library-preview.png '
                  'field.html drop.html drop.template.html library.html library.template.html '
                  'listen.html lab.template.html packs.html window.html sports.html'),
+    'examples/duel-src': 'game.html art.js play.js',
     'examples/sports-src': 'game.html play.js court.js',
-    'tools': ('build_examples.py build_sports.py build_packs.py catalog.py check_bylines.py release.py package_skill.py '
+    'tools': ('demo.cjs build_examples.py build_sports.py build_packs.py catalog.py check_bylines.py release.py package_skill.py '
               'prepare_core.py prepare_expansion.py prepare_field.py prepare_workshop.py '
               'preview.cjs tour.cjs wave.cjs'),
     'tools/templates': ('drop.html.in field.html.in held.html.in lab.html.in library.html.in '
@@ -42,7 +44,7 @@ PUBLIC = {
     'packs/rooms': ('README.md bundle.py prepare.py bus.js rooms.json sources.json index.html '
                     'room_bathroom.wav room_bedroom.wav room_church.wav room_hall.wav '
                     'room_parking.wav room_stairs.wav'),
-    'tests': ('browser.cjs compat.cjs duration.cjs field.cjs held.cjs jump.cjs piano.cjs listening-pack.cjs packs.cjs rooms.cjs player.test.cjs synth.test.cjs '
+    'tests': ('games.cjs browser.cjs compat.cjs duration.cjs field.cjs held.cjs jump.cjs piano.cjs listening-pack.cjs packs.cjs rooms.cjs player.test.cjs synth.test.cjs '
               'test_kit.py test_packs.py test_release.py window.cjs'),
     'research': 'README.md field-recordings.md open-films.md usage-limits.md video-cc0.md',
     'research/video-demo': ('README.md albany_birdsong.json albany_birdsong.wav '

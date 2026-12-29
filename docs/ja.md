@@ -1,22 +1,16 @@
 [English](../README.md) · [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · **日本語** · [한국어](ko.md) · [Deutsch](de.md) · [Français](fr.md) · [Español](es.md) · [Português](pt-BR.md) · [Italiano](it.md)
 
-# AI Sound Skill
+<p align="center">
+  <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
+</p>
 
-**ゲームや短編ドラマの場面に合わせて、AI が効果音を選び、動きに合わせてミックスします。**
+<p align="center"><strong>ゲームや短編映像に合わせて、Codex が効果音を選び、動きに合わせてミックスします。</strong></p>
 
-**[▶ スポーツゲームを遊ぶ](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [効果音を試聴](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja">▶ 24 秒で聴き比べ</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja">スポーツ5種</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja">月夜の決闘</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">効果音を探す</a></p>
 
-[基本版 · 317点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完全版 · 1,601点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  コード MIT · 効果音 CC0
+[![24 秒で聴き比べ · スポーツ5種 / 月夜の決闘](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja)
 
-[![空中戦 · カーレース · 剣戟 · ポーカー](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
-
-**[▶ 24 秒の比較動画を開く・ダウンロード](../examples/showreel.mp4?raw=true)**　·　[音声のみのデモ ↗](../examples/compare.wav?raw=true)
-
-空中戦 · カーレース · 剣戟 · ポーカー
-
-各場面で **A · シンプルな合成音** を 3 秒、続いて同じ映像で **B · Skill のミックス** を 3 秒再生します。音量感はそろえてあります。
-
-[ゲーム音の比較 · 非商用限定](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+同じ動きで合成音（A）と Skill のミックス（B）を 2 秒ずつ再生します。ラウドネス調整済みです。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 ## プロンプトをコピーして試す
 
@@ -45,6 +39,12 @@ https://github.com/zhuxu317/AI_Sound_Skill
 ```
 
 AI からリポジトリにアクセスできない場合は、ダウンロードして展開し、フォルダーをワークスペースに追加してください。
+
+## ダウンロード
+
+[基本版 · 317点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完全版 · 1,601点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  コード MIT · 効果音 CC0
+
+[ゲーム音の比較 · 非商用限定](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ---
 

@@ -1,22 +1,16 @@
 [English](../README.md) · [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [日本語](ja.md) · [한국어](ko.md) · [Deutsch](de.md) · **Français** · [Español](es.md) · [Português](pt-BR.md) · [Italiano](it.md)
 
-# AI Sound Skill
+<p align="center">
+  <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
+</p>
 
-**Pour un jeu ou un court métrage, votre IA choisit les bruitages, les synchronise à l’image et prépare un premier mixage.**
+<p align="center"><strong>Codex choisit les bruitages de vos jeux et courts métrages et les synchronise avec l’action.</strong></p>
 
-**[▶ Jouer à la démo sportive](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [Écouter les sons](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=fr">▶ Comparer en 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=fr">Cinq sports</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=fr">Duel au clair de lune</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Sonothèque</a></p>
 
-[Essentiel · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Intégrale · 1 601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  Code sous MIT · Sons sous CC0
+[![Comparer en 24 s · Cinq sports / Duel au clair de lune](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=fr)
 
-[![Combat aérien · Course automobile · Duel au sabre · Poker](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
-
-**[▶ Voir ou télécharger la démo de 24 secondes](../examples/showreel.mp4?raw=true)**　·　[Démo audio ↗](../examples/compare.wav?raw=true)
-
-Combat aérien · Course automobile · Duel au sabre · Poker
-
-Chaque scène passe deux fois à volume perçu comparable. Écoutez 3 secondes de **A · synthèse simple**, puis 3 secondes de **B · mixage avec le Skill**.
-
-[Game Lab · usage non commercial uniquement](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+Chaque geste est répété à volume égal. Écoutez 2 s de synthèse (A), puis 2 s du mix Skill (B).　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 ## Copiez une consigne pour commencer
 
@@ -45,6 +39,12 @@ Si le rendu est impossible, fournis la liste des effets avec leurs minutages et 
 ```
 
 Si l’IA n’a pas accès au dépôt, téléchargez-le, décompressez-le et ajoutez le dossier à votre espace de travail.
+
+## Téléchargements
+
+[Essentiel · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Intégrale · 1 601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  Code sous MIT · Sons sous CC0
+
+[Game Lab · usage non commercial uniquement](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ---
 

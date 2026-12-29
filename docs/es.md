@@ -1,22 +1,16 @@
 [English](../README.md) · [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [日本語](ja.md) · [한국어](ko.md) · [Deutsch](de.md) · [Français](fr.md) · **Español** · [Português](pt-BR.md) · [Italiano](it.md)
 
-# AI Sound Skill
+<p align="center">
+  <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
+</p>
 
-**Tu IA elige los efectos para tu juego o cortometraje, los sincroniza con la imagen y prepara una mezcla de prueba.**
+<p align="center"><strong>Codex elige y sincroniza los efectos de sonido de tus juegos y cortometrajes.</strong></p>
 
-**[▶ Jugar a la demo deportiva](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [Escuchar efectos](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es">▶ Comparar en 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=es">Cinco deportes</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=es">Duelo lunar</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Biblioteca de sonidos</a></p>
 
-[Básica · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Completa · 1.601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  Código MIT · Sonidos CC0
+[![Comparar en 24 s · Cinco deportes / Duelo lunar](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es)
 
-[![Combate aéreo · Carreras · Duelo de espadas · Póquer](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
-
-**[▶ Ver o descargar la demo de 24 segundos](../examples/showreel.mp4?raw=true)**　·　[Demo de audio ↗](../examples/compare.wav?raw=true)
-
-Combate aéreo · Carreras · Duelo de espadas · Póquer
-
-Cada escena se repite con un volumen percibido similar. Escucha 3 segundos de **A · síntesis básica** y luego 3 de **B · mezcla con el Skill**.
-
-[Game Lab · solo para uso no comercial](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+Cada acción se repite al mismo volumen. Escucha 2 s de síntesis (A) y luego 2 s de la mezcla de Skill (B).　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 ## Copia una instrucción para empezar
 
@@ -45,6 +39,12 @@ Si no puedes exportar el vídeo, entrega una lista con códigos de tiempo y los 
 ```
 
 Si la IA no tiene acceso al repositorio, descárgalo, descomprímelo y añade la carpeta al espacio de trabajo.
+
+## Descargas
+
+[Básica · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Completa · 1.601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  Código MIT · Sonidos CC0
+
+[Game Lab · solo para uso no comercial](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ---
 

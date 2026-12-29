@@ -1,0 +1,163 @@
+// Rebuild the demo from game renderers and the same game event mixers.
+// Run after tools/build_sports.py, with Playwright Chromium and FFmpeg installed.
+const {chromium}=require('playwright'),fs=require('node:fs'),path=require('node:path'),os=require('node:os');
+const {pathToFileURL}=require('node:url'),{spawnSync}=require('node:child_process');
+const root=path.resolve(__dirname,'../examples'),work=process.env.REEL_DIR||fs.mkdtempSync(path.join(os.tmpdir(),'sfx-'));
+const output=process.env.OUTPUT_DIR||root;
+const ffmpeg=(args,input)=>{
+ const r=spawnSync(process.env.FFMPEG||'ffmpeg',['-hide_banner','-nostdin','-y',...args],{cwd:work,input,maxBuffer:20000000});
+ if(r.status!==0)throw r.error||Error(r.stderr.toString().slice(-440));
+ return r;
+};
+const readPCM=['-f','f32le','-ar','48000','-ac','2','-i','pipe:0'];
+function loudness(bytes){
+ const result=ffmpeg([...readPCM,'-af','loudnorm=print_format=json','-f','null','-'],bytes);
+ const obj=JSON.parse(result.stderr.toString().match(/\{\s*"input_i"[\s\S]*?\}/)[0]);
+ return {lufs:+obj.input_i,peak:+obj.input_tp};
+}
+const write=(file,b64)=>fs.writeFileSync(path.join(work,file),Buffer.from(b64,'base64'));
+const names=['BASKETBALL','TENNIS','FOOTBALL','TABLE TENNIS','GOLF','MOON DUEL'];
+const order=[0,2,1,3,4,5];
+async function capture(){
+ const browser=await chromium.launch({args:['--mute-audio']});
+ const errors=[];
+ try{
+  const pages=[];
+  for(const name of ['sports','duel']){
+    const p=await browser.newPage({offline:true});
+    p.on('pageerror',e=>errors.push(e.message));
+    await p.addInitScript(()=>{window.requestAnimationFrame=()=>0});
+    await p.goto(pathToFileURL(path.join(root,name+'.html')).href+'?lang=en');
+    await p.evaluate(()=>{
+      if(!window.stageSound)throw Error('Game not ready');
+      const cv=document.querySelector('canvas');
+      if(stageSound.model){
+        cv.width=1280;cv.height=720;cv.getContext('2d').scale(1.25,1.25);
+      }
+      window.renderScene=(i,t)=>{
+        if(i<5){
+          const court=stageSound.model;
+          court.draw(court.make(i,.37,true),t,{clean:true});
+        }else{
+          // Enemy winds up, the player blocks and then counters.
+          const hit=t<.84?.52:1.16,age=t-hit;
+          duel(4+t,hit,age,age,true,0);
+        }
+        return cv;
+      };
+    });
+    pages.push(p);
+  }
+  // Compose the cover directly from these scenes at the selected contact times.
+  const covers=[];
+  for(const [i,t] of [[0,.999],[5,.602],[3,.114],[1,.145]]){
+   const scene=await pages[+(i===5)].evaluate(([i,t])=>renderScene(i,t).toDataURL('image/png'),[i,t]);
+   covers.push(scene);
+  }
+  const [jpg,poster]=await pages[0].evaluate(async shots=>{
+    const sheet=document.createElement('canvas');sheet.width=1800;sheet.height=550;
+    const c=sheet.getContext('2d');
+    const draw=async (k,x1,x2,cx,cy,s)=>{
+      const el=new Image();el.src=shots[k];await el.decode();
+      c.save();c.beginPath();c.moveTo(x1+70,-1);c.lineTo(x2+70,-1);c.lineTo(x2-70,sheet.height+1);c.lineTo(x1-70,sheet.height+1);c.closePath();c.clip();
+      c.drawImage(el,(x1+x2)/2-cx*s,sheet.height/2-cy*s,1280*s,720*s);
+      c.restore();
+    };
+    c.fillStyle='#071621';c.fillRect(0,0,1800,550);
+    await draw(0,-80,400,908,285,.96);
+    await draw(3,401,899,682,388,.86);
+    await draw(1,900,1510,636,343,.808);
+    await draw(2,1511,1930,244,326,.951);
+    for(const x of [400,900,1510]){
+      c.beginPath();c.moveTo(x+70,0);c.lineTo(x-70,550);c.strokeStyle='#f6ffeb';c.lineWidth=6;c.stroke();
+    }
+    c.fillStyle='#0a1825c9';c.beginPath();c.arc(900,275,83,0,Math.PI*2);c.fill();
+    c.lineWidth=5;c.strokeStyle='#ffffffde';c.stroke();
+    c.fillStyle='white';c.beginPath();c.moveTo(880,238);c.lineTo(880,312);c.lineTo(940,275);c.closePath();c.fill();
+    const exportJpg=()=>sheet.toDataURL('image/jpeg',.94).split(',')[1];
+    const wide=exportJpg();
+    // Keep the browser's play control separate from the 16:9 player poster.
+    sheet.width=1280;sheet.height=720;
+    await draw(0,-76,484,875,347,1.06);
+    await draw(1,485,1356,678,355,1.03);
+    c.beginPath();c.moveTo(554,0);c.lineTo(414,720);
+    c.strokeStyle='#f6ffeb';c.lineWidth=5;c.stroke();
+    return [wide,exportJpg()];
+  },covers);
+  fs.writeFileSync(path.join(output,'showreel.jpg'),Buffer.from(jpg,'base64'));
+  fs.writeFileSync(path.join(output,'poster.jpg'),Buffer.from(poster,'base64'));
+  if(process.env.COVER_ONLY)return;
+  const pcm=[],audioStats=[];
+  for(const [idx,i] of order.entries()){
+   const p=pages[+(i===5)];
+   const pair=await p.evaluate(async i=>{
+      const result=[];
+      const items=i===5?[['swing',.33],['perfect',.52],['swing',1.01],['counter',1.16]].map(([id,t])=>({id,t})):stageSound.model.make(i,.37,true).events;
+      for(const mix of ['A','B']){
+        const ctx=new OfflineAudioContext(2,96000,48000);
+        const mixer=i<5?stageSound.sound(ctx,ctx.destination):swordMixer(ctx,ctx.destination,()=>.41);
+        for(const e of items){
+          const takes=mixer.cue(i<5?e:e.id,mix,e.t);
+          if(mix==='B'&&!takes.every(t=>t.take))throw Error('Missing '+e.id);
+        }
+        const raw=await ctx.startRendering(),v=new Float32Array(192000);
+        for(let ch=0;ch<2;ch++){
+          const x=raw.getChannelData(ch);
+          for(let k=0;k<x.length;k++)v[2*k+ch]=x[k]*Math.min(1,k/192,(x.length-1-k)/2400);
+        }
+        const bytes=new Uint8Array(v.buffer);let base='';
+        for(let n=0;n<bytes.length;n+=16384)base+=String.fromCharCode(...bytes.subarray(n,n+16384));
+        result.push(btoa(base));
+      }
+      return result;
+   },i);
+   const buffers=pair.map(x=>Buffer.from(x,'base64')),stats=buffers.map(loudness);
+   const target=Math.min(-20,...stats.map(x=>x.lufs-x.peak-2.1));
+   stats.forEach(({lufs},k)=>{
+     const gain=10**((target-lufs)/20),buf=buffers[k];
+     for(let j=0;j<buf.length;j+=4)buf.writeFloatLE(buf.readFloatLE(j)*gain,j);
+     pcm.push(buf);
+   });
+   audioStats.push({scene:names[idx],target});
+   for(let j=0;j<60;j+=10){
+     const data=await p.evaluate(({j,i,idx,name})=>{
+       const screen=document.createElement('canvas');screen.width=1280;screen.height=720;
+       const c=screen.getContext('2d');
+       return Array.from({length:10},(_,k)=>{
+         const frame=j+k;c.drawImage(renderScene(i,frame/30),0,0);
+         const shade=c.createLinearGradient(0,0,0,720);
+         shade.addColorStop(0,'#06101ea6');shade.addColorStop(.22,'#06101e00');
+         shade.addColorStop(.75,'#06101e00');shade.addColorStop(1,'#06101ed1');
+         c.fillStyle=shade;c.fillRect(0,0,1280,720);
+         c.font='bold 26px system-ui';c.textAlign='right';c.fillStyle='#f8fafb';
+         c.fillText(name,1234,67);c.textAlign='left';c.font='bold 21px monospace';
+         c.fillText('AI SOUND SKILL',44,670);c.textAlign='right';c.fillText('0'+(idx+1)+' / 06',1236,670);
+         for(let n=0;n<60;n++){
+           c.fillStyle=n<=frame?'#ddff77':'#ffffff64';c.fillRect(302+n*11.3,656,7,6);
+         }
+         return ['A','B'].map((m,n)=>{
+           c.fillStyle=n?'#deff76':'#ffd299';c.beginPath();c.roundRect(41,31,194,58,13);c.fill();
+           c.fillStyle='#0b1821';c.font='800 27px system-ui';c.textAlign='center';
+           c.fillText(n?'B   /   SKILL':'A   /   SYNTH',138,70);
+           return screen.toDataURL('image/jpeg',.965).split(',')[1];
+         });
+       });
+     },{j,i,idx,name:names[idx]});
+     data.forEach((pair,k)=>pair.forEach((frame,m)=>write('f'+String(idx*120+m*60+j+k).padStart(4,'0')+'.jpg',frame)));
+   }
+   console.log(names[idx],target.toFixed(2));
+  }
+  if(errors.length)throw Error(errors.join(' '));
+  fs.writeFileSync(path.join(work,'master.f32'),Buffer.concat(pcm));
+  ffmpeg(['-framerate','30','-i','f%04d.jpg','-f','f32le','-ar','48000','-ac','2','-i','master.f32','-c:v','libx264','-preset','fast','-crf','17','-g','60','-pix_fmt','yuv420p','-c:a','aac','-b:a','224k','-movflags','+faststart',path.join(output,'showreel.mp4')]);
+  ffmpeg(['-f','f32le','-ar','48000','-ac','2','-i','master.f32','-ar','32000','-c:a','pcm_s16le',path.join(output,'showreel.wav')]);
+  const sample=ffmpeg(['-i',path.join(output,'showreel.mp4'),'-vn','-f','f32le','pipe:1']).stdout;
+  const stride=48000*2*2*4;
+  for(const [idx,a] of audioStats.entries()){
+    const [left,right]=[idx*2,idx*2+1].map(n=>loudness(sample.subarray(n*stride,(n+1)*stride)));
+    console.log(a.scene,left,right);
+    if(Math.abs(left.lufs-right.lufs)>.55||Math.max(left.peak,right.peak)>-.5)throw Error('Check levels: '+a.scene);
+  }
+ }finally{await browser.close()}
+}
+capture().catch(e=>{console.error(e.stack);process.exitCode=1});

@@ -1,22 +1,16 @@
 [English](../README.md) · [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [日本語](ja.md) · **한국어** · [Deutsch](de.md) · [Français](fr.md) · [Español](es.md) · [Português](pt-BR.md) · [Italiano](it.md)
 
-# AI Sound Skill
+<p align="center">
+  <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
+</p>
 
-**게임이나 짧은 드라마의 한 장면을 보여 주세요. AI가 효과음을 고르고 장면에 맞춰 믹싱합니다.**
+<p align="center"><strong>Codex가 게임과 단편 영상에 맞는 효과음을 골라 동작에 맞춰 믹싱합니다.</strong></p>
 
-**[▶ 스포츠 게임 체험](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [효과음 듣기](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko">▶ 24초 비교 듣기</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ko">스포츠 5종</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ko">달빛 결투</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">효과음 찾기</a></p>
 
-[기본판 · 317개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [전체판 · 1,601개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  코드 MIT · 효과음 CC0
+[![24초 비교 듣기 · 스포츠 5종 / 달빛 결투](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko)
 
-[![공중전 · 레이싱 · 검술 대결 · 포커](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
-
-**[▶ 24초 비교 영상 보기 또는 다운로드](../examples/showreel.mp4?raw=true)**　·　[오디오 데모 ↗](../examples/compare.wav?raw=true)
-
-공중전 · 레이싱 · 검술 대결 · 포커
-
-장면마다 **A · 기본 합성음**을 3초간 들려준 뒤 같은 화면에 **B · Skill 믹스**를 3초간 들려줍니다. 두 버전의 체감 음량을 맞췄습니다.
-
-[게임 사운드 비교 · 비상업용 한정](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+같은 동작에 맞춰 합성음(A)과 Skill 믹스(B)를 2초씩 들려줍니다. 두 버전의 음량을 맞췄습니다.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 ## 프롬프트를 복사해서 시작하기
 
@@ -45,6 +39,12 @@ https://github.com/zhuxu317/AI_Sound_Skill
 ```
 
 AI가 저장소에 접근할 수 없다면 프로젝트를 내려받아 압축을 풀고 작업 공간에 폴더를 추가하세요.
+
+## 다운로드
+
+[기본판 · 317개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [전체판 · 1,601개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  코드 MIT · 효과음 CC0
+
+[게임 사운드 비교 · 비상업용 한정](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ---
 

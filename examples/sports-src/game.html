@@ -15,19 +15,30 @@ aside{border-top:1px solid #314047;margin-top:20px;padding-top:20px}#pads{displa
 #notice a{color:inherit}#pads [data-power]{border-color:#7b9b6e;color:var(--lime)}
 #pads [data-nc]{border-color:#b48e5d;color:#ffda98}#nc[aria-pressed=true]{background:#ffda98;color:#152021}
 @media(max-width:680px){#force button{padding:7px 9px;font-size:13px}#force small{display:none}#force{gap:5px}#pairNow{order:5;width:100%}#pairNow:empty{display:none}}
+select{font:inherit;background:#17232c;color:white;border:1px solid #49616d;padding:8px;border-radius:9px}
+nav{grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{overflow-wrap:anywhere}
+header .row{gap:6px}#language{max-width:152px}
+footer{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}footer a{text-decoration:none}
+@media(max-width:680px){nav button{padding:6px 2px;font-size:13px}
+ #language{max-width:110px;font-size:13px;padding:7px}#commands .row{gap:4px}#fire,#again{min-width:0;font-size:13px}
+ #commands label{flex-wrap:wrap}header{gap:6px;margin-bottom:9px}header .row button{font-size:13px;padding:7px}
+ nav{grid-template-columns:repeat(6,minmax(0,1fr))}nav button{grid-column:span 2}nav button:nth-last-child(-n+2){grid-column:span 3}
+ :is(:lang(zh),:lang(ja),:lang(ko)) nav{grid-template-columns:repeat(5,minmax(0,1fr))}
+ :is(:lang(zh),:lang(ja),:lang(ko)) nav button:nth-child(n){grid-column:auto}}
 </style></head>
-<body><main><header><div><span>AI SOUND SKILL　/　05</span><h1>五项挑战</h1></div><div class="row"><button id="a">1　合成声</button><button id="b">2　实录版</button></div></header>
-<div id="notice" hidden>加录版含非商用音效。金色按钮、网球和乒乓球的「加录」仅限非商业用途。<a href="#creditsTitle">查看作者与许可</a></div>
-<nav id="games" aria-label="选择项目"></nav>
+<body><main><header><div><span>AI SOUND SKILL　/　05</span><h1 data-ui="sports">五项挑战</h1></div><div class="row"><button id="a">1　合成声</button><button id="b">2　实录版</button><select id="language" aria-label="Language / 语言"></select></div></header>
+<div id="notice" hidden><span data-ui="extraInfo"></span> <a href="#creditsTitle" data-ui="credits"></a></div>
+<nav id="games" data-aria="select"></nav>
 <div class="row" id="force">
-<div class="row" id="forceControls" role="group" aria-label="击球力度">
-<button id="normal">普通</button><button id="heavy">强击</button><button id="nc" hidden>加录 · 非商用</button>
-<small>按 T 切换</small></div>
+<div class="row" id="forceControls" role="group" data-aria="intensity">
+<button id="normal" data-ui="normal">普通</button><button id="heavy" data-ui="heavy">强击</button><button id="nc" hidden data-ui="nc">非商用</button>
+<small>［T］</small></div>
 <span id="pairNow" role="status"></span>
-<div class="row"><button id="compare">▶ 普通 → 强击</button><button id="listenAll">连听四项</button></div></div>
-<canvas width="1024" height="576" id="view" tabindex="0" aria-label="指针进入亮色区域时点击或按空格击球"></canvas>
-<div id="commands" class="row"><div class="row"><button id="fire">击球　空格</button><button id="again" disabled>换轨重听　R</button></div><span id="status" role="status">瞄准亮区，一击得分</span><label>音量<input id="vol" type="range" min="0" max="100" value="55"></label></div>
-<aside><div class="row"><h2>单独听一个动作</h2><button id="stop">停止试听</button></div><div id="pads"></div>
-<p>用 1 / 2 切换音轨，Q / E 切换项目。按 R 用另一条音轨重放上一球，分数不变。普通和强击使用不同录音。单项试听始终播放实录或拟音。</p>
-<details id="creditsTitle"><summary>录音来源与许可</summary><p>片段来自 BigSoundBank 的 WAV 和 Freesound 原作者页面的 HQ MP3，常规版录音均标注 <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>。剪辑时截取动作，调整电平并淡出。合成声为本项目编写的对照。</p><div id="credits"></div></details></aside>
-</main><!--bank--><!--court--><!--play--></body></html>
+<div class="row"><button id="compare">▶ 普通 → 强击</button><button id="listenAll" data-ui="all">连听四项</button></div></div>
+<canvas width="1024" height="576" id="view" tabindex="0" data-aria="ready"></canvas>
+<div id="commands" class="row"><div class="row"><button id="fire">击球　空格</button><button id="again" disabled>换轨重听　R</button></div><span id="status" role="status">瞄准亮区，一击得分</span><label><span data-ui="volume">音量</span><input id="vol" type="range" min="0" max="100" value="55"></label></div>
+<aside><div class="row"><h2 data-ui="pads">单独听一个动作</h2><button id="stop" data-ui="stop">停止试听</button></div><div id="pads"></div>
+<p data-ui="how"></p>
+<details id="creditsTitle"><summary data-ui="credits"></summary><p><span data-ui="source"></span> <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p><div id="credits"></div></details><footer><a data-page="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html" data-ui="duel"></a><a data-page="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html" data-ui="watch"></a><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html" data-ui="link"></a></footer></aside>
+</main><!--bank--><!--ui--><!--court--><!--play--></body></html>
