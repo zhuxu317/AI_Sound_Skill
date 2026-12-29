@@ -11,11 +11,11 @@
 
 ## オンラインデモ
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja">▶ 24 秒で聴き比べ</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja">スポーツ5種</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja">月夜の決闘</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=ja">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=ja">ベルベット 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja">効果音の試聴</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja">▶ 32 秒で聴き比べ</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja">スポーツ5種</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja">月夜の決闘</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=ja">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=ja">ベルベット 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja">効果音の試聴</a></p>
 
-[![24 秒で聴き比べ · スポーツ5種 / 月夜の決闘](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja)
+[![32 秒で聴き比べ · スポーツ5種 / 月夜の決闘 / UNDERRUN / ベルベット 21](../examples/four-games.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja)
 
-同じ動きで合成音と Skill の音を各 2 秒、同じラウドネスで再生します。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+全 8 シーン。原音または合成音と Skill の音を、同じラウドネスで 2 秒ずつ再生します。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 <table>
 <tr>

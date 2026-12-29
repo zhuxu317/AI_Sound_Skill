@@ -30,7 +30,7 @@ PUBLIC = {
     '': '.gitignore .nojekyll LICENSE AUDIO.md CREDITS.md README.md GUIDE.md CONTRIBUTING.md index.html',
     'docs/assets': 'signal.svg',
     'docs': 'de.md es.md fr.md it.md ja.md ko.md pt-BR.md zh-CN.md zh-TW.md',
-    'examples': ('games-ui.js gallery.html duel.html showreel.html poster.jpg sports-duel.jpg showreel.mp4 showreel-credits.md '
+    'examples': ('games-ui.js reel-scenes.js gallery.html duel.html showreel.html poster.jpg four-games.jpg showreel.mp4 showreel-credits.md '
                  'showreel.wav compare.wav tour.wav listening-desk.png library-preview.png '
                  'field.html drop.html drop.template.html library.html library.template.html '
                  'listen.html lab.template.html packs.html window.html sports.html underrun.html cards.html'),

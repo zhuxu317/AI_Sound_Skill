@@ -10,9 +10,9 @@
 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 可以，须遵守许可 / Yes, subject to the license | 署名、链接原作和许可，标明改动。 / Credit the creator, link the source and license, and indicate changes. |
 | CC BY-NC [3.0](https://creativecommons.org/licenses/by-nc/3.0/) / [4.0](https://creativecommons.org/licenses/by-nc/4.0/) | **仅限非商用 / Noncommercial only** | 仍须署名。商用需另获许可。 / Attribution is still required. Obtain separate permission for commercial use. |
 
-**精简版与完整版**收录的音效均标为 CC0。「五项挑战」「月下拼刀」「纸牌 21 点」及 24 秒对比视频使用项目合成音和 CC0 素材。[UNDERRUN](examples/underrun-src/LICENSE.md) 沿用原版合成音效，并可切换到 Skill 的 CC0 音效，不含原作配乐。项目对有权处置的音频剪辑、分层、合成与混音贡献也采用 CC0。第三方游戏及其原配乐不在此授权范围内。
+**精简版与完整版**收录的音效均标为 CC0。「五项挑战」「月下拼刀」「纸牌 21 点」使用项目合成音和 CC0 素材。[UNDERRUN](examples/underrun-src/LICENSE.md) 沿用原版合成音效，并可切换到 Skill 的 CC0 音效，不含原作配乐。32 秒对比视频沿用四款游戏的音效和许可。项目对有权处置的音频剪辑、分层、合成与混音贡献也采用 CC0。第三方游戏及其原配乐不在此授权范围内。
 
-**Core and Full** contain CC0 sounds. Five sports, Moon Duel, Velvet 21 and the 24-second reel use project synthesis and CC0 samples. [UNDERRUN](examples/underrun-src/LICENSE.md) compares its original synthesized effects with Skill’s CC0 layers. Its soundtrack is omitted. The project dedicates its own audio edits, layers, synthesis and mixes to CC0 to the extent it can. Third-party games and their soundtracks retain their own terms.
+**Core and Full** contain CC0 sounds. Five sports, Moon Duel and Velvet 21 use project synthesis and CC0 samples. [UNDERRUN](examples/underrun-src/LICENSE.md) compares its original synthesized effects with Skill’s CC0 layers. Its soundtrack is omitted. The 32-second comparison uses these four games’ effects under the same terms. The project dedicates its own audio edits, layers, synthesis and mixes to CC0 to the extent it can. Third-party games and their soundtracks retain their own terms.
 
 原创代码及文档采用 [MIT](LICENSE)。CC0 只涵盖声明人有权放弃的权利。请留意隐私、肖像、商标等第三方权利，勿暗示作者为项目背书。
 

@@ -11,11 +11,11 @@
 
 ## 온라인 데모
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko">▶ 24초 비교 듣기</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ko">스포츠 5종</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ko">달빛 결투</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=ko">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=ko">벨벳 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko">효과음 미리 듣기</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko">▶ 32초 비교 듣기</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ko">스포츠 5종</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ko">달빛 결투</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=ko">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=ko">벨벳 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko">효과음 미리 듣기</a></p>
 
-[![24초 비교 듣기 · 스포츠 5종 / 달빛 결투](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko)
+[![32초 비교 듣기 · 스포츠 5종 / 달빛 결투 / UNDERRUN / 벨벳 21](../examples/four-games.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko)
 
-같은 동작에 맞춰 합성음과 Skill 녹음을 같은 음량으로 2초씩 재생합니다.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+8개 장면에서 원본 또는 합성음과 Skill 효과음을 같은 음량으로 2초씩 들려줍니다.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 <table>
 <tr>

@@ -11,11 +11,11 @@
 
 ## 線上示範
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 24 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-TW">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-TW">紙牌 21 點</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW">音效庫試聽</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 32 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-TW">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-TW">紙牌 21 點</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW">音效庫試聽</a></p>
 
-[![24 秒音效比較 · 五項挑戰 / 月下交鋒](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW)
+[![32 秒音效比較 · 五項挑戰 / 月下交鋒 / UNDERRUN / 紙牌 21 點](../examples/four-games.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW)
 
-同一動作，先聽 2 秒合成音，再聽 2 秒 Skill 實錄。兩版響度已對齊。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+8 個場景，每段先聽 2 秒原版或合成音，再聽 2 秒 Skill。兩版響度已對齊。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 <table>
 <tr>

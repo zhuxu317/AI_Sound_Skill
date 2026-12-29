@@ -157,7 +157,11 @@ class Release(unittest.TestCase):
             self.assertIn('CC BY-NC', text)
             for pack in ('Game-Lab-NC', 'SFX-sports-NC', 'SFX-impact-extra-NC'):
                 self.assertIn('/'+pack+'.zip)', text)
-            self.assertIn('examples/sports-duel.jpg', text)
+            self.assertIn('examples/four-games.jpg', text)
+            self.assertIn('32', text.split('examples/four-games.jpg')[0].splitlines()[-1])
+            if lang=='zh-CN':
+                self.assertEqual(re.findall(r'showreel.html\?lang=zh-CN&scene=(\w+)', text),
+                                 ['underrun','basketball','duel','cards','tennis','football','ping','golf'])
             self.assertIn('~/.claude/skills/', text)
             self.assertIn('~/.codex/skills/', text)
             for scene in ('sports', 'duel', 'underrun', 'cards'):
@@ -173,7 +177,7 @@ class Release(unittest.TestCase):
                 self.assertIn('game-sfx-engineer/SKILL.md', prompt)
 
     def test_distinct_previews(self):
-        for name, seconds in [('compare',15), ('showreel',24)]:
+        for name, seconds in [('compare',15), ('showreel',32)]:
             with wave.open(str(ROOT/'examples'/f'{name}.wav')) as audio:
                 self.assertEqual(audio.getnframes(),seconds*audio.getframerate())
 

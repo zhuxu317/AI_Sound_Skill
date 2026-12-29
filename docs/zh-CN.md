@@ -11,13 +11,13 @@
 
 ## 在线演示
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN">▶ 24 秒音效对比</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-CN">五项挑战</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-CN">月下拼刀</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-CN">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-CN">纸牌 21 点</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-CN">音效库试听</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN">▶ 32 秒音效对比</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-CN">五项挑战</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-CN">月下拼刀</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-CN">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-CN">纸牌 21 点</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-CN">音效库试听</a></p>
 
-[![24 秒音效对比 · 五项挑战 / 月下拼刀](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN)
+[![32 秒音效对比 · 五项挑战 / 月下拼刀 / UNDERRUN / 纸牌 21 点](../examples/four-games.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN)
 
-同一动作，先听 2 秒合成声，再听 2 秒 Skill 实录。两版响度已匹配。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+8 个场景，每段先听 2 秒原版或合成声，再听 2 秒 Skill。两版响度已匹配。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
-**分段试听**　[篮球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=basketball) · [网球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=tennis) · [足球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=football) · [乒乓球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=ping) · [高尔夫](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=golf) · [月下拼刀](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=duel)
+**分段试听**　[像素枪战](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=underrun) · [篮球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=basketball) · [月下拼刀](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=duel) · [纸牌 21 点](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=cards) · [网球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=tennis) · [足球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=football) · [乒乓球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=ping) · [高尔夫](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN&scene=golf)
 
 <table>
 <tr>

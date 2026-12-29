@@ -1,5 +1,5 @@
 // The foley layers and trims follow the project's original A/B auditions.
-function soundDesk(){
+function soundDesk(offline=null,random=Math.random){
  const layers={
    deal:[['card_slide',1.15]],place:[['card_place',.79]],flip:[['card_push',1.1],['card_place',.62,.094]],
    collect:[['card_fan',1.22]],token:[['chip',.93]],payout:[['chips',1.13]],
@@ -12,15 +12,15 @@ function soundDesk(){
  const oscillators=new Set();
  function unlock(){
    if(!ctx){
-     ctx=new AudioContext();
+     ctx=offline||new AudioContext();
      master=ctx.createGain();master.gain.value=volume;
      const limiter=ctx.createDynamicsCompressor();
      limiter.threshold.value=-6;limiter.knee.value=4;limiter.ratio.value=14;
      limiter.attack.value=.002;limiter.release.value=.12;
      master.connect(limiter).connect(ctx.destination);
-     kit=GameSFX.create({context:ctx,output:master,volume: .81*.87801,maxVoices:22});
+     kit=GameSFX.create({context:ctx,output:master,volume:.81*.87801,maxVoices:22,random});
    }
-   if(ctx.state!=='running')ctx.resume().catch(()=>document.querySelector('#notice').textContent=tr('pause'));
+   if(!offline&&ctx.state!=='running')ctx.resume().catch(()=>document.querySelector('#notice').textContent=tr('pause'));
  }
  function stop(){
    kit?.stopAll();
@@ -28,9 +28,9 @@ function soundDesk(){
    oscillators.clear();
  }
  function set(next){if(mode!==next){stop();mode=next}}
- function cue(id,pan=0,power=1){
+ function cue(id,pan=0,power=1,when){
    if(!ctx)return;
-   const t=ctx.currentTime;
+   const t=when??ctx.currentTime;
    if(mode==='A'){
      const [a,b,duration]=notes[id],osc=ctx.createOscillator(),amp=ctx.createGain();
      osc.frequency.setValueAtTime(a,t);osc.frequency.exponentialRampToValueAtTime(b,t+duration);

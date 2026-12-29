@@ -11,11 +11,11 @@
 
 ## Demos online
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=pt-BR">▶ Comparação de 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=pt-BR">Cinco esportes</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=pt-BR">Duelo ao luar</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=pt-BR">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=pt-BR">Velvet 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=pt-BR">Amostras de áudio</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=pt-BR">▶ Comparação de 32 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=pt-BR">Cinco esportes</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=pt-BR">Duelo ao luar</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=pt-BR">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=pt-BR">Velvet 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=pt-BR">Amostras de áudio</a></p>
 
-[![Comparação de 24 s · Cinco esportes / Duelo ao luar](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=pt-BR)
+[![Comparação de 32 s · Cinco esportes / Duelo ao luar / UNDERRUN / Velvet 21](../examples/four-games.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=pt-BR)
 
-Mesma ação e volume. 2 s de síntese e 2 s de mixagem do Skill.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+Oito cenas com o mesmo volume. Primeiro 2 s de som original ou sintetizado, depois 2 s com o Skill.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 <table>
 <tr>

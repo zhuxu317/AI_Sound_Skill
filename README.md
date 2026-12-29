@@ -11,11 +11,11 @@
 
 ## Live demos
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en">▶ 24-second A/B comparison</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=en">Five sports</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=en">Moon Duel</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=en">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=en">Velvet 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en">Sound library previews</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en">▶ 32-second A/B comparison</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=en">Five sports</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=en">Moon Duel</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=en">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=en">Velvet 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en">Sound library previews</a></p>
 
-[![24-second A/B comparison · Five sports / Moon Duel](examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en)
+[![32-second A/B comparison · Five sports / Moon Duel / UNDERRUN / Velvet 21](examples/four-games.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en)
 
-Same action, matched loudness. 2 s synth, then 2 s Skill.　[MP4](examples/showreel.mp4?raw=true) · [WAV](examples/showreel.wav?raw=true)
+Eight scenes, matched loudness. Each plays for 2 s with the original or synth effects, then 2 s with Skill.　[MP4](examples/showreel.mp4?raw=true) · [WAV](examples/showreel.wav?raw=true)
 
 <table>
 <tr>

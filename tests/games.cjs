@@ -136,26 +136,30 @@ const engine=process.env.BROWSER==='webkit'?webkit:chromium;
   await p.click('#stand');
   await p.waitForFunction(()=>stageSound.state.status==='result');
   assert.equal(await p.evaluate(()=>stageSound.state.round),2);
-  await open('showreel','?lang=fr&scene=duel');
-  await p.waitForFunction(()=>document.querySelector('video').readyState>=1);
-  await p.waitForFunction(()=>document.querySelector('#go').href.includes('duel.html?lang=fr'));
-  assert(Math.abs(await p.evaluate(()=>document.querySelector('video').duration)-24)<.1);
+  await open('showreel','?lang=fr&scene=cards');
+  await p.waitForFunction(()=>v.readyState>=1&&document.querySelector('#go').href.includes('cards.html?lang=fr'));
+  assert(Math.abs(await p.evaluate(()=>v.duration)-32)<.1);
   await p.click('#launch');
-  await p.waitForFunction(()=>!v.paused&&v.currentTime>20&&document.querySelector('#launch').hidden);
+  await p.waitForFunction(()=>!v.paused&&v.currentTime>=12&&v.currentTime<14&&document.querySelector('#launch').hidden);
   await p.evaluate(()=>v.pause());
   await languages('showreel');
-  for(const [i,s] of [0,2,1,3,4,null].entries()){
+  const expected=['underrun',0,'duel','cards',2,1,3,4];
+  assert.equal(await p.locator('#chapters button').count(),expected.length);
+  for(const [i,s] of expected.entries()){
     await p.locator('#chapters button').nth(i).click();
-    await p.waitForFunction(t=>!v.paused&&!v.seeking&&v.currentTime>t&&v.currentTime<t+2,i*4);
+    await p.waitForFunction(t=>!v.paused&&!v.seeking&&v.currentTime>=t&&v.currentTime<t+2,i*4);
     const link=new URL(await p.getAttribute('#go','href'));
     assert.equal(link.searchParams.get('lang'),'zh-CN');
-    assert.equal(link.searchParams.get('sport'),s===null?null:String(s));
-    assert(link.pathname.endsWith(s===null?'duel.html':'sports.html'));
+    const sport=typeof s==='number';
+    assert.equal(link.searchParams.get('sport'),sport?String(s):null);
+    assert(link.pathname.endsWith((sport?'sports':s)+'.html'));
+    assert((await p.textContent('#a')).includes(s==='underrun'?'原版':'合成声'));
     await p.click('#b');
     await p.waitForFunction(t=>!v.seeking&&v.currentTime>=t&&v.currentTime<t+2,i*4+2);
     await p.click('#a');
     await p.waitForFunction(t=>!v.seeking&&v.currentTime>=t&&v.currentTime<t+2,i*4);
   }
+  await p.locator('#chapters button').nth(2).click();
   await change('it');
   await p.click('#go');
   await p.waitForFunction(()=>window.stageSound?.round?.phase==='intro');
@@ -178,6 +182,6 @@ const engine=process.env.BROWSER==='webkit'?webkit:chromium;
   assert.equal(new Set(sounds.map(row=>row[0])).size,6);
   assert(sounds.every(([src,file])=>src===file));
   assert.deepEqual(errors,[]);
-  console.log('Sports replay, duel counter, UNDERRUN weapons, hit/stand, six A/B scenes, handoff and six WAV previews OK');
+  console.log('Sports replay, duel counter, UNDERRUN weapons, hit/stand, eight A/B scenes, handoff and six WAV previews OK');
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

@@ -8,7 +8,7 @@
 
 用现场录音和拟音为游戏和短剧制作更真实的音效。支持 Codex 和 Claude Code。用同一组脚步、挥动、刀剑碰撞、枪声和拾取动作，比较简单电子声、分层合成与实录采样混音。七个内嵌音频的示例都能离线打开，运行时不需要 API、服务器或外部音频文件。
 
-**[24 秒游戏对比](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN)**　·　[15 秒三种音源对比](examples/compare.wav)　·　[三种音源对比](examples/listen.html)　·　[落球实验](examples/drop.html)　·　[317 条 CC0 音效](examples/library.html)
+**[32 秒游戏对比](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN)**　·　[15 秒三种音源对比](examples/compare.wav)　·　[三种音源对比](examples/listen.html)　·　[落球实验](examples/drop.html)　·　[317 条 CC0 音效](examples/library.html)
 
 **[新素材串听 · 30 秒](examples/tour.wav)**　·　[雨天的窗边](examples/window.html)　·　[全库搜索](examples/packs.html)　·　[音源调研和视频取声](research/README.md)
 
@@ -64,9 +64,9 @@
 
 ## 先玩，再比较
 
-[五项挑战](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-CN) 和 [月下拼刀](https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-CN) 可在游戏中切换十种语言。按 **1** 听合成声，按 **2** 听 Skill 录音。五项挑战还可按 **R**，用另一种音效重放刚才的一球。离线时直接打开 `examples/sports.html` 或 `examples/duel.html`。
+[五项挑战](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-CN)、[月下拼刀](https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-CN)、[UNDERRUN](https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-CN) 和 [纸牌 21 点](https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-CN) 支持十种语言。按 **1** 听原版或合成声，按 **2** 听 Skill。五项挑战还可按 **R**，用另一种音效重放刚才的一球。离线时直接打开 `examples/` 里的 `sports.html`、`duel.html`、`underrun.html` 或 `cards.html`。
 
-[24 秒演示](examples/showreel.mp4?raw=true) 用六个场景分别对比两种声音。各场景按相同的动作顺序播放两次，每次 2 秒。[查看时间点与录音出处](examples/showreel-credits.md)。
+[32 秒演示](examples/showreel.mp4?raw=true) 用八个场景分别对比两种声音。各场景按相同的动作顺序播放两次，每次 2 秒。[查看时间点与录音出处](examples/showreel-credits.md)。
 
 ## 三种音源对比
 
@@ -209,7 +209,7 @@ node tests/duration.cjs --short
 # 生成四款单文件游戏并验证多语言和操作
 python3 tools/build_sports.py
 node tests/games.cjs
-# 用游戏画面和音效重建 24 秒演示、封面和音轨，需安装 FFmpeg
+# 用游戏画面和音效重建 32 秒演示、封面和音轨，需安装 FFmpeg
 node tools/demo.cjs
 # 仅重新生成演示动图可用 PREVIEWS_ONLY=1 node tools/demo.cjs
 # 根据 WAV 生成音效库试听波形和来源索引
