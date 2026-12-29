@@ -129,11 +129,23 @@ def write_audition(out, pack, clips):
         peaks = np.maximum.reduceat(x, edges[:-1])
         bins = np.rint(255 * np.sqrt(peaks / x.max())).astype("u1")
         audio[edit[0]] = [edit[0], round(len(x) / RATE, 4), base64.b64encode(bins).decode()]
-    tracks = [dict(id=key, label=e["label"], tags=e["tags"],
-                   clips=[audio[name] for name in e["files"]])
-              for key, e in pack["events"].items()]
+    sources = {k: {field: s[field] for field in ("author", "title", "url")}
+               for k, s in pack["sources"].items()}
+    tracks = []
+    for key, event in pack["events"].items():
+        files = event["files"]
+        ids = event.get("take_sources")
+        if ids is None and len(event["sources"]) == 1:
+            ids = event["sources"] * len(files)
+        if (not ids or len(ids) != len(files) or set(ids) != set(event["sources"])
+                or not set(ids) <= sources.keys()):
+            raise ValueError(f"Check per-take credits for {key}")
+        tracks.append(dict(id=key, label=event["label"], tags=event["tags"],
+                           clips=[[*audio[name], sid] for name, sid in zip(files, ids)]))
     index = json.dumps(tracks, ensure_ascii=False, separators=(",", ":"))
-    (out / "tracks.js").write_text("const foleyTracks = " + index + ";\n", encoding="utf-8")
+    credits = json.dumps(sources, ensure_ascii=False, separators=(",", ":"))
+    (out / "tracks.js").write_text(f"const foleyTracks = {index};\nconst foleySources = {credits};\n",
+                                   encoding="utf-8")
     if out.resolve() != HERE:
         (out / "listen.html").write_bytes((HERE / "listen.html").read_bytes())
 

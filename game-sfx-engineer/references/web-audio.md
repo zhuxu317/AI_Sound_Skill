@@ -60,3 +60,30 @@ Use a contact-begin event with a threshold. If the physics engine emits multiple
 | `stopAll()`, `dispose()` | Cancel queued sounds on scene change. Dispose on teardown. Only the internally created context is closed. |
 
 The output stage rounds large peaks. Still leave headroom for music, other buses and resampling. For shooting or other fast repetition, tune the per-ID cooldown in seconds below the shortest intended interval. A higher priority protects important cues when voice capacity is full. A muted game should never play a backlog after resuming.
+
+## Continuous actions
+
+In sample mode, build a bank with `build --extras held_sewing_machine --out machine.js`. After unlocking audio, keep the handle for the duration of a press.
+
+```js
+let action
+function onPress() {
+  action ??= player.hold("held_sewing_machine", {pan: 0.2})
+}
+function onRelease() {
+  action?.release()
+  action = null
+}
+function onCancel() {
+  player.stopAll()
+  action = null
+}
+```
+
+For a timed demo call `action?.release(player.context.currentTime + 2)` to start the recorded ending after two seconds. The ending adds its own duration. A quick `action?.stop()` cancels only this sound. Clean up held sounds on lost pointer capture, blur, pause and resets. Use `play(id)` for one pass. The hold API returns null for cues without a recorded sustain, for synthetic banks or when the voice cannot be scheduled. The exported WAV bank includes the same loop and ending markers under `sustain` in seconds.
+
+## Optional room reflections
+
+When a cue needs room reflections, the full kit adds `optional/rooms/` (in a checkout, `packs/rooms/`). Run its `bundle.py` to list the recorded spaces, then `bundle.py stairs hall --out rooms.js` with Python. Load the result alongside the cue bank. The offline `index.html` compares the same four recordings across rooms. Its sources are processed CC0 MP3 previews, intended for game sound design.
+
+After a user gesture, use one context for both the reverb and the game. Create a bus with `const bus = await GameSFXRooms.create(ctx)`, call `bus.select("stairs", 0.35)` and route the player with `GameSFX.create({context: ctx, output: bus.input})`. Select spaces at quiet transitions because a change clears the old tail. Call `bus.select(null)` for dry playback. Keep headroom on the final mix, use a separate dry bus for UI and call `bus.dispose()` at teardown.

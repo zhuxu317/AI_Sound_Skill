@@ -1,7 +1,7 @@
 ---
 name: game-sfx-engineer
 license: MIT for code and documentation. See AUDIO.md for the CC0 bank and external audio terms.
-description: Design and integrate game sound effects when building action games, browser games or interactive prototypes, or improving game audio. Use for 游戏音效、打击感、刀剑碰撞、枪声、脚步、拟音, repeated electronic beeps, material response, footsteps across surfaces, environmental interactions, fantasy and sci-fi cues, or sourcing reusable audio from licensed recordings and videos. Includes offline CC0 samples, procedural synthesis and a Web Audio player. Skip music, dialogue, silent deliverables and unrelated game edits.
+description: Design and integrate game sound effects when building action games, browser games or interactive prototypes, or improving game audio. Use for 游戏音效、打击感、刀剑碰撞、枪声、脚步、体育音效、拟音, repeated electronic beeps, material response, footsteps across surfaces, environmental interactions, fantasy and sci-fi cues, or sourcing reusable audio from licensed recordings and videos. Includes offline CC0 samples, procedural synthesis and a Web Audio player. Skip music, dialogue, silent deliverables and unrelated game edits.
 ---
 
 # Game SFX Engineer
@@ -14,7 +14,8 @@ Give each important game action a recognizable sound, with a believable onset, m
 - For physical actions, start with matching project sounds or this kit's edited recordings. Use a few different takes before adding subtle pitch changes. Reserve bare tones for deliberately electronic feedback, retro art direction or an explicit comparison.
 - Prefer a small embedded sample bank even for one HTML file. Use layered synthesis if recordings are disallowed, the byte budget is tight, or the direction is stylized. A game can also use existing music and a separate SFX bus.
 - Resolve the skill directory from this file. Run `python3 "$SKILL/scripts/sfx.py" search` to see IDs, tags, variant counts and authors. Add a term such as `金属` or `wood` to filter. Use `search --groups` for category counts. For changing terrain look up `@steps` and map surface IDs to takes at the moment of contact. Use only matching events. The player's gain and concurrency defaults are tuned for short one-shots.
-- For held actions, compare the onset, sustained texture and release. Look for continuous takes before repeating one short clip. Use a separate long-form ambience track for environmental beds. For installed add-ons, run `search --extras --groups` and `ambience` as described in [optional audio](references/sources.md#optional-cc0-packs).
+- For installed add-ons, run `search --extras --groups` and `ambience` as described in [optional audio](references/sources.md#optional-cc0-packs). Use `@fauna` for independent animal calls. For 体育音效 or sports, search `@sports`. Select separate regular and power takes by impact speed. See the sports table in the source guide. Separate paddle, bounce and goal contacts. Reserve the longer rally and dribbling recordings for scenes without live ball physics. For held actions check `@held` for recorded starts, loops and endings. Call `player.hold(id)` on press and `handle?.release()` on release. Stream long ambience separately.
+- For jumps, use the [Foley terrain pairs](references/sources.md) in the full kit. Trigger takeoff and touchdown separately. Sample the surface again at landing, since it can differ from the one the player left.
 
 ## Integrate
 

@@ -1,0 +1,756 @@
+{
+  "sources": {
+    "meta-piano": {
+      "title": "Meta Piano",
+      "author": "Meta Creative Audio",
+      "url": "https://github.com/facebookincubator/Meta-open-sound/tree/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original_sha256": {
+        "INSPiano_Vel01_C4_01.ogg": "8af4661a8396e8bb2247f576d3b201e34f68f0289268c28b70018c607178d8be",
+        "INSPiano_Vel01_D5_01.ogg": "523392a2f3a166a55de1d4b150065ee904782cc6a9e2ce313320fee8c7af69c4",
+        "INSPiano_Vel01_E5_01.ogg": "d66bf4d66e8fc5beb371a511e79f5a3a28c0160addaf594c0d18f9ed472b294c",
+        "INSPiano_Vel01_G4_01.ogg": "e05c81cae593dfa100e76e3f06a9824bbfa16d0161f496d41a22119ff057489f",
+        "INSPiano_Vel01_G5_01.ogg": "ebe4979eb8ffedaa26db6c2fcd8947a673c20fe345f0575507b556443446974f",
+        "INSPiano_Vel02_C4_01.ogg": "363dafd1c915cb2ba205af685740d14e4c5e002b4870abf167e63297782a2a06",
+        "INSPiano_Vel02_D5_01.ogg": "fdf1485b45df0e04f879b2e47809d2e740ff1882c696564cc59a786d515a7a60",
+        "INSPiano_Vel02_E5_01.ogg": "8b5b8605579f6c4fc398036010eac79132e07c4d65b753b993f520f6c66c65ab",
+        "INSPiano_Vel02_G4_01.ogg": "be12ef8460040cfb9bf59b0c57fd726389d7ea2ac9e4ceb09a471111c6a2226e",
+        "INSPiano_Vel02_G5_01.ogg": "17967ed757b314a82ea7d2ca53773d3205ada7ea87c5d323e65d8fad19d5e37a",
+        "INSPiano_Vel03_C4_01.ogg": "f6df379bfb60e074fdb640eb33298a3150960b9c27fa9247740036fb8d9b55d6",
+        "INSPiano_Vel03_D5_01.ogg": "ce50855784b79ef1547b6615740d2ba968999957b834b74b25a378ee1d45c9fc",
+        "INSPiano_Vel03_E5_01.ogg": "7b1a53c4f8ec8bde95abfcf433a5ad5266fda5bd708e51f82d76ae64fde014be",
+        "INSPiano_Vel03_G4_01.ogg": "ca73a2234dc42a38ed9f9e7f3f1d89e50df79bb1a5f89e1df09baeb5fce92bec",
+        "INSPiano_Vel03_G5_01.ogg": "65c4f5a276a877678841edc02919712063adb9bde26b7b0978e37ad5e8c58ac7",
+        "INSPiano_Vel04_C4_01.ogg": "c2d55b0b915454c342f82fd0c86b903615f0c14626a745b71df4ab7167813c8a",
+        "INSPiano_Vel04_D5_01.ogg": "1a71b0a9a6df6ea8c94e95372a1dd36126b028d7c3225a462d25276fab9aecbd",
+        "INSPiano_Vel04_E5_01.ogg": "d8da6c73f17963e88763237aaf4fe8ec2fe42451447764236820467119aac42f",
+        "INSPiano_Vel04_G4_01.ogg": "fdf87d56714e8adb099c373012b7da165a3485884a0591a8bc8c4c8d115ecbec",
+        "INSPiano_Vel04_G5_01.ogg": "6e39cfe73858eaef5d4b2be5b9fbb7a3e728841490a60081279f379cfefcab13"
+      },
+      "changes": "Full Opus notes, 85 Hz high-pass, gain by velocity layer, 16-frame attack ramp, 150 ms final fade. Mono PCM16 at 48 kHz."
+    }
+  },
+  "events": {
+    "piano_c4_pp": {
+      "label": "钢琴 C4 · 很轻",
+      "group": "piano",
+      "tags": [
+        "很轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "C4",
+        "pp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel01_C4_01.ogg"
+      ],
+      "files": [
+        "piano_c4_pp-01.wav"
+      ],
+      "sha256": [
+        "395c348cf2d3d7f66e89264b3b7a13c31cafa4264130565b78f5f59454dd6666"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_c4_mp": {
+      "label": "钢琴 C4 · 稍轻",
+      "group": "piano",
+      "tags": [
+        "稍轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "C4",
+        "mp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel02_C4_01.ogg"
+      ],
+      "files": [
+        "piano_c4_mp-01.wav"
+      ],
+      "sha256": [
+        "86f9d630541a0663807529274275239b3885cdf5ef8e1505baf7de48ae6fb18d"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_c4_mf": {
+      "label": "钢琴 C4 · 稍强",
+      "group": "piano",
+      "tags": [
+        "稍强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "C4",
+        "mf",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel03_C4_01.ogg"
+      ],
+      "files": [
+        "piano_c4_mf-01.wav"
+      ],
+      "sha256": [
+        "c72a49055fd52759594fe2e4c97841a9675636a8cf10652c1d8212580b0f51eb"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_c4_ff": {
+      "label": "钢琴 C4 · 很强",
+      "group": "piano",
+      "tags": [
+        "很强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "C4",
+        "ff",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel04_C4_01.ogg"
+      ],
+      "files": [
+        "piano_c4_ff-01.wav"
+      ],
+      "sha256": [
+        "a24ba0f4724c58d1b5eaf84b1f27ee6138e77461d9a3aa489fd7ef2f641df887"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_g4_pp": {
+      "label": "钢琴 G4 · 很轻",
+      "group": "piano",
+      "tags": [
+        "很轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "G4",
+        "pp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel01_G4_01.ogg"
+      ],
+      "files": [
+        "piano_g4_pp-01.wav"
+      ],
+      "sha256": [
+        "15e98579c675f9d2368c45c4b504878e53a2ce9dc351707096583b30a6f9f181"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_g4_mp": {
+      "label": "钢琴 G4 · 稍轻",
+      "group": "piano",
+      "tags": [
+        "稍轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "G4",
+        "mp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel02_G4_01.ogg"
+      ],
+      "files": [
+        "piano_g4_mp-01.wav"
+      ],
+      "sha256": [
+        "cd156abde8f058b74ae7327208ad104063442c3b3e4168cdab86ed20c2725cbf"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_g4_mf": {
+      "label": "钢琴 G4 · 稍强",
+      "group": "piano",
+      "tags": [
+        "稍强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "G4",
+        "mf",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel03_G4_01.ogg"
+      ],
+      "files": [
+        "piano_g4_mf-01.wav"
+      ],
+      "sha256": [
+        "b41d656f9d4fa4476e6f61692525bef03fbfac4d0260d47efcf0f27d449cd442"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_g4_ff": {
+      "label": "钢琴 G4 · 很强",
+      "group": "piano",
+      "tags": [
+        "很强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "G4",
+        "ff",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel04_G4_01.ogg"
+      ],
+      "files": [
+        "piano_g4_ff-01.wav"
+      ],
+      "sha256": [
+        "8ce480ea24e84a2ddde79f6c419bfa9494dd65ae4a5544908dd5ddb717790bdc"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_d5_pp": {
+      "label": "钢琴 D5 · 很轻",
+      "group": "piano",
+      "tags": [
+        "很轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "D5",
+        "pp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel01_D5_01.ogg"
+      ],
+      "files": [
+        "piano_d5_pp-01.wav"
+      ],
+      "sha256": [
+        "3ec499fd23087d8267931d2a18093b9baa56ed1a74590d7007b723b7fbe069de"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_d5_mp": {
+      "label": "钢琴 D5 · 稍轻",
+      "group": "piano",
+      "tags": [
+        "稍轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "D5",
+        "mp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel02_D5_01.ogg"
+      ],
+      "files": [
+        "piano_d5_mp-01.wav"
+      ],
+      "sha256": [
+        "cfa81dc8bf0a474aa3e15f0102b2a651c5b949bc1c817deaa5980c986e354df5"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_d5_mf": {
+      "label": "钢琴 D5 · 稍强",
+      "group": "piano",
+      "tags": [
+        "稍强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "D5",
+        "mf",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel03_D5_01.ogg"
+      ],
+      "files": [
+        "piano_d5_mf-01.wav"
+      ],
+      "sha256": [
+        "6aeefc79050e23c7a4f8853b6eb063b87252255c4e68b9a0fac7eec3648f8411"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_d5_ff": {
+      "label": "钢琴 D5 · 很强",
+      "group": "piano",
+      "tags": [
+        "很强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "D5",
+        "ff",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel04_D5_01.ogg"
+      ],
+      "files": [
+        "piano_d5_ff-01.wav"
+      ],
+      "sha256": [
+        "ea2dde973ad67d4a0f0df0735a0de0ac9a2e6aef32bc9fd57adf9831ed28d273"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_e5_pp": {
+      "label": "钢琴 E5 · 很轻",
+      "group": "piano",
+      "tags": [
+        "很轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "E5",
+        "pp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel01_E5_01.ogg"
+      ],
+      "files": [
+        "piano_e5_pp-01.wav"
+      ],
+      "sha256": [
+        "4d5be163e0d7a5c12924692fb09510fcd0127769d31e11658b7b753d09c3ec03"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_e5_mp": {
+      "label": "钢琴 E5 · 稍轻",
+      "group": "piano",
+      "tags": [
+        "稍轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "E5",
+        "mp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel02_E5_01.ogg"
+      ],
+      "files": [
+        "piano_e5_mp-01.wav"
+      ],
+      "sha256": [
+        "6d59900e77f27c77dcd2acdcdbd5f2812666eb52fe347577d3012aeb26c2ab0b"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_e5_mf": {
+      "label": "钢琴 E5 · 稍强",
+      "group": "piano",
+      "tags": [
+        "稍强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "E5",
+        "mf",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel03_E5_01.ogg"
+      ],
+      "files": [
+        "piano_e5_mf-01.wav"
+      ],
+      "sha256": [
+        "d7be5ddcdc79c79a869f20f9cb79aaa4c9cddba00dcd04d2c6cb8bb7f47d5352"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_e5_ff": {
+      "label": "钢琴 E5 · 很强",
+      "group": "piano",
+      "tags": [
+        "很强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "E5",
+        "ff",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel04_E5_01.ogg"
+      ],
+      "files": [
+        "piano_e5_ff-01.wav"
+      ],
+      "sha256": [
+        "d7c2e72b46550faf4f16c355a4f293813e9db9c367d6b38409f738c14d34901f"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_g5_pp": {
+      "label": "钢琴 G5 · 很轻",
+      "group": "piano",
+      "tags": [
+        "很轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "G5",
+        "pp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel01_G5_01.ogg"
+      ],
+      "files": [
+        "piano_g5_pp-01.wav"
+      ],
+      "sha256": [
+        "43c8311c045782844fcce773e90dc86050ce957a220489eb84fd9eb142b20954"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_g5_mp": {
+      "label": "钢琴 G5 · 稍轻",
+      "group": "piano",
+      "tags": [
+        "稍轻",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "G5",
+        "mp",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel02_G5_01.ogg"
+      ],
+      "files": [
+        "piano_g5_mp-01.wav"
+      ],
+      "sha256": [
+        "48a730fb9d53c6f30dc6ba661059c2102913e363c3cfb686648b75c443ab983f"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_g5_mf": {
+      "label": "钢琴 G5 · 稍强",
+      "group": "piano",
+      "tags": [
+        "稍强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "G5",
+        "mf",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel03_G5_01.ogg"
+      ],
+      "files": [
+        "piano_g5_mf-01.wav"
+      ],
+      "sha256": [
+        "7279a2d9dced7e604f000d8687c1fa5b8acf3459061ced9453414d9fb625fed7"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    },
+    "piano_g5_ff": {
+      "label": "钢琴 G5 · 很强",
+      "group": "piano",
+      "tags": [
+        "很强",
+        "钢琴",
+        "力度",
+        "piano",
+        "velocity",
+        "G5",
+        "ff",
+        "拾取",
+        "连击",
+        "解锁",
+        "pickup",
+        "reward",
+        "combo"
+      ],
+      "sources": [
+        "meta-piano"
+      ],
+      "originals": [
+        "INSPiano_Vel04_G5_01.ogg"
+      ],
+      "files": [
+        "piano_g5_ff-01.wav"
+      ],
+      "sha256": [
+        "36f459bb5bc9c17b63151ac1e70619c2892d08cc8ff6894a6dfbae6ae05c02b5"
+      ],
+      "gain": 0.65,
+      "pitch": 0,
+      "voices": 3,
+      "cooldown": 0.045,
+      "priority": 2
+    }
+  }
+}

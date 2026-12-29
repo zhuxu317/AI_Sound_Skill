@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Rebuild the motion pack from the official downloads, entirely offline.
 
-Requires NumPy, SciPy and a 7-Zip command. Keep archives compressed. Individual
-WAVs go alongside them in the source directory. Write to an empty directory.
+Requires NumPy, SciPy, SoundFile and a 7-Zip command. Keep archives compressed. Individual
+WAV or FLAC files go alongside them in the source directory. Write to an empty directory.
 """
 import argparse
 import csv
@@ -21,6 +21,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 import numpy as np
+import soundfile as sf
 from scipy import signal
 from scipy.io import wavfile
 
@@ -53,7 +54,7 @@ def digest(path):
 
 def read_seven_zip(path):
     tool = shutil.which("7zz") or shutil.which("7z")
-    check(tool, "Install the 7-Zip command (7zz or 7z) to read workshop.7z")
+    check(tool, "Install the 7-Zip command (7zz or 7z) to read .7z archives")
 
     def read(name):
         # Stream only the requested file. Nothing from the archive is unpacked
@@ -64,7 +65,7 @@ def read_seven_zip(path):
 
 
 def inputs(folder, sources, stack):
-    """Verify the archive or direct WAV before decoding any sample."""
+    """Verify the archive or direct recording before decoding any sample."""
     readers = {}
     verified = set()
     for key, source in sources.items():
@@ -78,7 +79,7 @@ def inputs(folder, sources, stack):
                 readers[key] = stack.enter_context(ZipFile(path)).read
         else:
             for name, item in source["files"].items():
-                check(Path(name).name == name and name.endswith(".wav"), name)
+                check(Path(name).name == name and Path(name).suffix in (".wav", ".flac"), name)
                 check(digest(folder / name) == item["sha256"], f"Original differs: {name}")
                 verified.add((key, name))
 
@@ -91,8 +92,7 @@ def inputs(folder, sources, stack):
     return read
 
 
-def decode(raw, excerpt):
-    """Read one source range. All recorded offsets are in native sample frames."""
+def decode_wav(raw):
     # Preserve nominal 24-bit precision in the log. SciPy returns these as
     # left-justified signed int32. The garage source uses IEEE float WAV.
     info = io.BytesIO(raw)
@@ -106,9 +106,22 @@ def decode(raw, excerpt):
         warnings.filterwarnings("ignore", r"Chunk \(non-data\) not understood, skipping it\.",
                                 wavfile.WavFileWarning)
         rate, samples = wavfile.read(io.BytesIO(raw))
+    return rate, samples, width
+
+
+def decode(raw, excerpt):
+    """Read one source range. All recorded offsets are in native sample frames."""
+    if raw.startswith(b"fLaC"):
+        with sf.SoundFile(io.BytesIO(raw)) as stream:
+            check(stream.subtype in ("PCM_16", "PCM_24"), "Unexpected FLAC format")
+            width = 3 if stream.subtype == "PCM_24" else 2
+            # libsndfile left-aligns integer samples, matching SciPy's WAV convention.
+            rate, samples = stream.samplerate, stream.read(dtype="int32")
+    else:
+        rate, samples, width = decode_wav(raw)
     channels = 1 if samples.ndim == 1 else samples.shape[1]
-    check(channels in (1, 2) and width in (2, 3, 4) and rate in (44100, 48000)
-          and samples.dtype.kind in "if", "Unexpected WAV format")
+    check(channels in (1, 2) and width in (2, 3, 4) and rate in (44100, 48000, 96000)
+          and samples.dtype.kind in "if", "Unexpected audio format")
     start, end = 0, len(samples)
     if excerpt:
         t, duration = map(float, excerpt.split("+"))
@@ -150,6 +163,8 @@ def peak_rms_db(x):
 
 
 def edit(raw, profile, excerpt):
+    # A sustained sound may need a longer exit than a short impact.
+    excerpt, _, tail_ms = excerpt.partition("@")
     x, meta = decode(raw, excerpt)
     hz, target = PROFILES[profile][:2]
     r = meta["source_hz"]
@@ -170,7 +185,9 @@ def edit(raw, profile, excerpt):
         gcd = math.gcd(r, RATE)
         x = signal.resample_poly(x, RATE//gcd, r//gcd, window=("kaiser", 8.0))
     rise = round((.0045 if bed else .00055) * RATE)
-    fall = min(len(x)//4, round((.12 if bed else .019) * RATE))
+    tail = float(tail_ms) / 1000 if tail_ms else (.12 if bed else .019)
+    check(0 < tail <= 1, "Fade duration outside (0, 1000] ms")
+    fall = min(len(x)//4, round(tail * RATE))
     check(len(x) > rise + fall and fall > 1, "Clip too short")
     x[-fall:] *= .5 + .5 * np.cos(np.linspace(0, math.pi, fall))
     # A sharp first sample or sample-rate conversion can move the useful
@@ -203,6 +220,13 @@ def edit(raw, profile, excerpt):
     return pcm.tobytes(), meta
 
 
+def per_take(row, key, count):
+    """Use a shared field or one pipe-separated field per original recording."""
+    values = row[key].split("|")
+    check(len(values) in (1, count), f"{row['id']}: wrong number of {key} values")
+    return values * count if len(values) == 1 else values
+
+
 def build(folder, out):
     sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     with (ROOT / "selection.tsv").open(encoding="utf-8", newline="") as f:
@@ -211,17 +235,19 @@ def build(folder, out):
     with ExitStack() as stack:
         read = inputs(folder, sources, stack)
         for row in spec:
-            event, src, profile = (row[k] for k in ("id", "source", "profile"))
+            event, profile = row["id"], row["profile"]
             check(re.fullmatch(r"motion_[a-z0-9_]+", event) and event not in events, event)
             originals = row["files"].split("|")
+            credits = per_take(row, "source", len(originals))
+            excerpts = per_take(row, "excerpt", len(originals))
             files = []
-            for i, original in enumerate(originals, 1):
+            for i, (src, original, excerpt) in enumerate(zip(credits, originals, excerpts), 1):
                 check((src, original) not in seen, f"Repeated source {original}")
                 seen.add((src, original))
                 name = f"{event}-{i:02d}.wav"
                 raw = read(src, original)
                 try:
-                    pcm, params = edit(raw, profile, row["excerpt"])
+                    pcm, params = edit(raw, profile, excerpt)
                 except ValueError as error:
                     raise ValueError(f"{original}: {error}") from error
                 edits.append(dict(file=name, source=src, original=original,
@@ -232,9 +258,11 @@ def build(folder, out):
             gain, pitch, voices, cooldown, priority = PROFILES[profile][2:]
             tags = list(dict.fromkeys([row["section"], *row["tags"].split()]))
             events[event] = dict(label=row["label"], group="motion", tags=tags,
-                                 originals=originals, files=files, sources=[src],
+                                 originals=originals, files=files, sources=list(dict.fromkeys(credits)),
                                  gain=gain, pitch=pitch, voices=voices,
                                  cooldown=cooldown, priority=priority)
+            if len(events[event]["sources"]) > 1:
+                events[event]["take_sources"] = credits
     check(len(set(e["pcm_sha256"] for e in edits)) == len(takes), "Duplicate PCM")
     check(len(set(e["original_sha256"] for e in edits)) == len(takes), "Duplicate originals")
     out.mkdir(parents=True, exist_ok=True)
@@ -255,6 +283,7 @@ def build(folder, out):
         rows = api["read_pack"](out)
         for row in rows:
             row["group"] = "motion"
+            row["section"] = row["tags"][0]
         (out / "index.html").write_text(api["page"](rows, True), encoding="utf-8")
     seconds = sum(e["output_frames"] for e in edits) / RATE
     print(f"{len(events)} events, {len(takes)} WAV, {seconds:.3f} s, {len(sources)} sources")

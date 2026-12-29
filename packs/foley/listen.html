@@ -29,7 +29,8 @@
   .info { flex:1; min-width:0 }
   #title { font-size:19px }
   #duration,#file,code { font:13px/1.5 ui-monospace,"SFMono-Regular",Consolas,monospace }
-  #file { color:#d0d9d3; overflow-wrap:anywhere }
+  .links { min-width:0; display:grid; gap:5px; color:#d0d9d3; overflow-wrap:anywhere }
+  #source { font-size:12px; color:var(--lime); width:fit-content }
   #duration { color:var(--lime); white-space:nowrap }
   #wave { display:flex; width:100%; height:49px; align-items:center; gap:0.35%; margin:8px 0 }
   #wave i { flex:1; background:#93a49b; border-radius:10px; min-height:2px }
@@ -82,7 +83,7 @@
 <body>
 <main>
   <header>
-    <div><p class="eyebrow">FOLEY / CC0</p><h1>动作与材质</h1></div>
+    <div><p class="eyebrow">FOLEY / CC0</p><h1>动作与材质</h1><a href="steps.html" style="color:inherit">对比八种地面的慢步与奔跑 ↗</a></div>
     <p id="summary" class="muted"></p>
   </header>
   <section class="deck" aria-label="试听播放器">
@@ -96,7 +97,10 @@
       <div class="heading"><strong id="title" aria-live="polite"></strong><span id="duration"></span></div>
       <div aria-hidden="true" id="wave"></div>
       <div class="controls">
-        <a id="file" download title="保存当前 WAV"></a>
+        <div class="links">
+          <a id="file"></a>
+          <a id="source" target="_blank" rel="noopener noreferrer"></a>
+        </div>
         <label>音量 <input id="volume" type="range" min="0" max="1" step=".01" value=".8"></label>
         <button type="button" id="cycle" aria-pressed="false">轮听版本</button>
       </div>
@@ -105,7 +109,7 @@
   <p id="error" role="alert" hidden></p>
   <div class="tools">
     <nav aria-label="类别"></nav>
-    <input id="search" type="search" placeholder="搜索声音、标签或事件 ID" aria-label="搜索声音、标签或事件 ID">
+    <input id="search" type="search" placeholder="搜索声音、标签、作者或 ID" aria-label="搜索声音、标签、作者或 ID">
   </div>
   <p id="found" role="status"></p>
   <ul id="results"></ul>
@@ -117,6 +121,14 @@
 const $ = selector => document.querySelector(selector);
 const play = $("#play"), cycle = $("#cycle"), wave = $("#wave"), results = $("#results");
 const search = $("#search"), volume = $("#volume");
+const file = $("#file"), source = $("#source"), local = location.protocol === "file:";
+if (local) {
+  file.target = "_blank";
+  file.rel = "noopener";
+  file.title = "在新标签页打开 WAV，可用浏览器的“另存为”保存";
+} else {
+  file.title = "下载当前 WAV";
+}
 const data = foleyTracks;
 const count = list => list.reduce((n,t) => n + t.clips.length, 0);
 const number = i => String(i + 1).padStart(2,"0");
@@ -126,11 +138,16 @@ let player = null, queue = false, timer, frame;
 $("#summary").textContent = data.length + " 个事件 · " + count(data) + " 条 WAV · 32 kHz 单声道";
 
 function show() {
-  const [name, seconds, encoded] = selected.clips[index];
+  const [name, seconds, encoded, sid] = selected.clips[index];
   $("#title").textContent = selected.label + "  /  " + number(index);
   $("#duration").textContent = seconds.toFixed(2) + " s";
-  $("#file").textContent = name;
-  $("#file").href = name;
+  file.textContent = name + (local ? " ↗" : "");
+  file.href = name;
+  if (!local) file.download = name;
+  const credit = foleySources[sid];
+  source.href = credit.url;
+  source.title = credit.author + " · " + credit.title;
+  source.textContent = credit.author + " · 来源 ↗";
   const bins = atob(encoded);
   bars.forEach((bar,i) => {
     bar.style.height = (100 * bins.charCodeAt(i) / 255) + "%";
@@ -184,7 +201,7 @@ function start(track, i, series = false) {
   function failed() {
     if (audio !== player) return;
     stop();
-    $("#error").textContent = "播放失败，请确认 WAV 与试听页在同一目录，或点击文件名保存后播放。";
+    $("#error").textContent = "播放失败，请确认 WAV 与试听页在同一目录，或点击文件名查看原音频。";
     $("#error").hidden = false;
   }
   audio.onerror = failed;
@@ -200,7 +217,7 @@ function button(parent, text, action) {
 function render() {
   const terms = search.value.trim().toLowerCase().split(/\s+/);
   const list = data.filter(t => {
-    const keywords = [t.label,t.id,...t.tags].join(" ").toLowerCase();
+    const keywords = [t.label,t.id,...t.tags,...t.clips.map(c => c[0]+" "+foleySources[c[3]].author)].join(" ").toLowerCase();
     return (category === "全部" || t.tags[0] === category) && terms.every(w => keywords.includes(w));
   });
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-pressed",String(category === b.textContent)));

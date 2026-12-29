@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雨天的窗边 · SFX LAB</title>
+<style>
+:root{color-scheme:light;--bg:#f6f5ef;--ink:#232e2b;--dim:#5c675e;--orange:#ff915c;--edge:#d3d9d1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"PingFang SC",sans-serif}
+main{width:min(890px,93%);margin:clamp(18px,4vh,48px) auto}
+header,nav,.transport,.line,.end{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+small,p,details{font-size:14px;color:var(--dim)}
+small{font:700 13px ui-monospace,monospace;letter-spacing:.13em;color:#93421c}
+a{color:inherit;text-underline-offset:4px}nav{font-size:14px}
+h1{font-size:clamp(29px,5vw,42px);line-height:1.2;letter-spacing:.03em;margin:.45em 0 .2em}
+p{margin:.4em 0 .9em}
+figure{margin:24px 0 0;border:1px solid #263d37;border-bottom:0;border-radius:20px 20px 0 0;overflow:hidden;background:#a8c5c5;position:relative}
+svg{display:block;width:100%;height:clamp(200px,35vw,354px);overflow:hidden}
+#glass{transition:transform .7s cubic-bezier(.45,.05,.25,1)}
+.open #glass{transform:translateX(409px)}
+#rainStreak{animation:rain .63s linear infinite}
+@keyframes rain{to{transform:translate(-14px,79px)}}
+figure:not(.playing) #rainStreak{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){#rainStreak{animation:none}#glass{transition:none}}
+figcaption{position:absolute;top:16px;left:16px;font-size:13px;padding:5px 11px;border-radius:6px;background:#1b2e2bf0;color:white}
+section{padding:18px 24px 21px;background:var(--ink);color:white;border-radius:0 0 20px 20px}
+button,input,summary{cursor:pointer;touch-action:manipulation}
+button{font:600 15px system-ui,sans-serif;color:white;background:#34433f;border:1px solid #657068;min-height:46px;border-radius:10px;padding:10px 17px;white-space:nowrap}
+button:hover{border-color:var(--orange)}
+button[aria-pressed=true]{background:var(--orange);color:#192c29;border-color:var(--orange)}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #328cdf;outline-offset:3px}
+.pair{display:flex;gap:8px;align-items:center}
+#toggle{background:var(--bg);color:var(--ink);min-width:93px}
+label{display:flex;align-items:center;gap:10px;font-size:14px}
+input{width:clamp(90px,15vw,145px);accent-color:var(--orange)}
+.line{margin-top:16px;font-size:13px;color:#dadfdc}
+time{font:13px ui-monospace,monospace;color:#ffcbaf}
+#status{color:#f2f6f3}
+.end{margin:18px 0 0;font-size:14px}
+details{border-top:1px solid var(--edge);padding-top:15px;margin-top:22px}
+summary{color:var(--ink);font-weight:600}
+@media(max-width:670px){section{padding:14px}.transport{gap:12px}.pair{width:100%}.pair button{flex:1}button{padding:9px 12px;font-size:14px}input{width:26vw}.keys{display:none}figcaption{left:10px;top:10px}.end{gap:6px}header{gap:5px}}
+</style>
+<main>
+<header><small>SFX LAB　/　场景试听</small><nav><a href="packs.html">全库搜索</a><a href="library.html">核心音效</a></nav></header>
+<h1>雨天的窗边</h1>
+<p>试着开窗，再把窗关上。听听雨声、鸟鸣和街上驶过的车辆有什么变化。</p>
+<figure id="scene">
+<svg viewBox="0 0 900 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#9eb8bf"/><stop offset="1" stop-color="#e1e1d0"/></linearGradient>
+ <linearGradient id="fog" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#afd3de" stop-opacity=".34"/><stop offset="1" stop-color="#d7dfda" stop-opacity=".13"/></linearGradient>
+ <pattern id="windows" width="39" height="46" patternUnits="userSpaceOnUse">
+  <rect x="5" y="6" width="21" height="28" rx="2" fill="#46646a"/><path d="M5 26h21M15 6v28" stroke="#96a5a1" stroke-width="2"/>
+ </pattern>
+ <pattern id="rain" patternUnits="userSpaceOnUse" width="86" height="79" patternTransform="skewX(-10)">
+  <path d="M4 8v13M30 33v14M55 5v17M72 47v12M12 60v8" fill="none" stroke="#f7fcff" stroke-opacity=".48" stroke-width="1.1"/>
+ </pattern>
+ <pattern id="dots" width="124" height="117" patternUnits="userSpaceOnUse">
+  <g fill="#e8fbff" fill-opacity=".65" stroke="#5f899c" stroke-opacity=".55"><ellipse cx="16" cy="33" rx="2" ry="3"/><ellipse cx="86" cy="70" rx="3" ry="4"/><circle cx="113" cy="7" r="1.7"/><circle cx="65" cy="103" r="1.3"/><ellipse cx="35" cy="78" rx="1.5" ry="2.1"/></g>
+  <path d="M86 68v-6l2-3v-21M16 31v-9" stroke="#e9f8ff" stroke-opacity=".44" fill="none" stroke-width="1.8"/>
+ </pattern>
+ <clipPath id="frame"><rect x="34" y="0" width="832" height="320"/></clipPath>
+ <g id="light"><rect width="20" height="27" fill="#f6d28d"/><path d="M0 19h20M10 0v27" stroke="#866756" stroke-width="2"/></g>
+</defs>
+<rect width="900" height="350" fill="url(#sky)"/>
+<g opacity=".37" fill="#7e989f"><path d="M0 209V87h133V50h50v113h96V75h74v34h56v46h40V75h87V56h70v85h75V89h74v86h80V99h75v166H0Z"/><path d="M478 95V18h4v77M350 112V38h3v74Z"/></g>
+<g fill="#789190">
+ <rect x="54" y="106" width="223" height="216"/><rect x="64" y="115" width="203" height="157" fill="url(#windows)"/>
+ <path d="M42 107l45-48h130l65 48Z" fill="#526971"/><path d="M80 65v-32h22v32m110 0V28h16v37" fill="#667879"/>
+ <rect x="256" y="175" width="213" height="150" fill="#a0a99d"/>
+ <rect x="268" y="181" width="184" height="120" fill="url(#windows)"/>
+ <path d="M237 176l57-41h139l46 41Z" fill="#718083"/>
+ <rect x="568" y="135" width="266" height="190" fill="#9c9280"/>
+ <rect x="581" y="139" width="235" height="174" fill="url(#windows)"/>
+ <path d="M554 135l43-64h163l88 64Z" fill="#4e6668"/>
+ <path d="M595 86V40h26v47m126 4V24h22v67"/>
+ <use href="#light" x="122" y="144"/><use href="#light" x="200" y="190"/><use href="#light" x="317" y="190"/>
+ <use href="#light" x="395" y="236"/><use href="#light" x="629" y="144"/><use href="#light" x="746" y="190"/>
+</g>
+<path d="M0 28Q384 168 900 22M0 38Q448 182 900 33" stroke="#374e53" stroke-width="1.7" fill="none" opacity=".7"/>
+<g fill="#446d63"><circle cx="164" cy="264" r="72"/><circle cx="97" cy="280" r="54"/><circle cx="68" cy="205" r="77"/><circle cx="512" cy="255" r="71"/><circle cx="555" cy="220" r="46"/><circle cx="601" cy="254" r="53"/><circle cx="787" cy="252" r="81"/></g>
+<g fill="#698877"><ellipse cx="531" cy="227" rx="27" ry="29"/><ellipse cx="579" cy="200" rx="29" ry="24"/><ellipse cx="92" cy="176" rx="68" ry="43"/><ellipse cx="127" cy="208" rx="34" ry="24"/></g>
+<path d="M0 281h900v55H0Z" fill="#627372"/><path d="M0 305h900" stroke-width="2" stroke-dasharray="42 22" stroke="#bdc7b9"/>
+<rect id="rainStreak" x="-80" y="-104" width="1100" height="520" fill="url(#rain)"/>
+<g clip-path="url(#frame)">
+ <rect x="450" width="420" height="325" fill="url(#fog)"/><rect x="450" width="420" height="325" fill="url(#dots)"/>
+ <g id="glass">
+  <rect x="28" y="-20" width="422" height="338" fill="url(#fog)" stroke="#273e40" stroke-width="16"/>
+  <rect x="36" width="406" height="310" fill="url(#dots)"/>
+  <path d="M35 23L133 0h43L35 162ZM36 173L195 0h19L36 193Z" fill="white" opacity=".12"/>
+  <path d="M429 149v36h12" stroke="#f2d29e" fill="none" stroke-width="6" stroke-linecap="round"/>
+ </g>
+</g>
+<path d="M0 0h36v320h828V0h36v350H0Z" fill="#273e40"/>
+<path d="M0 325h900v25H0Z" fill="#ae846a"/><path d="M0 325h900" stroke="#efc89a" stroke-width="6"/>
+<g transform="translate(710,278)">
+ <path d="M0 10Q-12-56-72-61Q-63-13 0 10M0 10Q3-75 45-81Q54-34 0 10M0 10Q-42-79-24-107Q9-71 0 10M0 10Q27-44 79-24Q49 5 0 10" fill="#224a3e"/>
+ <path d="M-35 0h70l-9 50h-52Z" fill="#b96746"/><rect x="-39" width="78" height="11" rx="3" fill="#df946b"/>
+</g>
+</svg>
+<figcaption id="label">双层玻璃窗 · 已关</figcaption>
+</figure>
+<section aria-label="窗边试听">
+ <div class="transport">
+  <div class="pair"><button id="closed" aria-pressed="true">A　关窗</button><button id="opened" aria-pressed="false">B　开窗</button></div>
+  <button id="toggle">▶ 播放</button>
+  <label id="level">音量<input id="volume" type="range" min="0" max="100" value="35"></label>
+ </div>
+ <div class="line"><span role="status" id="status">选 A 或 B 开始试听</span><time id="clock">00:00</time>
+ <span class="keys">1 / 2 切换　空格 暂停　Esc 停止</span></div>
+</section>
+<div class="end"><a href="../packs/city/city_window_shut.ogg" target="_blank" rel="noopener">A　关窗录音 ↗</a>
+<a href="../packs/city/city_window_open.ogg" target="_blank" rel="noopener">B　开窗录音 ↗</a></div>
+<details>
+ <summary>关于这两次录音</summary>
+ <p>Joseph Sardin 分别录下了雨天底层公寓的关窗声景与开窗声景。两段录音各自调过响度，切换时短暂交叉淡化。录制时间、房间和话筒位置是否相同，作者没有说明。可用来比较音色和空间感，不能据此测量窗户的隔声量。</p>
+ <p>录音来源为 BigSoundBank 的 <a href="https://bigsoundbank.com/apartment-closed-window-s2387.html">Apartment Closed Window</a> 和 <a href="https://bigsoundbank.com/apartment-open-window-s2388.html">Apartment open window</a>，均标注 <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>。</p>
+</details>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const clips=['shut','open'].map(state=>{
+ const a=new Audio();
+ a.preload='none';
+ a.loop=true;
+ a.src='../packs/city/city_window_'+state+'.ogg';
+ return a;
+});
+const buttons=[$('closed'),$('opened')];
+let current=0, intent=false, revision=0, frame=0;
+const values=[1,0];
+const volume=$('volume');
+clips[0].volume=.3;
+const canFade=Math.abs(clips[0].volume-.3)<.01;
+$('level').hidden=!canFade;
+if(!canFade)$('level').style.display='none';
+function levels(){
+ if(canFade)clips.forEach((c,i)=>c.volume=values[i]*Number(volume.value)/100);
+}
+volume.oninput=levels;
+function stamp(){
+ const seconds=Math.floor(clips[current].currentTime);
+ $('clock').textContent=[Math.floor(seconds/60),seconds%60].map(x=>String(x).padStart(2,'0')).join(':');
+}
+function show(message){
+ $('scene').classList.toggle('open',!!current);
+ $('scene').classList.toggle('playing',intent&&!clips[current].paused);
+ $('label').textContent=current?'街道一侧 · 已开':'双层玻璃窗 · 已关';
+ $('status').textContent=message;
+ $('toggle').textContent=intent?'Ⅱ 暂停':'▶ 播放';
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(current===i)));
+ stamp();
+}
+function halt(reset=false){
+ ++revision;
+ cancelAnimationFrame(frame);
+ intent=false;
+ for(const a of clips){
+  a.pause();
+  if(reset&&a.readyState)a.currentTime=0;
+ }
+ values[current]=1;values[1-current]=0;levels();
+ show(reset?'已停止':'已暂停');
+}
+async function choose(i){
+ const ticket=++revision;
+ const outgoing=1-i;
+ cancelAnimationFrame(frame);
+ const blend=canFade&&!clips[outgoing].paused;
+ if(!blend){
+  clips[outgoing].pause();
+  values[i]=1;values[outgoing]=0;
+ }
+ current=i;intent=true;
+ levels();
+ show('正在加载…');
+ try{await clips[i].play()}catch(e){
+  if(ticket===revision){
+   halt();
+   show('播放失败，请保留 packs/city 文件夹，并使用支持 Ogg Opus 的浏览器。');
+  }
+  return;
+ }
+ if(ticket!==revision)return;
+ show(i?'B　开窗 · 循环播放':'A　关窗 · 循环播放');
+ if(!blend)return;
+ const start=performance.now(), initial=Math.atan2(values[i],values[outgoing]);
+ function transition(now){
+  if(ticket!==revision)return;
+  const t=Math.max(0,Math.min(1,(now-start)/680));
+  const angle=initial+(Math.PI/2-initial)*t;
+  values[i]=Math.sin(angle);values[outgoing]=Math.cos(angle);
+  if(t<1) frame=requestAnimationFrame(transition);
+  else{values[outgoing]=0;clips[outgoing].pause()}
+  levels();
+ }
+ frame=requestAnimationFrame(transition);
+}
+clips.forEach(a=>a.addEventListener('timeupdate',stamp));
+buttons.forEach((b,i)=>b.onclick=()=>choose(i));
+$('toggle').onclick=()=>intent?halt():choose(current);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&intent)halt()});
+window.addEventListener('pagehide',()=>halt(true));
+document.addEventListener('keydown',e=>{
+ if(e.repeat||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==='Escape'){halt(true);return}
+ if(e.target.tagName==='INPUT')return;
+ if(e.key==='1'||e.key==='2')choose(Number(e.key)-1);
+ if(e.code==='Space'&&e.target.tagName!=='SUMMARY'){
+  e.preventDefault();
+  $('toggle').click();
+ }
+});
+levels();
+</script>
+</html>
+

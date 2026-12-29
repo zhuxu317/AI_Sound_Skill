@@ -1,0 +1,1419 @@
+{
+  "sources": {
+    "fauna-bsb-0494": {
+      "title": "Little Meow of a Cat #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/little-meow-of-a-cat-s0494.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0494.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0494.wav",
+      "sha256": "a3af64f8c9dd921343f076d7ed3bcfc9d0f7db49b84e6a81c84fae72d1c8b38d",
+      "bytes": 47256,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "576–22944 帧（末帧不含），65 Hz 高通，淡入淡出，增益 -6.86 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-1889": {
+      "title": "Meow cat #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/meow-cat-1-s1889.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1889.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "1889.wav",
+      "sha256": "a1d56d070896ab8cb2c4ad330d75708300325d08d26bb945ff599316ab95a9ac",
+      "bytes": 541793,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "62496–143328 帧（末帧不含），65 Hz 高通，淡入淡出，增益 -9.44 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-1890": {
+      "title": "Meow Cat #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/meow-cat-2-s1890.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1890.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "1890.wav",
+      "sha256": "fe182a75fa840790197eb6570748c391efec690c335d804aeaa199842bf40f1d",
+      "bytes": 425246,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "3264–107424 帧（末帧不含），65 Hz 高通，淡入淡出，增益 -7.67 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-1010": {
+      "title": "Cat Purring #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/cat-purring-3-s1010.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1010.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "1010.wav",
+      "sha256": "3d26be9fa79028ef5649750d09f363412386b802168fe95b4315794901927f0b",
+      "bytes": 8771212,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "440784–754320 帧（末帧不含），22 Hz 高通，淡入淡出，增益 -2.85 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0981": {
+      "title": "Cat purring #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/cat-purring-2-s0981.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0981.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0981.wav",
+      "sha256": "a6b2db4905d68511dc9c6ccc11643a0612b6cdcf0cd0a79f9de2b0ef0ce4d322",
+      "bytes": 12384552,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "1721232–1986624 帧（末帧不含），22 Hz 高通，淡入淡出，增益 -11.78 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-1885": {
+      "title": "Growling cat #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/growling-cat-1-s1885.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1885.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "1885.wav",
+      "sha256": "30bc17de38a2afdf9ff935b823bc8073b05e38afc6bc80ea9dac06fe31628e39",
+      "bytes": 256420,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "2928–84000 帧（末帧不含），38 Hz 高通，淡入淡出，增益 -12.97 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0658": {
+      "title": "Cat complaining",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/cat-complaining-s0658.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0658.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0658.wav",
+      "sha256": "7911605e6a00df3b60cc4df7d8f017a2696f229939e20dd6933ebeeb5de00749",
+      "bytes": 5239184,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "1508688–1622448 帧（末帧不含），38 Hz 高通，淡入淡出，增益 +1.61 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0682": {
+      "title": "Barking of a Spitz",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/barking-of-a-spitz-s0682.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0682.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0682.wav",
+      "sha256": "d4ab36479fa6901459dfd738c0f381eeab5002ee92387fb5e6e30f0ee6741103",
+      "bytes": 125372,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "33552–61392 帧（末帧不含），69 Hz 高通，淡入淡出，增益 -9.12 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0612": {
+      "title": "Small dog barking",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/small-dog-barking-s0612.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0612.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0612.wav",
+      "sha256": "7142f9075991823c7bc7622ef8c5f4aaa0ed0d83a13785f6a4cbe8d060f204bc",
+      "bytes": 4527142,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "552288–589296 帧（末帧不含），69 Hz 高通，淡入淡出，增益 -3.92 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2954": {
+      "title": "Barking Dog #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/barking-dog-2-s2954.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2954.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2954.wav",
+      "sha256": "0100921b39362744e7038e3ccc9f222a205f58c9782fd6b46df4e74604780df7",
+      "bytes": 5344242,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "116544–161136 帧（末帧不含），64 Hz 高通，淡入淡出，增益 -7.13 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2955": {
+      "title": "Barking dog #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/barking-dog-3-s2955.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2955.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2955.wav",
+      "sha256": "ba2a2f272997671dd68adfb01c09d975eaa38dd89e4e9463714bee5cb70836d8",
+      "bytes": 632888,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "912–91440 帧（末帧不含），64 Hz 高通，淡入淡出，增益 -1.03 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2352": {
+      "title": "Old dog barking #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/old-dog-barking-1-s2352.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2352.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2352.wav",
+      "sha256": "8d2f36c7247cb3f25dead9ef016b30b814517053b87dd4e4d4850f92545fc135",
+      "bytes": 817426,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "181440–204480 帧（末帧不含），61 Hz 高通，淡入淡出，增益 -0.16 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2353": {
+      "title": "Old dog barking #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/old-dog-barking-2-s2353.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2353.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2353.wav",
+      "sha256": "e44970b8df56cdb0a8bc73ce8ce8d85a55a9e324434e7ef5554d5e5b3750bda8",
+      "bytes": 1999470,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "593952–621840 帧（末帧不含），61 Hz 高通，淡入淡出，增益 -2.00 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2354": {
+      "title": "Old dog barking #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/old-dog-barking-3-s2354.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2354.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2354.wav",
+      "sha256": "c4a2422aaa2fb8fdd498ab2e68d7045b255ff3e48025d835acb58488f2b54fdb",
+      "bytes": 1057380,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "201936–223104 帧（末帧不含），61 Hz 高通，淡入淡出，增益 -2.39 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0284": {
+      "title": "Neighing of a Horse #1",
+      "author": "DenisChardonnet",
+      "url": "https://bigsoundbank.com/neighing-of-a-horse-1-s0284.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0284.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0284.wav",
+      "sha256": "a5ff00d0598cc9076dadfc2a951a201949d09e6ab318fadc546c9e3db1d46a8a",
+      "bytes": 285340,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "309–70516 帧（末帧不含），56 Hz 高通，淡入淡出，增益 -7.11 dB。双声道取均值。44100 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0859": {
+      "title": "Neighing Horse #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/neighing-horse-2-s0859.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0859.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0859.wav",
+      "sha256": "6d3f8c3be858ca29e8ad57683ce0abd469c477488c3b7985a07df490ddf6b04a",
+      "bytes": 828438,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "7392–102960 帧（末帧不含），56 Hz 高通，淡入淡出，增益 -0.97 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0285": {
+      "title": "Breath of a horse #1",
+      "author": "DenisChardonnet",
+      "url": "https://bigsoundbank.com/breath-of-a-horse-1-s0285.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0285.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0285.wav",
+      "sha256": "56e93bef3255e356d9a51bdb14f95e228d9e40b83f0a0bc226100a60a944bcab",
+      "bytes": 114732,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "2293–27607 帧（末帧不含），48 Hz 高通，淡入淡出，增益 -2.52 dB。双声道取均值。44100 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0286": {
+      "title": "Breath of a horse #2",
+      "author": "DenisChardonnet",
+      "url": "https://bigsoundbank.com/breath-of-a-horse-2-s0286.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0286.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0286.wav",
+      "sha256": "5d54df9bdbacf45a57625cef944130d32f77b16284ed8154ffe930cedf5261be",
+      "bytes": 140332,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "6174–32678 帧（末帧不含），48 Hz 高通，淡入淡出，增益 -3.24 dB。双声道取均值。44100 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-1549": {
+      "title": "Donkey, braying #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/donkey-braying-1-s1549.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1549.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "1549.wav",
+      "sha256": "64c052be7fc24d11de92c40bf9fd0ae110b4ab7adec7bba156fdde99a04a0905",
+      "bytes": 1301004,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "74496–152448 帧（末帧不含），55 Hz 高通，淡入淡出，增益 -8.07 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-1551": {
+      "title": "Donkey, Braying #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/donkey-braying-3-s1551.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1551.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "1551.wav",
+      "sha256": "7a2cb8e93e0927fddc0ae24a2987a07d69ab1cf6739c8647e8833fc500a2936a",
+      "bytes": 1486692,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "82608–154608 帧（末帧不含），55 Hz 高通，淡入淡出，增益 -4.16 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2383": {
+      "title": "Cow moos #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/cow-moos-3-s2383.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2383.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2383.wav",
+      "sha256": "58f0eaf85c63409f46e8f3f2b3cc14797f9a1c15bd9e8ab4cdd3809c94e0efaa",
+      "bytes": 417808,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "21696–134256 帧（末帧不含），35 Hz 高通，淡入淡出，增益 -8.09 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2385": {
+      "title": "Cow moos #5",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/cow-moos-5-s2385.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2385.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2385.wav",
+      "sha256": "9094cdb4b7c544a55f7ae76b61d359ff0e20c4c86ef30eec835d7d855c8d610d",
+      "bytes": 516136,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "41232–162816 帧（末帧不含），35 Hz 高通，淡入淡出，增益 -9.78 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2343": {
+      "title": "Sheep #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/sheep-1-s2343.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2343.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2343.wav",
+      "sha256": "62fa4ed567a722b20fef0560ef0612936f634e339b37d9d5ac5ef17df3bee697",
+      "bytes": 124956,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "3936–40032 帧（末帧不含），68 Hz 高通，淡入淡出，增益 -4.86 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-2348": {
+      "title": "Sheep #6",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/sheep-6-s2348.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/2348.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "2348.wav",
+      "sha256": "d256ac9fb53d7ab24370254ff3df5a05e8af76793228175f7be1280b7b1d6c5f",
+      "bytes": 142690,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "3456–44496 帧（末帧不含），68 Hz 高通，淡入淡出，增益 -4.87 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0279": {
+      "title": "Bleating Goat #1",
+      "author": "DenisChardonnet",
+      "url": "https://bigsoundbank.com/bleating-goat-1-s0279.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0279.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0279.wav",
+      "sha256": "ff67587ec640b12f551cdea1839464a26a7a9ac85a12fb51cbdf9503f8ad9330",
+      "bytes": 204556,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "1367–49745 帧（末帧不含），56 Hz 高通，淡入淡出，增益 -4.83 dB。双声道取均值。44100 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0280": {
+      "title": "Bleating goat #2",
+      "author": "DenisChardonnet",
+      "url": "https://bigsoundbank.com/bleating-goat-2-s0280.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0280.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0280.wav",
+      "sha256": "3ca900cdc423a1b242efbb43d8ef73fa6c24965b9e3d55075f3458a454abf571",
+      "bytes": 180846,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "3881–42645 帧（末帧不含），56 Hz 高通，淡入淡出，增益 -2.31 dB。双声道取均值。44100 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0283": {
+      "title": "Rooster Song",
+      "author": "DenisChardonnet",
+      "url": "https://bigsoundbank.com/song-of-rooster-s0283.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0283.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0283.wav",
+      "sha256": "7eec012d5a884fc6950ba28b48fdbfba61986e4e18183603b9f45bba9c031d3d",
+      "bytes": 403614,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "1808–99931 帧（末帧不含），72 Hz 高通，淡入淡出，增益 -10.06 dB。双声道取均值。44100 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0440": {
+      "title": "Cock Song #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/cock-song-1-s0440.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0440.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0440.wav",
+      "sha256": "de902d404116049a6a6f0f6951f746359471cc1d82a20329080b634d0654953e",
+      "bytes": 195716,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "8291–96182 帧（末帧不含），72 Hz 高通，淡入淡出，增益 -9.58 dB。44100 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0975": {
+      "title": "Hen lays #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/hen-lays-1-s0975.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0975.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0975.wav",
+      "sha256": "e45408d21bdb494b2b0d1b8cc8fbbc7814cbfad74b3938978bee46ea04f98bfa",
+      "bytes": 4080902,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "126144–190752 帧（末帧不含），89 Hz 高通，淡入淡出，增益 +1.50 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0976": {
+      "title": "Hen lays #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/hen-lays-2-s0976.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0976.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0976.wav",
+      "sha256": "77894c50bcf9223262d09e3c02ba536fff6ef0e8c74bd7ef48b82d326bf9d9be",
+      "bytes": 1095592,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "70032–152016 帧（末帧不含），89 Hz 高通，淡入淡出，增益 -6.25 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0956": {
+      "title": "Crows #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/crows-2-s0956.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0956.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0956.wav",
+      "sha256": "aa19a66caba75a223b5458840b0a9b6c4533fd76a84e8f12a3cd475d629b5e8d",
+      "bytes": 413100,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "3792–39360 帧（末帧不含），95 Hz 高通，淡入淡出，增益 -4.95 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-3462": {
+      "title": "Carrion Crow #2",
+      "author": "Le tiroir du fond",
+      "url": "https://bigsoundbank.com/carrion-crow-2-s3462.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/3462.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "3462.wav",
+      "sha256": "2680598b1e8d844bb657b527870e80c1ca2c77bc4b9d6d4b3372127125aa6f05",
+      "bytes": 295296,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "30912–96576 帧（末帧不含），95 Hz 高通，淡入淡出，增益 -6.13 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-3464": {
+      "title": "Carrion Crow #4",
+      "author": "Le tiroir du fond",
+      "url": "https://bigsoundbank.com/carrion-crow-4-s3464.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/3464.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "3464.wav",
+      "sha256": "664c77b14d604105336b5a83a028b854e614a84299ddc8a2adc508e3341356f4",
+      "bytes": 1043564,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "54960–145152 帧（末帧不含），95 Hz 高通，淡入淡出，增益 -5.65 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-1763": {
+      "title": "Tawny Owl #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/tawny-owl-1-s1763.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1763.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "1763.wav",
+      "sha256": "33235068932d6b1e65d2c5702fa703e983018229ec89263ebb57490e97bc2f1a",
+      "bytes": 1225308,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "250752–332832 帧（末帧不含），102 Hz 高通，淡入淡出，增益 -13.05 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-1764": {
+      "title": "Tawny Owl #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/tawny-owl-2-s1764.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/1764.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "1764.wav",
+      "sha256": "3fec9ca640d658b7016889f6d7964fe3d1623fef97296b30a367bad483b1f6ab",
+      "bytes": 1141190,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "250464–330576 帧（末帧不含），102 Hz 高通，淡入淡出，增益 -13.17 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-bsb-0819": {
+      "title": "One frog",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/one-frog-s0819.html",
+      "download": "https://bigsoundbank.com/UPLOAD/bwf-en/0819.wav",
+      "evidence_url": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The sound page lists CC0 and allows redistribution. The site license names CC0 1.0.",
+      "original": "0819.wav",
+      "sha256": "8269b3c43af56797903e5aac23b114ceb17e37fd1ba5304145f09e495f3215ca",
+      "bytes": 1402016,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "257616–383040 帧（末帧不含），72 Hz 高通，淡入淡出，增益 -2.11 dB。48000 Hz 单声道 PCM16。"
+    },
+    "fauna-wm-pig-frog": {
+      "title": "Pig Frogs 10 seconds - 220608 2764.wav",
+      "author": "Navydad3",
+      "url": "https://commons.wikimedia.org/wiki/File:Pig_Frogs_10_seconds_-_220608_2764.wav",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/5/58/Pig_Frogs_10_seconds_-_220608_2764.wav",
+      "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Pig_Frogs_10_seconds_-_220608_2764.wav&oldid=1312136093",
+      "license_evidence": "The recordist identifies this as their own field recording at Nemours and releases it under CC0 1.0 on Wikimedia Commons.",
+      "original": "Pig_Frogs_10_seconds_-_220608_2764.wav",
+      "sha256": "e0e5ed9c835dbe4b812f8b1e20ba4cbdc5ade90362003d2dd7be63f0e2f2887b",
+      "bytes": 1920856,
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "691968–937152 帧（末帧不含），72 Hz 高通，淡入淡出，增益 -5.47 dB。96 kHz 低通后降采样。48000 Hz 单声道 PCM16。"
+    }
+  },
+  "events": {
+    "fauna_cat_meow": {
+      "label": "猫 · 喵叫",
+      "group": "fauna",
+      "tags": [
+        "猫与狗",
+        "猫咪",
+        "小猫",
+        "猫叫",
+        "喵",
+        "喵喵",
+        "喵呜",
+        "宠物",
+        "猫叫声",
+        "cat",
+        "meow",
+        "mewing",
+        "pet",
+        "feline",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0494.wav",
+        "1889.wav",
+        "1890.wav"
+      ],
+      "files": [
+        "fauna_cat_meow-01.wav",
+        "fauna_cat_meow-02.wav",
+        "fauna_cat_meow-03.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0494",
+        "fauna-bsb-1889",
+        "fauna-bsb-1890"
+      ],
+      "take_sources": [
+        "fauna-bsb-0494",
+        "fauna-bsb-1889",
+        "fauna-bsb-1890"
+      ],
+      "sha256": [
+        "68ad2cf36dff5a16941de3d9c1f04a9f4bd8c6d0fd5709e8bbea191e73d128e8",
+        "0a80166a0ae0bb9303cc52af38b1b9e5860819d259ea9e813f543b3495b12bd3",
+        "14a769bad1a05608d257293bed10970dd9ddcc816cfe9e0b675b7775e16eaa9e"
+      ],
+      "gain": 0.76,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.16,
+      "priority": 2
+    },
+    "fauna_cat_purr": {
+      "label": "猫 · 呼噜",
+      "group": "fauna",
+      "tags": [
+        "猫与狗",
+        "猫咪",
+        "猫",
+        "猫叫",
+        "呼噜",
+        "打呼噜",
+        "咕噜",
+        "安抚",
+        "宠物",
+        "cat",
+        "purr",
+        "purring",
+        "pet",
+        "feline",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "1010.wav",
+        "0981.wav"
+      ],
+      "files": [
+        "fauna_cat_purr-01.wav",
+        "fauna_cat_purr-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-1010",
+        "fauna-bsb-0981"
+      ],
+      "take_sources": [
+        "fauna-bsb-1010",
+        "fauna-bsb-0981"
+      ],
+      "sha256": [
+        "a24c45713c283315d5db62c712de8d44cdd7ce6df67e60cf9147f6dd3e73fc13",
+        "1b7518c02c45b9c62d2af35d396a40289f77daa245d96388f5d76d433d172679"
+      ],
+      "gain": 0.68,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.52,
+      "priority": 2
+    },
+    "fauna_cat_growl": {
+      "label": "猫 · 警戒低吼",
+      "group": "fauna",
+      "tags": [
+        "猫与狗",
+        "猫咪",
+        "猫",
+        "猫叫",
+        "低吼",
+        "威吓",
+        "警戒",
+        "发怒",
+        "宠物",
+        "cat",
+        "growl",
+        "growling",
+        "warning",
+        "pet",
+        "feline",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "1885.wav",
+        "0658.wav"
+      ],
+      "files": [
+        "fauna_cat_growl-01.wav",
+        "fauna_cat_growl-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-1885",
+        "fauna-bsb-0658"
+      ],
+      "take_sources": [
+        "fauna-bsb-1885",
+        "fauna-bsb-0658"
+      ],
+      "sha256": [
+        "ee8283300fb707c78c0e99b206b8c73b743bd9a3575b65ca6f11751f4d36bc5a",
+        "fa04a33ffd7ba59c3606cc545be9e23b0fdc5bd0f5cca438f0fce285223c0c6f"
+      ],
+      "gain": 0.75,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.32,
+      "priority": 2
+    },
+    "fauna_dog_bark": {
+      "label": "小型犬 · 短吠",
+      "group": "fauna",
+      "tags": [
+        "猫与狗",
+        "狗",
+        "犬",
+        "狗叫",
+        "汪",
+        "汪汪",
+        "犬吠",
+        "狗吠",
+        "小狗",
+        "宠物",
+        "dog",
+        "small",
+        "bark",
+        "barking",
+        "woof",
+        "canine",
+        "pet",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0682.wav",
+        "0612.wav"
+      ],
+      "files": [
+        "fauna_dog_bark-01.wav",
+        "fauna_dog_bark-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0682",
+        "fauna-bsb-0612"
+      ],
+      "take_sources": [
+        "fauna-bsb-0682",
+        "fauna-bsb-0612"
+      ],
+      "sha256": [
+        "c4e1c427d742b40d9cb78d06b64a50eca0124c26410ef083dece1562ea0267cd",
+        "e269a2d32d4c0dda20ca9fdbd760cfec6d056db1b4bf17060e5ce47f08793daf"
+      ],
+      "gain": 0.74,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.095,
+      "priority": 2
+    },
+    "fauna_sled_dog": {
+      "label": "雪橇犬 · 吠叫",
+      "group": "fauna",
+      "tags": [
+        "猫与狗",
+        "狗",
+        "犬",
+        "狗叫",
+        "犬吠",
+        "狗吠",
+        "雪橇犬",
+        "雪地",
+        "汪汪",
+        "dog",
+        "sled",
+        "bark",
+        "barking",
+        "woof",
+        "canine",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "2954.wav",
+        "2955.wav"
+      ],
+      "files": [
+        "fauna_sled_dog-01.wav",
+        "fauna_sled_dog-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-2954",
+        "fauna-bsb-2955"
+      ],
+      "take_sources": [
+        "fauna-bsb-2954",
+        "fauna-bsb-2955"
+      ],
+      "sha256": [
+        "4b7393ffd58ac1a98f710a767002b486e5d5836639a5f6df2d21a6261a54777b",
+        "91cb71fa4ec96c1fae95b0ab28f4b2e698eed2fb2c66992ad9f28d0df4686f43"
+      ],
+      "gain": 0.77,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.12,
+      "priority": 2
+    },
+    "fauna_old_dog": {
+      "label": "老犬 · 单声短吠",
+      "group": "fauna",
+      "tags": [
+        "猫与狗",
+        "狗",
+        "犬",
+        "狗叫",
+        "犬吠",
+        "狗吠",
+        "单声",
+        "老狗",
+        "看门犬",
+        "汪",
+        "dog",
+        "bark",
+        "barking",
+        "old",
+        "woof",
+        "canine",
+        "guard",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "2352.wav",
+        "2353.wav",
+        "2354.wav"
+      ],
+      "files": [
+        "fauna_old_dog-01.wav",
+        "fauna_old_dog-02.wav",
+        "fauna_old_dog-03.wav"
+      ],
+      "sources": [
+        "fauna-bsb-2352",
+        "fauna-bsb-2353",
+        "fauna-bsb-2354"
+      ],
+      "take_sources": [
+        "fauna-bsb-2352",
+        "fauna-bsb-2353",
+        "fauna-bsb-2354"
+      ],
+      "sha256": [
+        "07e4981633ededb9cae63aaa8123fef766dc8b7e7759cb2ac9d82f5e4f85117d",
+        "3f599720a3c3cc4a4fa97bcfd0bb922be3ef777ccdd49b16024bef7ad15600de",
+        "8ae18ac3b3d84fd2a5742e846964acde068828139d3d0c86e8019bdb0993b210"
+      ],
+      "gain": 0.78,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.095,
+      "priority": 2
+    },
+    "fauna_horse_neigh": {
+      "label": "马 · 嘶鸣",
+      "group": "fauna",
+      "tags": [
+        "马与驴",
+        "马匹",
+        "马叫",
+        "马嘶",
+        "嘶鸣",
+        "坐骑",
+        "农场",
+        "马厩",
+        "horse",
+        "neigh",
+        "whinny",
+        "stable",
+        "mount",
+        "farm",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0284.wav",
+        "0859.wav"
+      ],
+      "files": [
+        "fauna_horse_neigh-01.wav",
+        "fauna_horse_neigh-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0284",
+        "fauna-bsb-0859"
+      ],
+      "take_sources": [
+        "fauna-bsb-0284",
+        "fauna-bsb-0859"
+      ],
+      "sha256": [
+        "db66bb8856016fce85c0fa84c1e5a08eef7cc08b5206d1528a4654967dfd7250",
+        "d0ef137bb28306d8cb66009ea2805cb43fbde803616e7e021c45347039949532"
+      ],
+      "gain": 0.8,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.27,
+      "priority": 2
+    },
+    "fauna_horse_snort": {
+      "label": "马 · 喷鼻与呼气",
+      "group": "fauna",
+      "tags": [
+        "马与驴",
+        "马匹",
+        "喷鼻",
+        "呼吸",
+        "喘气",
+        "坐骑",
+        "呼气",
+        "马厩",
+        "horse",
+        "snort",
+        "breath",
+        "breathing",
+        "stable",
+        "mount",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0285.wav",
+        "0286.wav"
+      ],
+      "files": [
+        "fauna_horse_snort-01.wav",
+        "fauna_horse_snort-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0285",
+        "fauna-bsb-0286"
+      ],
+      "take_sources": [
+        "fauna-bsb-0285",
+        "fauna-bsb-0286"
+      ],
+      "sha256": [
+        "67d953787f4d28baef36bdb8904cfb494a71afc91b0908f316ac0ecec12f33f9",
+        "5dadfce06c80d40d59742b96b1b14f973945899d5d2d13735a5c2d62b5b7094d"
+      ],
+      "gain": 0.77,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.17,
+      "priority": 2
+    },
+    "fauna_donkey_bray": {
+      "label": "驴 · 嘶叫",
+      "group": "fauna",
+      "tags": [
+        "马与驴",
+        "驴叫",
+        "驴鸣",
+        "驴",
+        "骑乘",
+        "乡村",
+        "农场",
+        "donkey",
+        "bray",
+        "braying",
+        "farm",
+        "village",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "1549.wav",
+        "1551.wav"
+      ],
+      "files": [
+        "fauna_donkey_bray-01.wav",
+        "fauna_donkey_bray-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-1549",
+        "fauna-bsb-1551"
+      ],
+      "take_sources": [
+        "fauna-bsb-1549",
+        "fauna-bsb-1551"
+      ],
+      "sha256": [
+        "e15c44cdbefa311291efe5f6a374ff6ae4f02d1239c9e70c9c417d33a996f475",
+        "cbeafb04ebf49affe840d17d11c4bd59aa683322496a17e9e5cd89eb32a2202e"
+      ],
+      "gain": 0.75,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.65,
+      "priority": 2
+    },
+    "fauna_cow_moo": {
+      "label": "牛 · 哞叫",
+      "group": "fauna",
+      "tags": [
+        "牛与羊",
+        "牛叫",
+        "哞",
+        "奶牛",
+        "牛群",
+        "农场",
+        "牧场",
+        "cow",
+        "cattle",
+        "moo",
+        "mooing",
+        "farm",
+        "pasture",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "2383.wav",
+        "2385.wav"
+      ],
+      "files": [
+        "fauna_cow_moo-01.wav",
+        "fauna_cow_moo-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-2383",
+        "fauna-bsb-2385"
+      ],
+      "take_sources": [
+        "fauna-bsb-2383",
+        "fauna-bsb-2385"
+      ],
+      "sha256": [
+        "9341810ce107dc637655264d119b3a7e6f4e13dc04750d2df72fb23e8c320eec",
+        "c3e78f46c051fc55b4e7e4d20ee53bb3496e50dccfe1bb74804a8e3d1120d992"
+      ],
+      "gain": 0.79,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.38,
+      "priority": 2
+    },
+    "fauna_sheep_bleat": {
+      "label": "绵羊 · 咩叫",
+      "group": "fauna",
+      "tags": [
+        "牛与羊",
+        "绵羊",
+        "羊",
+        "羊叫",
+        "咩",
+        "羊圈",
+        "农场",
+        "牧场",
+        "sheep",
+        "bleat",
+        "bleating",
+        "baa",
+        "farm",
+        "pasture",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "2343.wav",
+        "2348.wav"
+      ],
+      "files": [
+        "fauna_sheep_bleat-01.wav",
+        "fauna_sheep_bleat-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-2343",
+        "fauna-bsb-2348"
+      ],
+      "take_sources": [
+        "fauna-bsb-2343",
+        "fauna-bsb-2348"
+      ],
+      "sha256": [
+        "ff77671bd070b34ccafe4c36c08eee738d99b857a77a46c11aac728c2b152aae",
+        "822b50316625271bad9b7d1a21af0f9630f65eb5d9d873ad690c4d3fd6afdbcf"
+      ],
+      "gain": 0.75,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.19,
+      "priority": 2
+    },
+    "fauna_goat_bleat": {
+      "label": "山羊 · 咩叫",
+      "group": "fauna",
+      "tags": [
+        "牛与羊",
+        "山羊",
+        "羊",
+        "羊叫",
+        "咩",
+        "农场",
+        "羊圈",
+        "牧场",
+        "goat",
+        "bleat",
+        "bleating",
+        "baa",
+        "farm",
+        "pasture",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0279.wav",
+        "0280.wav"
+      ],
+      "files": [
+        "fauna_goat_bleat-01.wav",
+        "fauna_goat_bleat-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0279",
+        "fauna-bsb-0280"
+      ],
+      "take_sources": [
+        "fauna-bsb-0279",
+        "fauna-bsb-0280"
+      ],
+      "sha256": [
+        "a0f57ae4e653218da31ac315036ffc5a860129b58b672129f5615163f6669dbf",
+        "803378eb2ca693057785beeeabc466ed2d8c4e757bcf85477fb69feb1f4082a7"
+      ],
+      "gain": 0.75,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.18,
+      "priority": 2
+    },
+    "fauna_rooster_crow": {
+      "label": "公鸡 · 打鸣",
+      "group": "fauna",
+      "tags": [
+        "家禽",
+        "公鸡",
+        "鸡叫",
+        "啼鸣",
+        "打鸣",
+        "报晓",
+        "清晨",
+        "早晨",
+        "农场",
+        "rooster",
+        "cock",
+        "chicken",
+        "crowing",
+        "dawn",
+        "farm",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0283.wav",
+        "0440.wav"
+      ],
+      "files": [
+        "fauna_rooster_crow-01.wav",
+        "fauna_rooster_crow-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0283",
+        "fauna-bsb-0440"
+      ],
+      "take_sources": [
+        "fauna-bsb-0283",
+        "fauna-bsb-0440"
+      ],
+      "sha256": [
+        "b48a2dc31870df7d4704b706cac3829dfdeaf8d38ba848f9815b90fc60398469",
+        "238357688ab9edc6eca22683bee5854c81675a0049d055246f23d10bd86d18e5"
+      ],
+      "gain": 0.7,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.54,
+      "priority": 2
+    },
+    "fauna_hen_cluck": {
+      "label": "母鸡 · 咯咯叫",
+      "group": "fauna",
+      "tags": [
+        "家禽",
+        "母鸡",
+        "鸡叫",
+        "咯咯",
+        "下蛋",
+        "鸡窝",
+        "鸡舍",
+        "农场",
+        "hen",
+        "cluck",
+        "clucking",
+        "chicken",
+        "cackle",
+        "farm",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0975.wav",
+        "0976.wav"
+      ],
+      "files": [
+        "fauna_hen_cluck-01.wav",
+        "fauna_hen_cluck-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0975",
+        "fauna-bsb-0976"
+      ],
+      "take_sources": [
+        "fauna-bsb-0975",
+        "fauna-bsb-0976"
+      ],
+      "sha256": [
+        "aedc4e8e7cf71a9b492373bc8c9e8f7451846f7767d783a12b6fc188045e0a65",
+        "3d89fa4e20de925daadaffa0b27019a64da90be7299c0954d09f2e3a0be2c0b4"
+      ],
+      "gain": 0.76,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.34,
+      "priority": 2
+    },
+    "fauna_crow_caw": {
+      "label": "乌鸦 · 鸦鸣",
+      "group": "fauna",
+      "tags": [
+        "野鸟与蛙",
+        "乌鸦",
+        "鸦叫",
+        "鸦鸣",
+        "鸟叫",
+        "林地",
+        "森林",
+        "野外",
+        "鸟鸣",
+        "crow",
+        "caw",
+        "bird",
+        "cawing",
+        "woodland",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0956.wav",
+        "3462.wav",
+        "3464.wav"
+      ],
+      "files": [
+        "fauna_crow_caw-01.wav",
+        "fauna_crow_caw-02.wav",
+        "fauna_crow_caw-03.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0956",
+        "fauna-bsb-3462",
+        "fauna-bsb-3464"
+      ],
+      "take_sources": [
+        "fauna-bsb-0956",
+        "fauna-bsb-3462",
+        "fauna-bsb-3464"
+      ],
+      "sha256": [
+        "ee82aa5183e886d64fbf855fe02dce007ed45bc165d4e413143f90b1808b46f0",
+        "79fa78a0f01a03f8bd38e271359a12fa8b6bb9fec6739d4b2ccbb3c23409f7ec",
+        "fd2e1bd15b4d69cfd6cd9444d0d0f4c1dc36f74f5b471091e50f6ba023c039bc"
+      ],
+      "gain": 0.73,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.26,
+      "priority": 2
+    },
+    "fauna_owl_hoot": {
+      "label": "灰林鸮 · 夜鸣",
+      "group": "fauna",
+      "tags": [
+        "野鸟与蛙",
+        "猫头鹰",
+        "鸮",
+        "咕咕",
+        "灰林鸮",
+        "夜晚",
+        "夜鸟",
+        "鸟叫",
+        "鸟鸣",
+        "森林",
+        "林地",
+        "owl",
+        "tawny",
+        "hoot",
+        "hooting",
+        "bird",
+        "night",
+        "forest",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "1763.wav",
+        "1764.wav"
+      ],
+      "files": [
+        "fauna_owl_hoot-01.wav",
+        "fauna_owl_hoot-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-1763",
+        "fauna-bsb-1764"
+      ],
+      "take_sources": [
+        "fauna-bsb-1763",
+        "fauna-bsb-1764"
+      ],
+      "sha256": [
+        "a4b3318793b876947f446bed401c98cd345443fe4ef9618ed7c92665c74e985b",
+        "9056889c1cfb7a2a5455f1dd87bde8575ff361a0274f5a7b3e0cf85f1b4fd378"
+      ],
+      "gain": 0.69,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.49,
+      "priority": 2
+    },
+    "fauna_frog_call": {
+      "label": "池塘 · 蛙鸣",
+      "group": "fauna",
+      "tags": [
+        "野鸟与蛙",
+        "青蛙",
+        "蛙叫",
+        "蛙鸣",
+        "池塘",
+        "湿地",
+        "水塘",
+        "野外",
+        "frog",
+        "croak",
+        "croaking",
+        "pond",
+        "marsh",
+        "wetland",
+        "动物",
+        "实录",
+        "animal",
+        "field recording"
+      ],
+      "originals": [
+        "0819.wav",
+        "Pig_Frogs_10_seconds_-_220608_2764.wav"
+      ],
+      "files": [
+        "fauna_frog_call-01.wav",
+        "fauna_frog_call-02.wav"
+      ],
+      "sources": [
+        "fauna-bsb-0819",
+        "fauna-wm-pig-frog"
+      ],
+      "take_sources": [
+        "fauna-bsb-0819",
+        "fauna-wm-pig-frog"
+      ],
+      "sha256": [
+        "b157f07b16af580133abaa99399d562031752b4d29a140aee60db4a4c6e5d9b6",
+        "08562385692eac54b75f960c253dd5edab5b74bcdd7cc9fac57d8e5b471883bb"
+      ],
+      "gain": 0.71,
+      "pitch": 0,
+      "voices": 2,
+      "cooldown": 0.29,
+      "priority": 2
+    }
+  }
+}

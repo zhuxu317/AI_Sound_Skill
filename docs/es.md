@@ -4,6 +4,10 @@
 
 **Tu IA elige los efectos para tu juego o cortometraje, los sincroniza con la imagen y prepara una mezcla de prueba.**
 
+**[▶ Jugar a la demo deportiva](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [Escuchar efectos](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+
+[Básica · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Completa · 1.601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  Código MIT · Sonidos CC0
+
 [![Combate aéreo · Carreras · Duelo de espadas · Póquer](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
 
 **[▶ Ver o descargar la demo de 24 segundos](../examples/showreel.mp4?raw=true)**　·　[Demo de audio ↗](../examples/compare.wav?raw=true)
@@ -11,6 +15,8 @@
 Combate aéreo · Carreras · Duelo de espadas · Póquer
 
 Cada escena se repite con un volumen percibido similar. Escucha 3 segundos de **A · síntesis básica** y luego 3 de **B · mezcla con el Skill**.
+
+[Game Lab · solo para uso no comercial](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ## Copia una instrucción para empezar
 

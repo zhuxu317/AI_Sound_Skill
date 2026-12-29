@@ -13,21 +13,42 @@ python3 "$SKILL/scripts/sfx.py" build step_grass step_snow step_wood door_open -
 
 Keep `step` as the original earth/boot choice. Use `step_concrete`, `step_carpet`, `step_wood`, `step_grass`, `step_snow` or `step_boot` where appropriate. A glass tap is not a shatter. Check the specific action before substitution. Electronic sounds in the arcade, interface and sci-fi groups are intentional.
 
+For more distinct surfaces in full installations, pair the matching walk and run takes in `@foley`. Look up `foley_<surface>_walk` and `foley_<surface>_run` for grass, wood, gravel, rock, snow, hard_snow, leaves, tile, sand, pebble, frost, wet_gravel, mud, pool or dirt. Metal uses `foley_catwalk` and `foley_catrun`. Trigger one take per footfall.
+
+For jumps, sample the takeoff surface at launch and check the actual landing surface on the first grounded frame. Use `foley_<surface>_jump` and `foley_<surface>_land` for grass, dirt, sand, metal, frost, wet_gravel and pebble. Hard snow uses `foley_hard_snow_jump` and `foley_snow_land`. For shallow water or mud use `foley_pool_land` or `foley_mud_land`. Longer airtime changes the gap between events. Keep both recordings at their natural speed.
+
 ## Optional CC0 packs
 
-The compact skill ZIP contains the default bank only. Put each add-on manifest and its audio files under the corresponding `$SKILL/optional/<pack>/` directory. Within the source repository the tools also look under `packs/<pack>/`. Short one-shots use `pack.json` in field, foley, motion or arcana. Only include the events your game needs. Use `--pack path/to/pack.json` for an arbitrary folder.
+The compact skill ZIP contains the default bank only. The full skill ZIP includes the add-ons. For manual installation put each manifest and its audio files under the corresponding `$SKILL/optional/<pack>/` directory. Within the source repository the tools also look under `packs/<pack>/`. The action banks field, foley, motion, held, fauna, arcana, sports and piano use `pack.json`. Include the events your game needs. Use `--pack path/to/pack.json` for an arbitrary folder.
+
+For sports, use `@sports`. Trigger `sport_ping_soft` or `sport_ping_hard` on the paddle and `sport_ping_table` only at table contact. A missed shot must skip `sport_basket_net`, `sport_soccer_net` or `sport_golf_cup`. The optional bank includes 74 CC0 edits with take-level provenance. Trigger one contact layer at a time, with separate events for the floor, table and net.
+
+| Sport | Regular | High impulse |
+| --- | --- | --- |
+| Basketball | `sport_basket_bounce` | `sport_basket_pound` |
+| Football | `sport_soccer_kick` | `sport_soccer_drive` |
+| Tennis | `sport_tennis_hit` | `sport_tennis_sweet` |
+| Table tennis | `sport_ping_hit` | `sport_ping_smash` |
+
+Use an explicit power shot, contact speed or a timed perfect hit to pick a column. Each power event rotates four takes. Leave enough space between events for a clean attack. Independent add-ons may carry separate license restrictions. Check their manifests before including them in a commercial project.
+
+For tonal rewards, `@piano` has notes c4, g4, d5, e5 and g5. Pick a recorded velocity layer deliberately, for example `piano_d5_pp` for a soft touch and `piano_d5_ff` for a strong accent. The ranges 1–31, 32–63, 64–95 and 96–127 map to pp, mp, mf and ff. Keep pitch jitter at zero. Each note and layer has one take with its full decay, so pack only the needed keys.
 
 ```sh
 python3 "$SKILL/scripts/sfx.py" search --extras --groups
 python3 "$SKILL/scripts/sfx.py" search --extras @field
+python3 "$SKILL/scripts/sfx.py" search --extras @fauna
+python3 "$SKILL/scripts/sfx.py" build --extras held_sewing_machine held_hair_dryer --out motors.js
 python3 "$SKILL/scripts/sfx.py" build --extras field_single field_short field_long --out sounds.js
 python3 "$SKILL/scripts/sfx.py" ambience
+python3 "$SKILL/scripts/sfx.py" ambience 室内空间
+python3 "$SKILL/scripts/sfx.py" ambience city_balcony_traffic --out build/street
 python3 "$SKILL/scripts/sfx.py" ambience loop --out build/loops
 ```
 
-For a preset sequence, use an uninterrupted take that fits the visible action. For variable duration, the field pack ships a separately edited `dynamic.wav`, `loop.json` and `hold.js`. Decode this WAV once, then use `GameAudioHold.start(context, buffer, timing, effectsBus)` on press and call the returned handle's `release()` on release or `stop()` on cancel, pause, blur and scene teardown. Avoid retriggering on each frame. Check rapid taps and sustained playback independently.
+For a preset sequence, use an uninterrupted take that fits the visible action. For variable duration, choose a matching event in `@held` and use [the hold API](web-audio.md#continuous-actions). For the field pack, use its separately edited `dynamic.wav`, `loop.json` and `hold.js`. Decode this WAV once, then use `GameAudioHold.start(context, buffer, timing, effectsBus)` on press and call the returned handle's `release()` on release or `stop()` on cancel, pause, blur and scene teardown. Avoid retriggering on each frame. Check rapid taps and sustained playback independently.
 
-The nature pack uses `ambience.json` with separate long tracks. Run `ambience` with an ID or keyword, optionally adding `--out` for an export with its source metadata. Stream these from the game assets on an independent bus. Honor the loop flag, fade transitions and avoid restarting an existing bed. For sample-accurate looping, decode a suitable clip to an AudioBuffer and verify its seam. Retain the original stereo channels. Check codec support on each target device.
+Both nature and city use `ambience.json` with separate long tracks. Search installed packs with `ambience` and an ID, scene or keyword. Add `--out` to export matching audio and source metadata. The city pack covers room tone, equipment, streets and rail. The coil track is an electromagnetic pickup recording. Stream long audio on an independent bus. Honor the loop flag, fade transitions and avoid restarting an existing bed. For sample-accurate looping, decode a suitable clip to an AudioBuffer and verify its seam. Retain the original stereo channels. Check codec support on each target device.
 
 ## Optional workshop recordings
 

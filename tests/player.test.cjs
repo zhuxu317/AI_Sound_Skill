@@ -53,7 +53,7 @@ class Context {
   createBufferSource() {
     return this.node("source", {
       playbackRate: param(), stops: [],
-      start(at) { this.startTime = at; },
+      start(at, offset) { this.startTime = at; this.offset = offset; },
       stop(at) { this.stops.push(at); }
     });
   }
@@ -80,6 +80,66 @@ function offline() {
   context.resume = () => assert.fail("Do not resume an OfflineAudioContext");
   return context;
 }
+
+const sustain = {loopStart:0.2, loopEnd:0.6, tailStart:0.6, fade:0.05};
+
+test("hold loops only the body and releases once via the same effects chain", () => {
+  const ctx = offline();
+  const sfx = load({ motor: {sustain}, flat:{} }).create({context:ctx});
+  assert.equal(sfx.hold("flat"), null);
+  const handle = sfx.hold("motor", {distance:0.4, pan:-0.6});
+  const [body] = ctx.all("source");
+  assert.equal(body.loopStart, 0.2);
+  assert.equal(body.loopEnd, 0.6);
+  assert.equal(body.loop, true);
+  ctx.currentTime = 8;
+  assert.equal(sfx.activeCount, 1);
+  assert.equal(handle.release(), true);
+  assert.equal(handle.release(), false);
+  const tail = ctx.all("source")[1];
+  assert.equal(tail.offset, 0.6);
+  assert.equal(tail.startTime, 8);
+  assert.equal(body.target.target, tail.target.target);
+  assert.deepEqual(body.stops,[8.05]);
+  assert.equal(body.onended,null);
+  ctx.currentTime = 8.2;
+  assert.equal(sfx.activeCount, 1);
+  handle.stop();
+  assert.equal(sfx.activeCount, 0);
+  assert.deepEqual(tail.stops, [8.2+0.008]);
+  tail.onended();
+  assert.equal(tail.target,null);
+  assert.equal(body.target,null);
+  assert.equal(handle.release(),false);
+});
+
+test("a scheduled cut also bounds the recorded ending and stopAll cancels pending layers", () => {
+  const ctx = offline();
+  const sfx = load({motor:{sustain}, cue:{priority:10}}).create({context:ctx,maxVoices:1});
+  sfx.play("cue",{when:3});
+  const handle = sfx.hold("motor");
+  assert.equal(handle.release(2.9),true);
+  const [,body,tail] = ctx.all("source");
+  assert.deepEqual(tail.stops,[3.008]);
+  assert.equal(body.stops.at(-1),2.9+0.05);
+  sfx.stopAll();
+  assert.equal(body.target,null);
+  assert.equal(tail.target,null);
+  assert.equal(sfx.activeCount,0);
+});
+
+test("hold ignores synth banks and rejects bad ranges without stealing a voice", () => {
+  const sound = load({bad:{sustain:{...sustain,tailStart:1}}, cue:{}});
+  assert.equal(sound.create({mode:"synth"}).hold("bad"),null);
+  const ctx = offline();
+  const sfx = sound.create({context:ctx,maxVoices:1});
+  sfx.play("cue");
+  assert.throws(()=>sfx.hold("bad"),/Invalid sustain/);
+  assert.deepEqual(ctx.all("source")[0].stops,[]);
+  const future = load({motor:{sustain}}).create({context:ctx});
+  assert.equal(future.hold("motor",{when:1}).release(),true);
+  assert.equal(ctx.all("source").at(-1).target,null);
+});
 
 test("plain script, default context, gesture unlock, volume and owned cleanup", async () => {
   const player = load({ bell: {} }).create();

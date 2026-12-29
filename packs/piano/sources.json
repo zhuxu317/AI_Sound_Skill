@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/facebookincubator/Meta-open-sound",
+  "commit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+  "folder": "systems/instruments/meta-piano",
+  "author": "Meta Creative Audio",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "reviewed": "2026-12-15",
+  "evidence": {
+    "LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "manifest.json": "d6414ab35d2920b00714e86a919a14ac547136db711c5ecfea2d74acf405a527",
+    "README.md": "6fe0e332ca79dbad9f70ba8aca77ef470d6a07949c45af25f89e39848296d4ea"
+  },
+  "original_sha256": {
+    "INSPiano_Vel01_C4_01.ogg": "8af4661a8396e8bb2247f576d3b201e34f68f0289268c28b70018c607178d8be",
+    "INSPiano_Vel01_D5_01.ogg": "523392a2f3a166a55de1d4b150065ee904782cc6a9e2ce313320fee8c7af69c4",
+    "INSPiano_Vel01_E5_01.ogg": "d66bf4d66e8fc5beb371a511e79f5a3a28c0160addaf594c0d18f9ed472b294c",
+    "INSPiano_Vel01_G4_01.ogg": "e05c81cae593dfa100e76e3f06a9824bbfa16d0161f496d41a22119ff057489f",
+    "INSPiano_Vel01_G5_01.ogg": "ebe4979eb8ffedaa26db6c2fcd8947a673c20fe345f0575507b556443446974f",
+    "INSPiano_Vel02_C4_01.ogg": "363dafd1c915cb2ba205af685740d14e4c5e002b4870abf167e63297782a2a06",
+    "INSPiano_Vel02_D5_01.ogg": "fdf1485b45df0e04f879b2e47809d2e740ff1882c696564cc59a786d515a7a60",
+    "INSPiano_Vel02_E5_01.ogg": "8b5b8605579f6c4fc398036010eac79132e07c4d65b753b993f520f6c66c65ab",
+    "INSPiano_Vel02_G4_01.ogg": "be12ef8460040cfb9bf59b0c57fd726389d7ea2ac9e4ceb09a471111c6a2226e",
+    "INSPiano_Vel02_G5_01.ogg": "17967ed757b314a82ea7d2ca53773d3205ada7ea87c5d323e65d8fad19d5e37a",
+    "INSPiano_Vel03_C4_01.ogg": "f6df379bfb60e074fdb640eb33298a3150960b9c27fa9247740036fb8d9b55d6",
+    "INSPiano_Vel03_D5_01.ogg": "ce50855784b79ef1547b6615740d2ba968999957b834b74b25a378ee1d45c9fc",
+    "INSPiano_Vel03_E5_01.ogg": "7b1a53c4f8ec8bde95abfcf433a5ad5266fda5bd708e51f82d76ae64fde014be",
+    "INSPiano_Vel03_G4_01.ogg": "ca73a2234dc42a38ed9f9e7f3f1d89e50df79bb1a5f89e1df09baeb5fce92bec",
+    "INSPiano_Vel03_G5_01.ogg": "65c4f5a276a877678841edc02919712063adb9bde26b7b0978e37ad5e8c58ac7",
+    "INSPiano_Vel04_C4_01.ogg": "c2d55b0b915454c342f82fd0c86b903615f0c14626a745b71df4ab7167813c8a",
+    "INSPiano_Vel04_D5_01.ogg": "1a71b0a9a6df6ea8c94e95372a1dd36126b028d7c3225a462d25276fab9aecbd",
+    "INSPiano_Vel04_E5_01.ogg": "d8da6c73f17963e88763237aaf4fe8ec2fe42451447764236820467119aac42f",
+    "INSPiano_Vel04_G4_01.ogg": "fdf87d56714e8adb099c373012b7da165a3485884a0591a8bc8c4c8d115ecbec",
+    "INSPiano_Vel04_G5_01.ogg": "6e39cfe73858eaef5d4b2be5b9fbb7a3e728841490a60081279f379cfefcab13"
+  }
+}

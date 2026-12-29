@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>扩展素材库 · SFX LAB</title>
+<title>全库搜索 · SFX LAB</title>
 <style>
 *{box-sizing:border-box}
 :root{--paper:#f5f5f0;--ink:#222821;--orange:#ff8852;--line:#dfe2d9;--dim:#5d6659;--rust:#9a350f}
@@ -26,6 +26,10 @@ audio{display:block;width:100%;height:40px;margin-top:12px;border-radius:30px}
 nav{gap:6px;margin-top:12px}
 nav button{border-radius:22px;font-size:13px}
 nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:transparent}
+#sections{border-top:1px solid var(--line);padding-top:10px}
+#sections[hidden],#groups[hidden]{display:none}
+#sections button{background:transparent;border-color:transparent;padding:7px 11px;min-height:38px}
+#sections button[aria-pressed=true]{color:var(--rust);background:#ffe2d3;border-color:#f8c4a7}
 input{flex:1;font-size:16px;font-weight:400;min-width:130px}
 #count{margin:16px 2px 10px}
 article{margin:8px 0;background:white;border:1px solid var(--line);border-radius:13px;padding:14px 16px;scroll-margin-top:160px}
@@ -50,20 +54,23 @@ button,input,select,.save{padding:9px 8px}
 .tools button,.tools select,.tools .save{font-size:13px}
 .tools select{max-width:110px}.try{min-width:65px}
 nav button{padding:7px 10px;min-height:38px}
+#sections{gap:3px}
+#sections button{padding:7px 6px}
 }
 </style>
 <main>
 <header>
-<div><mark>SFX LAB　/　CC0</mark><h1 id="heading">扩展素材库</h1><p>点「试听」播放，切换版本比较。长录音可拖动进度条。</p></div>
-<div class="line" id="links"><a href="field.html">连续实录对比</a><a href="library.html">返回核心库</a></div>
+<div><mark>SFX LAB　/　CC0</mark><h1 id="heading">全库搜索</h1><p>点「试听」播放，切换版本比较。长录音可拖动进度条。</p></div>
+<div class="line" id="links"><a href="../packs/held/index.html">按住试听</a><a href="../packs/rooms/index.html">空间混响</a><a href="../packs/foley/steps.html">八种地面</a><a href="../packs/piano/index.html">钢琴力度</a><a href="window.html">开关窗试听</a><a href="field.html">连续实录对比</a><a href="library.html">返回核心库</a></div>
 </header>
 <section id="player">
 <div class="spread"><strong id="now" role="status">选一条声音开始试听</strong>
 <div class="line"><button id="loop" aria-pressed="false">循环关</button><button id="stop">■ 停止</button></div></div>
 <audio controls preload="none"></audio>
 </section>
-<div class="line"><input id="query" type="search" placeholder="搜索名称、用途、作者…" aria-label="搜索声音"><button id="random">随机试听</button></div>
-<nav id="groups" aria-label="主题"></nav><p id="count"></p>
+<div class="line"><input id="query" type="search" placeholder="搜索声音、文件名或作者…" aria-label="搜索声音"><button id="random">随机试听</button></div>
+<nav id="groups" aria-label="主题"></nav>
+<nav id="sections" aria-label="场景" hidden></nav><p id="count" role="status"></p>
 <div id="empty" hidden><p>没有找到匹配项</p><button id="clear">清空筛选</button></div>
 <div id="list"></div>
 <footer><span>声音保存在本地文件夹，移动或分享时请保留完整目录。</span><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 ↗</a></footer>
@@ -76,11 +83,11 @@ const elements=[];
 const add=(parent,tag,text,cls='')=>{
  const el=document.createElement(tag);el.className=cls;el.textContent=text;parent.appendChild(el);return el;
 };
-let current=null,group='',revision=0;
-const secs=s=>s<1?Math.round(s*1000)+' ms':Number(s).toFixed(2)+' 秒';
+let current=null,group='',section='',revision=0;
+const secs=s=>s>=60?Math.floor(s/60)+' 分 '+Math.round(s%60)+' 秒':s<1?Math.round(s*1000)+' ms':Number(s.toFixed(2))+' 秒';
 if(standalone){
- if(groups.field)$('links').lastElementChild.remove();else $('links').remove();
  $('heading').textContent=Object.values(groups)[0];
+ document.title=$('heading').textContent+' · SFX LAB';
 }
 function loop(flag){
  voice.loop=flag;$('loop').textContent=flag?'循环开':'循环关';$('loop').setAttribute('aria-pressed',String(flag));
@@ -115,14 +122,22 @@ for(const sound of rows){
  select.hidden=sound.files.length<2;
  const save=add(tools,'a','↓ 下载','save');
  const details=add(row,'details','');add(details,'summary','录音出处 · '+sound.id);
- for(const c of sound.credits){const a=add(details,'a',c.author+' ↗');a.href=c.href;a.target='_blank';a.rel='noopener'}
+ const credits=add(details,'div','');
  const note=add(details,'p','');
- const item={row,button,select,sound,play,keys:[sound.id,sound.label,groups[sound.group],...sound.tags,...sound.credits.map(c=>c.author)].join(' ').toLowerCase()};
+ const kind=sound.files[0].loop?'循环 loop':'单次 once';
+ const files=sound.files.map(f=>f.file.toLowerCase());
+ const item={row,button,select,sound,play,choose,files,keys:[sound.id,sound.label,groups[sound.group],sound.section,kind,...sound.tags,...files,...sound.credits.map(c=>c.author)].join(' ').toLowerCase()};
  function choose(){
    const index=select.selectedIndex,file=sound.files[index];
+   credits.replaceChildren();
+   const sources=file.credit===undefined?sound.credits:[sound.credits[file.credit]];
+   for(const c of sources){
+     const a=add(credits,'a',c.author+' ↗');a.href=c.href;a.target='_blank';a.rel='noopener';
+   }
    item.title=sound.label+(select.hidden?'':' · '+(index+1));
    item.loop=file.loop;
-   save.href=(standalone?'':'../packs/'+sound.group+'/')+file.file.split('/').map(encodeURIComponent).join('/');
+   const directory=sound.bank?'../game-sfx-engineer/assets/'+sound.bank+'/':'../packs/'+sound.group+'/';
+   save.href=(standalone?'':directory)+file.file.split('/').map(encodeURIComponent).join('/');
    const filename=file.file.split('/').pop(),ext=filename.split('.').pop().toUpperCase();
    if(location.protocol==='file:'){
      // file: URLs can be opaque origins. Browsers can ignore download and navigate away.
@@ -131,7 +146,7 @@ for(const sound of rows){
    }else{
      save.download=filename;save.textContent='↓ '+ext;
    }
-   meta.textContent=[groups[sound.group],secs(file.duration),file.loop?'循环片段':'单次播放'].join('　·　');
+   meta.textContent=[sound.section||groups[sound.group],secs(file.duration),file.loop?'循环片段':'单次播放'].join('　·　');
    note.textContent=filename+'　·　'+(typeof file.original==='string'?file.original:JSON.stringify(file.original));
  }
  async function play(){
@@ -146,9 +161,18 @@ for(const sound of rows){
  choose();elements.push(item);
 }
 function filter(){
- const terms=$('query').value.trim().toLowerCase().split(/\s+/);
+ const terms=$('query').value.trim().toLowerCase().split(/\s+/).map(term=>
+   /\.(wav|ogg)$/.test(term)?term.split(/[\\/]/).pop():term);
  const shown=elements.filter(item=>{
-   item.row.hidden=!!((group&&group!==item.sound.group)||terms.some(x=>!item.keys.includes(x)));
+   item.row.hidden=!!((group&&group!==item.sound.group)||(section&&section!==item.sound.section)||terms.some(x=>!item.keys.includes(x)));
+   if(!item.row.hidden){
+     const match=item.files.findIndex(name=>terms.includes(name));
+     if(match>=0 && item.select.selectedIndex!==match){
+       if(current===item)stop();
+       item.select.selectedIndex=match;
+       item.choose();
+     }
+   }
    return !item.row.hidden;
  });
  $('count').textContent=shown.length+' 个条目　/　'+shown.reduce((n,x)=>n+x.sound.files.length,0)+' 条音频';
@@ -156,10 +180,28 @@ function filter(){
  if(current?.row.hidden)stop();
 }
 $('query').oninput=filter;
+function showSections(){
+ section='';
+ const bar=$('sections');
+ bar.replaceChildren();
+ const names=[...new Set(rows.filter(r=>!group||r.group===group).map(r=>r.section).filter(Boolean))];
+ bar.hidden=(!group&&!standalone)||names.length<2;
+ if(bar.hidden)return;
+ for(const name of ['',...names]){
+   const b=add(bar,'button',name||'全部场景');
+   b.setAttribute('aria-pressed',String(!name));
+   b.onclick=()=>{
+     section=name;
+     for(const x of bar.children)x.setAttribute('aria-pressed',String(x===b));
+     filter();
+   };
+ }
+}
 for(const [id,label] of Object.entries({'':'全部',...groups})){
  const b=add($('groups'),'button',label);b.dataset.group=id;b.setAttribute('aria-pressed',String(!id));
- b.onclick=()=>{group=id;for(const x of $('groups').children)x.setAttribute('aria-pressed',String(x===b));filter()};
+ b.onclick=()=>{group=id;for(const x of $('groups').children)x.setAttribute('aria-pressed',String(x===b));showSections();filter()};
 }
+$('groups').hidden=standalone&&Object.keys(groups).length===1;
 $('clear').onclick=()=>{$('query').value='';$('groups').firstElementChild.click()};
 $('random').onclick=()=>{
  const items=elements.filter(e=>!e.row.hidden);
@@ -167,5 +209,5 @@ $('random').onclick=()=>{
  x.select.selectedIndex=Math.floor(Math.random()*x.sound.files.length);x.select.onchange();
  x.row.scrollIntoView({block:'nearest'});
 };
-filter();
+showSections();filter();
 </script></html>

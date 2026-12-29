@@ -1,0 +1,420 @@
+{
+  "sources": {
+    "src_held_sewing_machine": {
+      "title": "Sewing machine, fast speed",
+      "author": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://bigsoundbank.com/licenses.html",
+      "url": "https://bigsoundbank.com/sewing-machine-fast-speed-s1116.html",
+      "sha256": "e948e948baeca69500a7539f2631893a2f4df599c920741c6be4246948e32469",
+      "changes": "Mono PCM16, level and edge fades. Recorded start, crossfaded loop and ending."
+    },
+    "src_held_hair_dryer": {
+      "title": "Hair-dryer",
+      "author": "Pierre SIBANARCO",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://bigsoundbank.com/licenses.html",
+      "url": "https://bigsoundbank.com/hair-dryer-s2680.html",
+      "sha256": "c904709a6bd70184173927a85922cd7826bb0539d1fb144b51b11c4f3a631e46",
+      "changes": "Mono PCM16, level and edge fades. Recorded start, crossfaded loop and ending."
+    },
+    "src_held_quad_idle": {
+      "title": "Quad - stopped",
+      "author": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://bigsoundbank.com/licenses.html",
+      "url": "https://bigsoundbank.com/quad-stopped-s0711.html",
+      "sha256": "12d5211a8971fbfe8c84891600a55e811a7c6015da06f7f7c20580c3d871ef06",
+      "changes": "Mono PCM16, level and edge fades. Recorded start, crossfaded loop and ending."
+    },
+    "src_held_air_on_metal": {
+      "title": "Blow on piece",
+      "author": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://bigsoundbank.com/licenses.html",
+      "url": "https://bigsoundbank.com/blow-on-piece-s0748.html",
+      "sha256": "e4ea7343576620fafdf92972b3c909efb5ce34b2d25fff5dd58b2f726424257b",
+      "changes": "Mono PCM16, level and edge fades. Recorded start, crossfaded loop and ending."
+    },
+    "src_held_table_saw_idle": {
+      "title": "Table saw, empty",
+      "author": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://bigsoundbank.com/licenses.html",
+      "url": "https://bigsoundbank.com/table-saw-empty-s1135.html",
+      "sha256": "bc134f2817925bcc57cd8fd484f4a92919d117d72340aff052c0dec5d346673c",
+      "changes": "Mono PCM16, level and edge fades. Recorded start, crossfaded loop and ending."
+    },
+    "src_held_hand_winch": {
+      "title": "Manual winch #1",
+      "author": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://bigsoundbank.com/licenses.html",
+      "url": "https://bigsoundbank.com/manual-winch-1-s0901.html",
+      "sha256": "f84f5a56a6f01b17f087aef610475a96a9326e044cd576a02f7426f0c0b7ee38",
+      "changes": "Mono PCM16, level and edge fades. Recorded start, crossfaded loop and ending."
+    },
+    "src_held_pencil_sharpener": {
+      "title": "Sharpener",
+      "author": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_page": "https://bigsoundbank.com/licenses.html",
+      "url": "https://bigsoundbank.com/sharpener-s0051.html",
+      "sha256": "aa5c0923202b3ca33687ea9768c7c18ee15e340d0b220e74c591f50526cdfc04",
+      "changes": "Mono PCM16, level and edge fades. Recorded start, crossfaded loop and ending."
+    }
+  },
+  "events": {
+    "held_sewing_machine": {
+      "label": "缝纫机快缝",
+      "group": "held",
+      "tags": [
+        "家电",
+        "缝纫机",
+        "针脚",
+        "裁缝",
+        "布料",
+        "快缝",
+        "机械",
+        "sewing",
+        "machine",
+        "needle",
+        "fabric",
+        "stitch",
+        "pedal",
+        "按住",
+        "松开",
+        "长按",
+        "hold",
+        "release"
+      ],
+      "gain": 0.93,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.04,
+      "priority": 4,
+      "sustain": {
+        "loopStart": 2.468,
+        "loopEnd": 9.007458333333334,
+        "tailStart": 9.007458333333334,
+        "fade": 0.082
+      },
+      "sources": [
+        "src_held_sewing_machine"
+      ],
+      "originals": [
+        "1116.wav @ 4032–436390, 482640–508235 frames"
+      ],
+      "files": [
+        "held_sewing_machine-01.wav"
+      ],
+      "sha256": [
+        "767d4e7190e833b94a1efd1fca5f136ee72a485111ade7077b8312b1e83c9b95"
+      ]
+    },
+    "held_hair_dryer": {
+      "label": "吹风机低档",
+      "group": "held",
+      "tags": [
+        "家电",
+        "吹风机",
+        "风扇",
+        "风机",
+        "风声",
+        "低档",
+        "变速",
+        "档位",
+        "hair",
+        "dryer",
+        "fan",
+        "low",
+        "speed",
+        "two",
+        "speeds",
+        "按住",
+        "松开",
+        "长按",
+        "hold",
+        "release"
+      ],
+      "gain": 0.93,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.04,
+      "priority": 4,
+      "sustain": {
+        "loopStart": 2.298,
+        "loopEnd": 9.605479166666667,
+        "tailStart": 9.605479166666667,
+        "fade": 0.128
+      },
+      "sources": [
+        "src_held_hair_dryer"
+      ],
+      "originals": [
+        "2680.wav @ 288–461351, 1386480–1441389 frames"
+      ],
+      "files": [
+        "held_hair_dryer-01.wav"
+      ],
+      "sha256": [
+        "ad7d1e242284d1d5a35d2d80b32ede678995af63b34173eadfd333ade02ad9b9"
+      ]
+    },
+    "held_quad_idle": {
+      "label": "四轮车发动机怠速",
+      "group": "held",
+      "tags": [
+        "车辆",
+        "四轮车",
+        "全地形车",
+        "发动机",
+        "引擎",
+        "启动",
+        "怠速",
+        "熄火",
+        "交通",
+        "quad",
+        "ATV",
+        "engine",
+        "idle",
+        "motor",
+        "start",
+        "stop",
+        "按住",
+        "松开",
+        "长按",
+        "hold",
+        "release"
+      ],
+      "gain": 0.93,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.04,
+      "priority": 4,
+      "sustain": {
+        "loopStart": 3.3396666666666666,
+        "loopEnd": 13.30175,
+        "tailStart": 13.30175,
+        "fade": 0.105
+      },
+      "sources": [
+        "src_held_quad_idle"
+      ],
+      "originals": [
+        "0711.wav @ 5376–643860, 1880736–1928640 frames"
+      ],
+      "files": [
+        "held_quad_idle-01.wav"
+      ],
+      "sha256": [
+        "559ed1b42190114c4f4ec744e5f384f35c0c6028bfb10874726f4d58d8cbe318"
+      ]
+    },
+    "held_air_on_metal": {
+      "label": "压缩空气吹过铝件",
+      "group": "held",
+      "tags": [
+        "车间",
+        "压缩空气",
+        "气流",
+        "喷气",
+        "吹扫",
+        "铝件",
+        "金属",
+        "compressed",
+        "air",
+        "aluminium",
+        "metal",
+        "hiss",
+        "workshop",
+        "按住",
+        "松开",
+        "长按",
+        "hold",
+        "release"
+      ],
+      "gain": 0.93,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.04,
+      "priority": 4,
+      "sustain": {
+        "loopStart": 0.398,
+        "loopEnd": 1.357125,
+        "tailStart": 1.357125,
+        "fade": 0.068
+      },
+      "sources": [
+        "src_held_air_on_metal"
+      ],
+      "originals": [
+        "0748.wav @ 193104–258246, 266928–289440 frames"
+      ],
+      "files": [
+        "held_air_on_metal-01.wav"
+      ],
+      "sha256": [
+        "fb9d1dbf7d965eed6e387b8c9790d26a27e4666cddc3f5dfb4a9600a4f2810a7"
+      ]
+    },
+    "held_table_saw_idle": {
+      "label": "台锯空转",
+      "group": "held",
+      "tags": [
+        "车间",
+        "机械",
+        "工具",
+        "台锯",
+        "圆锯",
+        "空转",
+        "惯性",
+        "停机",
+        "workshop",
+        "circular",
+        "table",
+        "saw",
+        "idle",
+        "motor",
+        "spin",
+        "down",
+        "按住",
+        "松开",
+        "长按",
+        "hold",
+        "release"
+      ],
+      "gain": 0.93,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.04,
+      "priority": 4,
+      "sustain": {
+        "loopStart": 3.0633333333333335,
+        "loopEnd": 5.379625,
+        "tailStart": 5.379625,
+        "fade": 0.1
+      },
+      "sources": [
+        "src_held_table_saw_idle"
+      ],
+      "originals": [
+        "1135.wav @ 3840–262062, 667200–1101600 frames"
+      ],
+      "files": [
+        "held_table_saw_idle-01.wav"
+      ],
+      "sha256": [
+        "855748902002650e6db05216c337a5a1311bcd9fe929f8801b65df5a63a1dab7"
+      ]
+    },
+    "held_hand_winch": {
+      "label": "手摇绞盘加速与停转",
+      "group": "held",
+      "tags": [
+        "手动工具",
+        "手摇",
+        "绞盘",
+        "棘轮",
+        "齿轮",
+        "卷扬",
+        "牵引",
+        "机械",
+        "金属",
+        "hand",
+        "crank",
+        "winch",
+        "ratchet",
+        "pawl",
+        "gear",
+        "wind",
+        "按住",
+        "松开",
+        "长按",
+        "hold",
+        "release"
+      ],
+      "gain": 0.93,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.04,
+      "priority": 4,
+      "sustain": {
+        "loopStart": 0.7346666666666667,
+        "loopEnd": 5.7878541666666665,
+        "tailStart": 5.7878541666666665,
+        "fade": 0.019
+      },
+      "sources": [
+        "src_held_hand_winch"
+      ],
+      "originals": [
+        "0901.wav @ 78288–356105, 380352–416832 frames"
+      ],
+      "files": [
+        "held_hand_winch-01.wav"
+      ],
+      "sha256": [
+        "c09a068120ebe8c8bed07f967fff04da1e239d6fb38075ee8ec9db5510da7267"
+      ]
+    },
+    "held_pencil_sharpener": {
+      "label": "手转削铅笔",
+      "group": "held",
+      "tags": [
+        "手动工具",
+        "手动",
+        "文具",
+        "书桌",
+        "削笔刀",
+        "卷笔刀",
+        "铅笔",
+        "摩擦",
+        "书写",
+        "刮擦",
+        "手工",
+        "manual",
+        "pencil",
+        "sharpener",
+        "writing",
+        "wood",
+        "scrape",
+        "按住",
+        "松开",
+        "长按",
+        "hold",
+        "release"
+      ],
+      "gain": 0.93,
+      "pitch": 0,
+      "voices": 1,
+      "cooldown": 0.04,
+      "priority": 4,
+      "sustain": {
+        "loopStart": 0.6703401360544218,
+        "loopEnd": 7.357687074829932,
+        "tailStart": 7.357687074829932,
+        "fade": 0.04
+      },
+      "sources": [
+        "src_held_pencil_sharpener"
+      ],
+      "originals": [
+        "0051.wav @ 171902–496376, 498771–518792 frames"
+      ],
+      "files": [
+        "held_pencil_sharpener-01.wav"
+      ],
+      "sha256": [
+        "37a58b3660d36e35a7a6643044b435f08dcdd0f92f91ca909a6f2a3ff4b71aab"
+      ]
+    }
+  }
+}

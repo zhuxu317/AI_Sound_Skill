@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import struct
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -23,6 +24,46 @@ def read(path):
 
 
 class Packs(unittest.TestCase):
+    def test_piano_velocity_layers(self):
+        root = PACKS / 'piano'
+        spec = read(root / 'sources.json')
+        pack = read(root / 'pack.json')
+        source = pack['sources']['meta-piano']
+        self.assertIn(spec['commit'], source['url'])
+        self.assertEqual(spec['original_sha256'], source['original_sha256'])
+        self.assertEqual(len(set(spec['original_sha256'].values())), 20)
+        self.assertEqual(len(pack['events']), 20)
+        for note in ('c4','g4','d5','e5','g5'):
+            energy = []
+            for index, layer in enumerate(('pp','mp','mf','ff'), 1):
+                event = pack['events']['piano_'+note+'_'+layer]
+                self.assertEqual(event['pitch'], 0)
+                self.assertEqual(event['originals'], [f'INSPiano_Vel{index:02d}_{note.upper()}_01.ogg'])
+                with wave.open(str(root/event['files'][0]),'rb') as clip:
+                    self.assertEqual(clip.getframerate(), 48000)
+                    samples = struct.unpack('<12000h',clip.readframes(12000))
+                    energy.append(sum(x*x for x in samples))
+            self.assertTrue(all(b > a for a,b in zip(energy,energy[1:])), note)
+
+    def test_file_search_and_hold_export(self):
+        self.assertIn('arcana_shrine',run('search','--extras','ARCANA_SHRINE-02.WAV'))
+        self.assertIn('city_chapel',run('ambience','city_chapel.ogg'))
+        bank = read(PACKS/'held'/'pack.json')
+        with TemporaryDirectory() as tmp:
+            out=Path(tmp)/'clips'
+            run('build','--extras','@held','--wav','--out',out)
+            events=read(out/'pack.json')['events']
+            self.assertEqual(set(events),set(bank['events']))
+            for key,event in events.items():
+                cfg=event['sustain']
+                self.assertEqual(cfg,bank['events'][key]['sustain'])
+                with wave.open(str(out/event['files'][0])) as w:
+                    self.assertTrue(0 <= cfg['loopStart'] < cfg['loopEnd'] <= cfg['tailStart'])
+                    self.assertTrue(0 < cfg['fade'] < w.getnframes()/w.getframerate()-cfg['tailStart'])
+                    for k in cfg:
+                        frame=cfg[k]*w.getframerate()
+                        self.assertAlmostEqual(frame,round(frame))
+
     def test_short_bank_scope_and_duplicates(self):
         base = ROOT / "game-sfx-engineer/assets"
         seen = {}
@@ -76,33 +117,50 @@ class Packs(unittest.TestCase):
         self.assertIn((field/'hold.js').read_text(),(ROOT/'examples/field.html').read_text())
 
     def test_long_form_export(self):
-        folder=PACKS/'nature'
-        if not (folder/'ambience.json').exists():
-            self.skipTest("Nature pack not installed")
-        tracks=read(folder/'ambience.json')['tracks']
+        manifests = sorted(PACKS.glob('*/ambience.json'))
+        tracks = [row for manifest in manifests for row in read(manifest)['tracks']]
+        self.assertTrue(tracks)
+        expected = {row['id'] for row in tracks}
+        self.assertEqual(len(tracks),len(expected))
+        self.assertEqual(len(tracks),len({row['sha256'] for row in tracks}))
         with TemporaryDirectory() as d:
             dest=Path(d)/"long"
-            sample=tracks[0]
-            run('ambience',sample['id'],'--out',dest)
+            run('ambience','--root',PACKS,'--out',dest)
             selected=read(dest/'ambience.json')['tracks']
-            self.assertIn(sample['id'],[row['id'] for row in selected])
+            self.assertEqual({row['id'] for row in selected}, expected)
             for row in selected:
                 self.assertEqual(hashlib.sha256((dest/row['file']).read_bytes()).hexdigest(),row['sha256'])
                 self.assertIs(type(row['loop']),bool)
+        for manifest in manifests:
+            folder = manifest.parent
+            records = read(folder/'sources.json')['recordings']
+            self.assertEqual([r['id'] for r in records], [r['id'] for r in read(manifest)['tracks']])
+            self.assertEqual(len(records),len({r['source_sha256'] for r in records}))
+            sample=records[0]
+            self.assertIn(sample['id'],run('ambience',sample['id']))
+            if sample.get('section'):
+                self.assertIn(sample['id'],run('ambience',sample['section']))
 
     def test_preview_covers_only_declared_files(self):
         content=(ROOT/'examples/packs.html').read_text(encoding='utf-8')
         data=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',content)[1])
         self.assertFalse(data['standalone'])
         expected={p.parent.name for p in PACKS.glob('*/pack.json')}
-        if (PACKS/'nature/ambience.json').is_file():
-            expected.add('nature')
+        expected.add('core')
+        expected.update(p.parent.name for p in PACKS.glob('*/ambience.json'))
         self.assertEqual(set(data['groups']),expected)
+        shown=set()
         for row in data['rows']:
+            folder=ROOT/'game-sfx-engineer/assets'/row['bank'] if 'bank' in row else PACKS/row['group']
             for f in row['files']:
-                self.assertTrue((PACKS/row['group']/f['file']).is_file())
+                self.assertTrue((folder/f['file']).is_file())
+                shown.add((folder/f['file']).relative_to(ROOT).as_posix())
                 self.assertIs(type(f['loop']),bool)
                 self.assertGreater(f['duration'],0)
+        if (ROOT/'catalog.csv').exists():
+            import csv
+            with (ROOT/'catalog.csv').open(encoding='utf-8-sig') as f:
+                self.assertEqual(shown,{r['path'] for r in csv.DictReader(f)})
 
 
 if __name__ == '__main__':

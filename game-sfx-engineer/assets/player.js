@@ -88,6 +88,7 @@
     function release(voice) {
       if (!voices.delete(voice)) return;
       voice.source.onended = null;
+      if (voice.tail) voice.tail.onended = null;
       for (const node of voice.nodes) node.disconnect();
     }
 
@@ -96,6 +97,7 @@
       if (time <= voice.start) {
         // A pending source must never make it to the bus, even on a later resume.
         voice.source.stop(ctx.currentTime);
+        if (voice.tail) voice.tail.stop(ctx.currentTime);
         release(voice);
         return;
       }
@@ -104,7 +106,43 @@
       voice.gain.cancelScheduledValues(time);
       voice.gain.setValueAtTime(voice.level, time);
       voice.gain.linearRampToValueAtTime(0, end);
-      voice.source.stop(end);
+      if (!voice.tail || end < voice.blendEnd) voice.source.stop(end);
+      if (voice.tail) voice.tail.stop(end);
+    }
+
+    // A held sound owns one voice. On release, the recorded ending takes over
+    // through the same pan, distance, level and scheduled voice cuts.
+    function finish(voice, when) {
+      if (!voices.has(voice) || voice.tail) return false;
+      const { source, start, body, nodes, rate } = voice;
+      const { tailStart, fade } = voice.event.config.sustain;
+      const time = Math.max(ctx.currentTime, number(when, ctx.currentTime));
+      if (time >= voice.end) return false;
+      if (time < start) {
+        stop(voice, time);
+        return true;
+      }
+      const blendEnd = time + fade / rate;
+      const tail = ctx.createBufferSource();
+      const mix = ctx.createGain();
+      tail.buffer = source.buffer;
+      tail.playbackRate.value = rate;
+      tail.connect(mix);
+      mix.connect(nodes[2]);
+      nodes.push(tail, mix);
+      body.gain.setValueAtTime(1, time);
+      body.gain.linearRampToValueAtTime(0, blendEnd);
+      mix.gain.setValueAtTime(0, time);
+      mix.gain.linearRampToValueAtTime(1, blendEnd);
+      source.onended = null;
+      tail.onended = () => release(voice);
+      Object.assign(voice, { tail, blendEnd });
+      tail.start(time, tailStart);
+      source.stop(Math.min(blendEnd, voice.end + FADE));
+      const natural = time + (tail.buffer.duration - tailStart) / rate;
+      if (voice.end < natural) tail.stop(voice.end + FADE);
+      voice.end = Math.min(voice.end, natural);
+      return true;
     }
 
     // Check the new interval at each existing start within it. Calls for different
@@ -139,10 +177,11 @@
       return cuts;
     }
 
-    function play(id, opts = {}) {
+    function trigger(id, opts = {}, held = false) {
       const event = events.get(id);
       if (disposed || ctx.state === "closed" || !event) return null;
       const { config, buffers, previous } = event;
+      if (held && (mode !== "sample" || !config.sustain || !config.clips?.length)) return null;
       const requested = number(opts.when, 0);
       const time = Math.max(ctx.currentTime, requested);
       if (time - event.last + 1e-9 < Math.max(0, number(config.cooldown, 0))) return null;
@@ -168,7 +207,7 @@
 
       // Synthesis may have advanced a live clock considerably on the first play.
       const start = Math.max(time, ctx.currentTime);
-      const end = start + buffer.duration / rate;
+      const end = held ? Infinity : start + buffer.duration / rate;
       const voice = { event, start, end, priority, level };
       const cuts = plan(voice);
       if (!cuts) return null;
@@ -176,6 +215,20 @@
       source.buffer = buffer;
       source.playbackRate.value = rate;
       const nodes = [source];
+      if (held) {
+        const { loopStart, loopEnd, tailStart, fade } = config.sustain;
+        if (![loopStart, loopEnd, tailStart, fade].every(Number.isFinite) ||
+            !(0 <= loopStart && loopStart < loopEnd && loopEnd <= tailStart &&
+              fade > 0 && tailStart + fade < buffer.duration)) {
+          throw new RangeError("Invalid sustain points for " + id);
+        }
+        source.loopStart = loopStart;
+        source.loopEnd = loopEnd;
+        source.loop = true;
+        voice.body = ctx.createGain();
+        voice.rate = rate;
+        nodes.push(voice.body);
+      }
       if (distance > 0) {
         const filter = ctx.createBiquadFilter();
         filter.type = "lowpass";
@@ -205,7 +258,9 @@
       for (const [victim, at] of cuts) stop(victim, at);
       event.previous = variant;
       event.last = start;
-      return { variant, stop: () => stop(voice, ctx.currentTime) };
+      const handle = { variant, stop: () => stop(voice, ctx.currentTime) };
+      if (held) handle.release = when => finish(voice, when);
+      return handle;
     }
 
     function stopAll() {
@@ -229,7 +284,8 @@
         if (!offline && ctx.state !== "running") await ctx.resume();
         return !disposed && (offline || ctx.state === "running");
       },
-      play,
+      play: (id, opts) => trigger(id, opts),
+      hold: (id, opts) => trigger(id, opts, true),
       stopAll,
       setVolume(v) {
         volume = Math.max(0, number(v, volume));
@@ -244,6 +300,7 @@
         disposed = true;
         for (const voice of voices) {
           voice.source.stop(ctx.currentTime);
+          if (voice.tail) voice.tail.stop(ctx.currentTime);
           release(voice);
         }
         events.clear();

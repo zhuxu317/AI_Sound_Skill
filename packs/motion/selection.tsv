@@ -9,20 +9,20 @@ motion_car_keys	车钥匙碰响	轿车	small	motion-nox	car keys key ignition �
 motion_car_belt	轿车安全带卡扣	轿车	click	motion-nox	car belt seat buckle 锁扣		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Seat_Belt_Mono_01.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Seat_Belt_Mono_02.wav
 motion_car_glovebox	手套箱开合	轿车	small	motion-nox	car glovebox storage 储物箱		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Glove_Box_Interior_Mono_01.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Glove_Box_Interior_Mono_02.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Glove_Box_Interior_Mono_03.wav
 motion_car_handbrake	拉动手刹	轿车	small	motion-nox	car handbrake brake 停车		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Hand_Brake_Mono_02.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Hand_Brake_Mono_03.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Hand_Brake_Mono_04.wav
-motion_car_brake_click	手刹短扣	轿车	click	motion-nox	car brake click ratchet 棘轮		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Hand_Brake_Mono_01.wav
-motion_car_window_down	电动车窗下降	轿车	motor	motion-nox	car window down electric open 玻璃		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Electric_Window_Opening_Mono.wav
-motion_car_window_up	电动车窗上升	轿车	motor	motion-nox	car window up electric close 玻璃		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Electric_Window_Closing_Mono.wav
-motion_car_trunk_button	按下尾箱开关	轿车	small	motion-nox	car trunk button latch 后备箱		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Trunk_Open_Button_Mono.wav
+motion_car_brake_click	手刹短扣	轿车	click	motion-nox|motion-bsb-3100	car brake click ratchet 棘轮 手刹 咔嗒	|0.28+0.57	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Hand_Brake_Mono_01.wav|3100.wav
+motion_car_window_down	电动车窗下降	轿车	motor	motion-nox|motion-bsb-1502|motion-bsb-3512	car window down electric open 玻璃 车窗 降窗 power lowering	|0.225+3.23|0.054+2.77@80	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Electric_Window_Opening_Mono.wav|1502.wav|3512.wav
+motion_car_window_up	电动车窗上升	轿车	motor	motion-nox|motion-bsb-1503|motion-bsb-3511	car window up electric close 玻璃 车窗 升窗 power rising	|0.221+4.18|0.054+2.8@180	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Electric_Window_Closing_Mono.wav|1503.wav|3511.wav
+motion_car_trunk_button	按下尾箱开关	轿车	small	motion-nox|motion-bsb-1525|motion-bsb-1512	car trunk button latch 后备箱 车尾箱 锁扣	|0.084+0.57|0.008+0.311	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Trunk_Open_Button_Mono.wav|1525.wav|1512.wav
 motion_car_trunk_open	掀起轿车尾箱	轿车	door	motion-nox	car trunk open boot 后备箱		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Trunk_Open_Mono.wav
 motion_car_trunk_close	合上轿车尾箱	轿车	door	motion-nox	car trunk close boot 后备箱		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Trunk_Close_Mono.wav
 motion_car_trunk_slam	尾箱落锁撞击	轿车	door	motion-nox	car trunk slam impact 后备箱		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Trunk_Close_Impact_Mono.wav
-motion_car_wiper_out	雨刷 · 车外	轿车	motor	motion-nox	car wiper out windshield 刮水		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Exterior_Solo_Mono.wav
-motion_car_wiper_in	雨刷 · 车内	轿车	motor	motion-nox	car wiper in windshield 刮水		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Interior_Solo_Mono.wav
-motion_car_horn_out	喇叭 · 车外	轿车	alarm	motion-nox	car horn out honk exterior 鸣笛		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Horn_Exterior_Mono.wav
+motion_car_wiper_out	雨刷 · 车外	轿车	motor	motion-nox	car wiper out windshield 刮水 车外 雨刮 往返 sweep	|0.552+1.675@70	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Exterior_Solo_Mono.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Exterior_Loop_Mono.wav
+motion_car_wiper_in	雨刷 · 车内	轿车	motor	motion-nox|motion-nox|motion-bsb-3111	car wiper in windshield 刮水 车内 雨刮 往返 sweep	|1.59+1.53@65|3.02+1.59@90	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Interior_Solo_Mono.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Interior_Loop_Mono.wav|3111.wav
+motion_car_horn_out	喇叭 · 车外	轿车	alarm	motion-nox|motion-horn	car horn out honk exterior 鸣笛 车外 喇叭	|0.37+1.2	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Horn_Exterior_Mono.wav|Car_Horn.wav
 motion_car_horn_in	喇叭 · 车内	轿车	alarm	motion-nox	car horn in honk interior 鸣笛		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Horn_Interior_Mono.wav
-motion_car_warning	车内警示提示	轿车	alarm	motion-nox	car warning signal 警告		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Warning_Interior_Loop_Mono_02.wav
-motion_car_start	汽车点火启动	轿车	motor	motion-nox	car start engine ignition 引擎		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Start_Engine_Exterior_Mono.wav
-motion_car_stop	发动机熄火	轿车	motor	motion-nox	car stop engine off 引擎		Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Stop_Engine_Exterior_Mono.wav
+motion_car_warning	车内警示提示	轿车	alarm	motion-nox	car warning signal 警告 车内 警示音 仪表	|0.056+2.87	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Warning_Interior_Loop_Mono_02.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Warning_Interior_Loop_Mono_01.wav
+motion_car_start	汽车点火启动	轿车	motor	motion-nox|motion-bsb-0896	car start engine ignition 引擎 启动 点火	|0.016+3.08@175	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Start_Engine_Exterior_Mono.wav|0896.wav
+motion_car_stop	发动机熄火	轿车	motor	motion-nox|motion-bsb-0967	car stop engine off 引擎 熄火	|46.22+3.06	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Stop_Engine_Exterior_Mono.wav|0967.wav
 motion_car_idle_out	怠速 · 车外	轿车	bed	motion-nox	car idle out motor 引擎 发动机	0.6+3	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Engine_Idle_Exterior_Loop_Mono_01.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Engine_Idle_Exterior_Loop_Mono_02.wav
 motion_car_idle_in	怠速 · 车内	轿车	bed	motion-nox	car idle in motor 引擎 发动机	0.6+3	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Engine_Idle_Interior_Loop_Mono_01.wav|Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Engine_Idle_Interior_Loop_Mono_02.wav
 motion_car_engine_1000	车头引擎 · 1000 转	轿车	bed	motion-nox	car engine 1000 rpm 发动机	0.5+3	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Engine_1000_RPM_Front_Exterior_Loop_Mono.wav
@@ -51,7 +51,7 @@ motion_truck_drive_out	行驶 · 货车外	货车	bed	motion-nox	truck drive out
 motion_truck_dirt	货车驶过土路	货车	bed	motion-nox	truck dirt drive ground rolling 轮胎	0.6+3	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Truck/Vehicle_Truck_Drive_Dirty_Ground_Exterior_Loop_Stereo.wav
 motion_truck_grass	货车驶过草地	货车	bed	motion-nox	truck grass drive rolling 轮胎	0.6+3	Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Truck/Vehicle_Truck_Drive_Grass_Exterior_Loop_Stereo.wav
 motion_latch_close	门闩扣合	门与锁	door	motion-owl	latch close bolt lock 关门 锁舌		Keys, Locks, Door/Key_Lock_Door_03.wav|Keys, Locks, Door/Key_Lock_Door_04.wav|Keys, Locks, Door/Key_Lock_Door_23.wav
-motion_hinge_chirp	铰链短吱声	门与锁	small	motion-owl	hinge chirp squeak 门轴		Keys, Locks, Door/Key_Lock_Door_02.wav
+motion_hinge_chirp	铰链短吱声	门与锁	small	motion-owl|motion-doors|motion-doors	hinge chirp squeak 门轴	||0.32+0.5	Keys, Locks, Door/Key_Lock_Door_02.wav|qubodup-DoorSet/flac/qubodup-DoorOpen04.flac|qubodup-DoorSet/flac/qubodup-DoorOpen03.flac
 motion_keyring	钥匙串摇动	门与锁	small	motion-owl	keyring keys jingle 金属		Keys, Locks, Door/Key_Lock_Door_05.wav|Keys, Locks, Door/Key_Lock_Door_07.wav|Keys, Locks, Door/Key_Lock_Door_12.wav|Keys, Locks, Door/Key_Lock_Door_17.wav
 motion_key_pick	拿起钥匙串	门与锁	small	motion-owl	key pick keys jingle 拾取		Keys, Locks, Door/Key_Lock_Door_06.wav|Keys, Locks, Door/Key_Lock_Door_11.wav|Keys, Locks, Door/Key_Lock_Door_13.wav|Keys, Locks, Door/Key_Lock_Door_18.wav
 motion_key_sort	翻找钥匙	门与锁	soft	motion-owl	key sort keys rummage 钥匙圈		Keys, Locks, Door/Key_Lock_Door_19.wav|Keys, Locks, Door/Key_Lock_Door_20.wav|Keys, Locks, Door/Key_Lock_Door_21.wav
@@ -61,8 +61,9 @@ motion_key_drop	钥匙落在硬面	门与锁	small	motion-owl	key drop keys impa
 motion_key_click	锁钥短碰	门与锁	click	motion-owl	key click metal snap 钥匙		Keys, Locks, Door/Key_Lock_Door_29.wav|Keys, Locks, Door/Key_Lock_Door_30.wav|Keys, Locks, Door/Key_Lock_Door_39.wav|Keys, Locks, Door/Key_Lock_Door_40.wav
 motion_bolt_slide	门栓滑动	门与锁	small	motion-owl	bolt slide slide latch 门锁		Keys, Locks, Door/Key_Lock_Door_32.wav|Keys, Locks, Door/Key_Lock_Door_34.wav|Keys, Locks, Door/Key_Lock_Door_41.wav
 motion_lock_twist	扭转锁芯	门与锁	small	motion-owl	lock twist door lock 开锁		Keys, Locks, Door/Key_Lock_Door_42.wav|Keys, Locks, Door/Key_Lock_Door_45.wav
-motion_door_latch	门把与锁舌联动	门与锁	door	motion-owl	door latch door handle 把手		Keys, Locks, Door/Key_Lock_Door_47.wav
-motion_door_slam	室内门合拢	门与锁	door	motion-owl	door slam shut 关门		Keys, Locks, Door/Key_Lock_Door_48.wav
+motion_door_latch	门把与锁舌联动	门与锁	door	motion-owl	door latch door handle 把手	|0.755+1.6|1.8+0.84	Keys, Locks, Door/Key_Lock_Door_47.wav|Keys, Locks, Door/Key_Lock_Door_01.wav|Keys, Locks, Door/Key_Lock_Door_49.wav
+motion_door_slam	室内门合拢	门与锁	door	motion-owl|motion-doors|motion-doors	door slam shut 关门		Keys, Locks, Door/Key_Lock_Door_48.wav|qubodup-DoorSet/flac/qubodup-DoorClose06.flac|qubodup-DoorSet/flac/qubodup-DoorClose04.flac
+motion_glass_knock	连敲玻璃门	门与锁	small	motion-bsb-0319|motion-bsb-0320	glass door knock five taps 敲门 敲击 玻璃门 连敲 五下		0319.wav|0320.wav
 motion_pot_tap	厨具轻撞	厨房	small	motion-owl	pot tap kitchen utensil 器皿		Kitchen/Kitchen_01.wav|Kitchen/Kitchen_02.wav|Kitchen/Kitchen_03.wav
 motion_pan_lid	锅盖合碰	厨房	small	motion-owl	pan lid kitchen metal 金属		Kitchen/Kitchen_04.wav|Kitchen/Kitchen_05.wav|Kitchen/Kitchen_06.wav
 motion_jar_twist	罐口旋动	厨房	small	motion-owl	jar twist kitchen lid 瓶盖		Kitchen/Kitchen_08.wav|Kitchen/Kitchen_09.wav|Kitchen/Kitchen_11.wav
@@ -71,45 +72,75 @@ motion_kitchen_catch	厨房短扣	厨房	click	motion-owl	kitchen catch latch �
 motion_kitchen_slide	厨房滑门移动	厨房	door	motion-owl	kitchen slide kitchen slide 滑动		Kitchen/Kitchen_16.wav
 motion_cabinet	柜门卡合	厨房	door	motion-owl	cabinet kitchen shut 厨房		Kitchen/Kitchen_17.wav|Kitchen/Kitchen_18.wav
 motion_spring_release	厨房弹簧回弹	厨房	small	motion-owl	spring release toaster pop 烤面包机		Kitchen/Kitchen_20.wav|Kitchen/Kitchen_21.wav
-motion_tray_slide	厨房托盘推拉	厨房	door	motion-owl	tray slide drawer kitchen 抽屉		Kitchen/Kitchen_24.wav
+motion_tray_slide	厨房托盘推拉	厨房	door	motion-owl	tray slide drawer kitchen 抽屉	|0.10+1.19	Kitchen/Kitchen_24.wav|Kitchen/Kitchen_23.wav
+motion_plate_set	餐盘落桌	厨房	small	motion-bsb-1189|motion-bsb-1190	plate place dish wood table set down 餐具 餐盘 盘子 放下 木桌 落桌	3.8+1.2|9.35+1.1	1189.wav|1190.wav
+motion_plate_stack	拿起一叠餐盘	厨房	small	motion-bsb-1183|motion-bsb-1186|motion-bsb-1184|motion-bsb-1185	plates dish pickup stack clatter 餐具 餐盘 盘子 拿取 叠盘 碰响	8.51+1.29|9.11+1.3|4.54+0.79|2.70+0.94	1183.wav|1186.wav|1184.wav|1185.wav
+motion_cutlery_scrape	餐具刮过盘面	厨房	small	motion-bsb-1193|motion-bsb-1196	cutlery scrape plate fork spoon tableware 餐具 餐盘 盘子 摩擦 刮擦 勺子 餐叉	6.94+0.97|7.11+0.98	1193.wav|1196.wav
+motion_plate_sweep	清扫碎盘	厨房	small	motion-bsb-1641|motion-bsb-1642	plate broken pieces brush sweep shards 破盘 碎片 刷子 打扫 清理 地面	5.37+1.03|0.02+0.91	1641.wav|1642.wav
+motion_ice_glass	冰块落入玻璃杯	厨房	small	motion-bsb-2123|motion-bsb-2124|motion-bsb-2125|motion-bsb-2128	ice cubes glass drink drop 冰块 玻璃杯 饮料 加冰 碰响		2123.wav|2124.wav|2125.wav|2128.wav
+motion_mug_pour	向马克杯倒水	厨房	soft	motion-bsb-3312|motion-bsb-3313|motion-bsb-3314	mug pour water fill hot cold cup 加水 倒水 注水 热水 冷水 马克杯 水流		3312.wav|3313.wav|3314.wav
 motion_snip	剪刀单剪	桌面	click	motion-owl	snip scissors cut 文具		Paper & Stationery/Stationery_03.wav|Paper & Stationery/Stationery_04.wav
-motion_snipping	剪刀连剪	桌面	small	motion-owl	snipping scissors cut 文具		Paper & Stationery/Stationery_02.wav
+motion_snipping	剪刀连剪	桌面	small	motion-owl|motion-bsb-0008	snipping scissors cut 文具 剪刀 剪切 连剪	|5.85+3.18@95	Paper & Stationery/Stationery_02.wav|0008.wav
 motion_tape_pull	撕开胶带	桌面	soft	motion-owl	tape pull rip tape 文具		Paper & Stationery/Stationery_05.wav|Paper & Stationery/Stationery_06.wav|Paper & Stationery/Stationery_07.wav|Paper & Stationery/Stationery_08.wav
 motion_paper_scrape	纸面划擦	桌面	soft	motion-owl	paper scrape rub paper 文具		Paper & Stationery/Stationery_10.wav|Paper & Stationery/Stationery_11.wav|Paper & Stationery/Stationery_12.wav
-motion_paper_stack	整理一叠纸	桌面	soft	motion-owl	paper stack paper shift 整理		Paper & Stationery/Stationery_13.wav
+motion_paper_stack	整理一叠纸	桌面	soft	motion-owl|motion-bsb-1251	paper stack shift 整理 sheets pages 手册 报纸 翻动 纸叠	|10.74+2.22	Paper & Stationery/Stationery_13.wav|1251.wav
 motion_paper_slap	纸张拍落	桌面	soft	motion-owl	paper slap paper desk 文具		Paper & Stationery/Stationery_14.wav|Paper & Stationery/Stationery_15.wav|Paper & Stationery/Stationery_16.wav|Paper & Stationery/Stationery_17.wav|Paper & Stationery/Stationery_18.wav
 motion_clip_press	文具按扣	桌面	click	motion-owl	clip press stapler press 订书机		Paper & Stationery/Stationery_01.wav|Paper & Stationery/Stationery_19.wav|Paper & Stationery/Stationery_20.wav|Paper & Stationery/Stationery_22.wav
 motion_cap_snap	小盖扣响	桌面	click	motion-owl	cap snap click 文具		Paper & Stationery/Stationery_24.wav|Paper & Stationery/Stationery_25.wav
 motion_paper_crush	纸张轻揉	桌面	soft	motion-owl	paper crush crumple 文具		Paper & Stationery/Stationery_29.wav|Paper & Stationery/Stationery_30.wav|Paper & Stationery/Stationery_32.wav
 motion_paper_tear	撕纸短音	桌面	soft	motion-owl	paper tear rip 文具		Paper & Stationery/Stationery_37.wav|Paper & Stationery/Stationery_38.wav|Paper & Stationery/Stationery_39.wav|Paper & Stationery/Stationery_42.wav
-motion_ratchet	桌面小棘响	桌面	small	motion-owl	ratchet spring tick 棘轮		Paper & Stationery/Stationery_34.wav
-motion_button_run	连续短按	桌面	click	motion-owl	button run rapid click 文具		Paper & Stationery/Stationery_40.wav
+motion_ratchet	桌面小棘响	桌面	small	motion-owl|motion-bsb-0794	ratchet spring tick 棘轮	|2.18+0.61	Paper & Stationery/Stationery_34.wav|0794.wav
+motion_button_run	连续短按	桌面	click	motion-owl|motion-bsb-0029	button run rapid click 文具 点击 鼠标 双击 开关	|0.076+0.695	Paper & Stationery/Stationery_40.wav|0029.wav
 motion_shutter	相机快门	桌面	small	motion-owl	shutter camera click 拍照		Camera/Camera_01.wav|Camera/Camera_02.wav
-motion_spinner	指尖陀螺旋转	桌面	motor	motion-owl	spinner fidget bearing 轴承	0.0+3.8	Misc/Fidget_Spinner1.wav
-motion_pump	喷头按压	生活	small	motion-owl	pump spray 喷雾		Misc/Nasal_Spray.wav
+motion_spinner	指尖陀螺旋转	桌面	motor	motion-owl	spinner fidget bearing 轴承	0.0+3.8	Misc/Fidget_Spinner1.wav|Misc/Fidget_Spinner2.wav
+motion_pump	喷头按压	生活	small	motion-owl|motion-owl-fx	pump spray 喷雾	|0.58+0.61	Misc/Nasal_Spray.wav|Water/spray-bottle.wav
+motion_pencil_sketch	铅笔连续书写	桌面	soft	motion-owl-fx	writing pencil sketch scratch paper 画画 素描 写字 笔尖 纸张	2.89+3.12|11.69+2.58	Paper/pencil-scratch-1.wav|Paper/pencil-scratch-2.wav
+motion_sketchbook	翻动素描本	桌面	soft	motion-owl-fx	sketchbook page flip turn drawing 画册 本子 翻页 纸张	3.84+1.74|5.87+1.54	Paper/paper-sketchbook-page-flips-1.wav|Paper/paper-sketchbook-page-flips-2.wav
+motion_paper_crumple_long	持续揉纸	桌面	soft	motion-owl-fx	crumple paper rustle wad 草稿纸 纸张 揉成团		Paper/crumples1.wav|Paper/crumples2.wav
+motion_page_turn	单页翻动	桌面	soft	motion-owl-fx	paper page turn sheet office 纸张 翻页 读书		Paper/pageturn1.wav|Paper/pageturn2.wav
+motion_pen_click	圆珠笔按扣	桌面	click	motion-bsb-0613|motion-bsb-0810	pen click ballpoint retractable 按动 笔尖 圆珠笔 按扣 文具	0.053+0.55|0.664+0.56	0613.wav|0810.wav
 motion_plastic_crack	塑料脆响	生活	small	motion-owl	plastic crack plastic snap 包装		Plastic/Plastic_01.wav|Plastic/Plastic_08.wav|Plastic/Plastic_07.wav|Plastic/Plastic_11.wav
 motion_wrap_rustle	塑料包装揉动	生活	soft	motion-owl	wrap rustle plastic crinkle 塑料袋		Plastic/Plastic_03.wav|Plastic/Plastic_06.wav|Plastic/Plastic_12.wav
 motion_bag_flap	抖开塑料袋	生活	soft	motion-owl	bag flap plastic bag 包装		Plastic/Plastic_17.wav|Plastic/Plastic_18.wav|Plastic/Plastic_19.wav
 motion_velcro	魔术贴撕开	生活	small	motion-owl	velcro hook loop rip 粘扣带		Velcro/Velcro_01.wav|Velcro/Velcro_02.wav|Velcro/Velcro_03.wav
+motion_light_switch	照明开关	生活	click	motion-bsb-0026|motion-bsb-0540	switch light lamp toggle 开灯 关灯 拨动 电灯 墙面	0.075+0.83|0.054+0.89	0026.wav|0540.wav
+motion_metal_drawer	推回金属抽屉	生活	door	motion-bsb-0792|motion-bsb-0793	metal drawer slide close cupboard 推拉 合上 柜子 抽屉 滑轨	2.045+1.55|1.107+1.24	0792.wav|0793.wav
+motion_bottle_crush	压扁塑料瓶	生活	soft	motion-bsb-0775|motion-bsb-0777	plastic bottle crush squeeze crumple 塑料瓶 捏扁 挤压 瓶身	0+2.90@55|0+2.02@55	0775.wav|0777.wav
+motion_fine_chain	细链连续晃动	生活	small	motion-bsb-0355|motion-bsb-0357|motion-bsb-0615	small fine chain metal jingle rattle 细链 金属 链条 连响 摇晃	||3.975+1.62	0355.wav|0357.wav|0615.wav
 motion_lever	机械拨杆	机械	small	motion-mechanical	lever mechanism 金属		mechanical2.wav
-motion_clank	金属闩响	机械	small	motion-mechanical	clank metal clunk 撞击		clank1.wav
+motion_clank	金属闩响	机械	small	motion-mechanical|motion-bsb-1539|motion-bsb-1540	clank metal clunk 撞击 门闩 门锁 lock	|2.124+0.93|0.61+0.62	clank1.wav|1539.wav|1540.wav
 motion_light_clunk	机关轻扣	机械	small	motion-mechanical	light clunk click 卡扣		lightclunk1.wav|lightclunk2.wav
-motion_rattle	机构抖动	机械	small	motion-mechanical	rattle ratchet 摇动		rattle1.wav
+motion_rattle	机构抖动	机械	small	motion-mechanical|motion-vhs	rattle ratchet 摇动 录像机 VHS 机械 抖动	|3.076+0.72	rattle1.wav|VHS_SFX.flac
 motion_squeaky_click	带吱声的按钮	机械	click	motion-mechanical	squeaky click switch squeak 开关		squeakyclick1.wav|squeakyclick2.wav
-motion_typewriter	打字机键	机械	click	motion-mechanical	typewriter type keyboard 机械键		typewriter.wav
+motion_typewriter	打字机键	机械	click	motion-mechanical|motion-bsb-2836|motion-bsb-2839	typewriter type keyboard 机械键 打字机 按键 文字	|1.05+0.325|1.91+0.289	typewriter.wav|2836.wav|2839.wav
 motion_can_opener	电动开罐器	家电	bed	motion-appliance	can opener motor 厨房	1.0+2.6	electriccanopener01.wav
-motion_vacuum	吸尘器运转	家电	bed	motion-appliance	vacuum cleaner 清洁	65.2+3.2	vacuumcleaner01.wav
-motion_tap_water	水槽流水	家电	bed	motion-appliance	water tap sink 厨房 水龙头	17.0+3.0	kitchensink01.wav
-motion_microwave	微波炉启动	家电	motor	motion-appliance	kitchen microwave start oven 厨房 提示音	0+3.65	microwave01.wav
+motion_vacuum	吸尘器运转	家电	bed	motion-appliance|motion-bsb-0721	vacuum cleaner 清洁 吸尘器	65.2+3.2|15.8+3.2	vacuumcleaner01.wav|0721.wav
+motion_tap_water	水槽流水	家电	bed	motion-appliance|motion-owl-fx|motion-owl-fx	water tap sink 厨房 水龙头	17.0+3.0|2.0+3.0|1.65+3.0	kitchensink01.wav|Water/tap-water-1.wav|Water/tap-water-2.wav
+motion_microwave	微波炉启动	家电	motor	motion-appliance|motion-bsb-1630	kitchen microwave start oven 厨房 提示音 微波炉 风扇	0+3.65|7.33+3.77@180	microwave01.wav|1630.wav
 motion_drill_pulse	电钻短按	工具	motor	motion-garage	drill pulse electric tool 钻头		workshop/workshop - drill short 1.wav|workshop/workshop - drill short 2.wav
 motion_drill_spin	电钻转动与停机	工具	motor	motion-garage	drill spin electric tool 钻头		workshop/workshop - drill1.wav|workshop/workshop - drill3.wav
-motion_drill_long	电钻长按	工具	motor	motion-garage	drill long electric tool 钻头		workshop/workshop - drill long.wav
-motion_ratchet_wrench	棘轮扳手	工具	small	motion-garage	ratchet wrench socket 工具	0.95+1.0	workshop/workshop - ratchet2.wav
-motion_tools_fall	工具碰落	工具	small	motion-garage	tools fall metal clatter 金属		workshop/workshop - tool clatter.wav
+motion_drill_long	电钻长按	工具	motor	motion-garage	drill long electric tool 钻头	|0+3.115	workshop/workshop - drill long.wav|workshop/workshop - drill5.wav
+motion_ratchet_wrench	棘轮扳手	工具	small	motion-garage	ratchet wrench socket 工具	0.95+1.0|0.94+1.16	workshop/workshop - ratchet2.wav|workshop/workshop - ratchet1.wav
+motion_tools_fall	工具碰落	工具	small	motion-garage|motion-bsb-1108	tools fall metal clatter 金属 工具落地 锤子 撞地 drop		workshop/workshop - tool clatter.wav|1108.wav
 motion_toolbox	翻找工具	工具	small	motion-garage	toolbox rummage 工具箱	6.25+2.45	workshop/workshop - tool rummaging.wav
 motion_nail_box	翻找钉子	工具	small	motion-garage	nail box rummage nails 五金	0.0+2.1	workshop/workshop - rummaging through nails.wav
 motion_metal_scrape	金属拖刮	工具	motor	motion-garage	metal scrape drag scrape 刮擦		workshop/workshop - scrape1.wav|workshop/workshop - scrape3.wav|workshop/workshop - scrape5.wav
 motion_tool_clink	工具叮当轻碰	工具	small	motion-garage	tool clink metal clink 金属		workshop/workshop - clink1.wav|workshop/workshop - clink2.wav|workshop/workshop - clink3.wav
 motion_tool_jingle	五金件摇响	工具	small	motion-garage	tool jingle metal jingle 金属		workshop/workshop - jingle2.wav|workshop/workshop - jingle4.wav|workshop/workshop - jingle5.wav
 motion_hammer_metal	连续锤击金属	工具	door	motion-garage	hammer metal hammer workbench 敲打		workshop/workshop - metal hammering 2.wav|workshop/workshop - metal hammering 3.wav
-motion_hammer_low	沉闷锤击	工具	door	motion-garage	hammer low hammer workbench 敲打	0+1.98	workshop/workshop - low hammering.wav
+motion_hammer_low	沉闷锤击	工具	door	motion-garage	hammer low hammer workbench 敲打	0+1.98	workshop/workshop - low hammering.wav|workshop/workshop - lower hammering.wav
+motion_zipper	短拉链滑动	衣物布料	soft	motion-bsb-3325|motion-bsb-3326|motion-bsb-3327	zip zipper clothes fabric short 衣服 衣物 拉链 短促 滑动		3325.wav|3326.wav|3327.wav
+motion_button_zip	裤扣与拉链	衣物布料	soft	motion-bsb-3328|motion-bsb-3330	button zip zipper clothes fabric pants 衣服 纽扣 裤扣 裤子 拉链 摩擦		3328.wav|3330.wav
+motion_blanket	翻动毯子	衣物布料	soft	motion-owl-fx	blanket bed fabric cloth rustle bedding 毛毯 毯子 翻动 布料 床铺		Cloth, Rustle/320141__owlstorm__blanket-movement-3.wav|Cloth, Rustle/320142__owlstorm__blanket-movement-4.wav|Cloth, Rustle/320144__owlstorm__blanket-movement-6.wav
+motion_pingpong_hit	乒乓球落地单响	乒乓球	click	motion-bsb-2236|motion-bsb-2237	ping pong table tennis tile bounce single sport 地砖 瓷砖 首次触地 一声 单次 弹跳 运动	0+0.31	2236.wav|2237.wav
+motion_pingpong_bounce	乒乓球落地连弹	乒乓球	small	motion-bsb-2238|motion-bsb-2239	ping pong table tennis tile bounce sequence sport 地砖 瓷砖 连续 反弹 弹跳 运动		2238.wav|2239.wav
+motion_marble_glass	玻璃球落地连弹	弹珠	small	motion-bsb-2240|motion-bsb-2241	glass ball marble tile bounce sequence 玻璃 弹珠 玻璃珠 地砖 瓷砖 连续 反弹 弹跳		2240.wav|2241.wav
+motion_marble_metal	金属球落地连弹	弹珠	small	motion-bsb-2242|motion-bsb-2243	metal ball marble tile bounce sequence 金属 弹珠 金属珠 地砖 瓷砖 连续 反弹 弹跳		2242.wav|2243.wav
+motion_tennis_rebound	网球落地连弹	网球	small	motion-bsb-0584	tennis ball bounce ground sequence sport 连续 反弹 弹跳 运动	20.43+2.9@130	0584.wav
+motion_soccer_kick	脚踢足球	足球	small	motion-bsb-1044	soccer football kick foot sport 踢球 射门 传球 运动	7.8+0.85	1044.wav
+motion_badminton_hit	球拍击打羽毛球	羽毛球	small	motion-bsb-0537	badminton racket shuttlecock hit sport 挥拍 击球 单击 运动	0+0.93	0537.wav
+motion_court_squeak	室内球鞋摩擦	室内球场	soft	motion-bsb-0938	court shoes squeak shuffle basketball handball sport 球鞋 鞋底 急停 脚步 篮球 手球 运动	6.13+1.22@55	0938.wav
+motion_skate_roll	滑板场滚轮与落地	滑板场	bed	motion-bsb-3543|motion-bsb-3544	skate park skatepark wheels roll landing ambience sport 滑板 滑行 轮子 轮声 滚动 环境 运动	9.20+2.64@220|31.25+3.67@255	3543.wav|3544.wav
+motion_dumbbell_pick	抓起哑铃	健身	small	motion-bsb-3292|motion-bsb-3293|motion-bsb-3294	gym dumbbell 10kg grab pickup metal sport 抓握 拿起 提起 举重 金属 运动		3292.wav|3293.wav|3294.wav
+motion_dumbbell_set	哑铃放回木地板	健身	small	motion-bsb-3295|motion-bsb-3296|motion-bsb-3297	gym dumbbell 10kg place down wood floor metal sport 放下 落地 举重 金属 木地板 运动		3295.wav|3296.wav|3297.wav
+motion_dumbbell_reps	哑铃连续训练	健身	motor	motion-bsb-3290|motion-bsb-3291	gym dumbbell 10kg workout sequence reps metal sport 连续 训练 举重 金属 运动		3290.wav|3291.wav

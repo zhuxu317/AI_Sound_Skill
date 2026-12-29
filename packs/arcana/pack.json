@@ -396,7 +396,11 @@
       "pitch": 0,
       "voices": 3,
       "cooldown": 0.075,
-      "priority": 3
+      "priority": 3,
+      "take_sources": [
+        "arcana-runic-01",
+        "arcana-runic-03"
+      ]
     },
     "arcana_unbind": {
       "label": "咒缚解除",
@@ -425,7 +429,11 @@
       "pitch": 0,
       "voices": 3,
       "cooldown": 0.075,
-      "priority": 3
+      "priority": 3,
+      "take_sources": [
+        "arcana-runic-02",
+        "arcana-runic-04"
+      ]
     },
     "arcana_crystal": {
       "label": "水晶共鸣",
@@ -457,7 +465,12 @@
       "pitch": 0,
       "voices": 3,
       "cooldown": 0.075,
-      "priority": 3
+      "priority": 3,
+      "take_sources": [
+        "arcana-runic-05",
+        "arcana-runic-06",
+        "arcana-runic-07"
+      ]
     },
     "arcana_mend": {
       "label": "瞬发治疗",
@@ -579,7 +592,11 @@
       "pitch": 0,
       "voices": 1,
       "cooldown": 0.45,
-      "priority": 3
+      "priority": 3,
+      "take_sources": [
+        "arcana-harp",
+        "arcana-drum"
+      ]
     },
     "arcana_torrent": {
       "label": "暗流咒",
@@ -613,7 +630,12 @@
       "pitch": 0.008,
       "voices": 3,
       "cooldown": 0.075,
-      "priority": 3
+      "priority": 3,
+      "take_sources": [
+        "arcana-dark",
+        "arcana-dark",
+        "arcana-rpg"
+      ]
     },
     "arcana_dust": {
       "label": "扬尘咒",
@@ -643,7 +665,11 @@
       "pitch": 0.008,
       "voices": 3,
       "cooldown": 0.075,
-      "priority": 3
+      "priority": 3,
+      "take_sources": [
+        "arcana-sand",
+        "arcana-rpg"
+      ]
     },
     "arcana_brew": {
       "label": "炼金气泡",
@@ -1087,7 +1113,11 @@
       "pitch": 0,
       "voices": 1,
       "cooldown": 0.45,
-      "priority": 3
+      "priority": 3,
+      "take_sources": [
+        "arcana-ghost",
+        "arcana-shrill"
+      ]
     },
     "arcana_glimpse": {
       "label": "异象乍现",
@@ -1119,7 +1149,11 @@
       "pitch": 0,
       "voices": 1,
       "cooldown": 0.45,
-      "priority": 4
+      "priority": 4,
+      "take_sources": [
+        "arcana-stings-02",
+        "arcana-stings-01"
+      ]
     },
     "arcana_omen": {
       "label": "不祥预兆",
@@ -1359,7 +1393,11 @@
       "pitch": 0,
       "voices": 1,
       "cooldown": 0.45,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "arcana-station",
+        "arcana-liquid"
+      ]
     },
     "arcana_drive": {
       "label": "引擎脉动",
@@ -1418,7 +1456,11 @@
       "pitch": 0.009,
       "voices": 4,
       "cooldown": 0.056,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "arcana-station",
+        "arcana-machine"
+      ]
     },
     "arcana_slip": {
       "label": "穿越裂隙",
@@ -1541,7 +1583,12 @@
       "pitch": 0.009,
       "voices": 4,
       "cooldown": 0.056,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "arcana-station",
+        "arcana-station",
+        "arcana-machine"
+      ]
     },
     "arcana_signal": {
       "label": "机械语音",
@@ -2178,7 +2225,12 @@
       "pitch": 0,
       "voices": 2,
       "cooldown": 0.054,
-      "priority": 4
+      "priority": 4,
+      "take_sources": [
+        "arcana-notices",
+        "arcana-machine",
+        "arcana-machine"
+      ]
     },
     "arcana_focus": {
       "label": "光标定位",

@@ -1,4 +1,4 @@
-# 从 CC0 自摄视频中取得的两段现场声
+# 从 CC0 自摄视频中取得的三段现场声
 
 ## Mission Creek 鸥鸣与拍岸声
 
@@ -40,6 +40,12 @@ ffmpeg -v error \
 [试听 4 秒 WAV](darke-lake-wind.wav) · [处理参数和 SHA-256](darke-lake-wind.json) · [原始文件页](https://commons.wikimedia.org/w/index.php?title=File:Overlooking_Driftwood_on_a_Late_Winter_Evening_at_Darke_Lake,_in_BC_Canada.webm&oldid=748272452)
 
 作者 Extemporalist 标注自制和 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，并明确说明背景为风吹树林。选用第 20 至 24 秒，70 Hz 高通后增加 26 dB，首尾淡入淡出，保留立体声。成品为 48 kHz、16 位 PCM，约 −22.8 LUFS。原音轨为有损 Opus，较大的增益也会放大底噪。这是短试听片段，未处理成无缝循环。
+
+## 澳大利亚 Albany 鸟鸣
+
+[试听 16 秒 WAV](albany_birdsong.wav) · [处理参数和 SHA-256](albany_birdsong.json) · [作者的作品页](https://commons.wikimedia.org/w/index.php?title=File:Birdsong_at_the_Australian_Wildlife_Park%2C_Albany.webm&oldid=1297597562)
+
+Aliceinthealice 标明自制与 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。原片说明明确记录鸟鸣。取 [原始 WebM](https://upload.wikimedia.org/wikipedia/commons/f/fe/Birdsong_at_the_Australian_Wildlife_Park%2C_Albany.webm) 的 1.5–17.5 秒，跳过起始处一次语音检测响应。原声为 48 kHz 立体声 Opus。二阶 95 Hz 高通，开头 40 毫秒淡入，结尾 100 毫秒淡出，增加 16.2 dB 增益。已核对画面、声音类别、声道和峰值，尚待人工复听。
 
 ## 共用取声脚本
 

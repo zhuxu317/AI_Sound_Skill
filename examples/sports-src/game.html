@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>五项挑战 · AI Sound Skill</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d151b;color:#f6f7ed;font:15px/1.5 system-ui,"PingFang SC",sans-serif;--lime:#dcfc71;--grey:#a8bac1;color-scheme:dark}main{width:min(94%,1030px);margin:0 auto;padding:22px 0 42px}header,.row,nav{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}header{margin:0 0 16px}h1,h2,p{margin:0}h1{font-size:28px;letter-spacing:-.7px}h2{font-size:18px}header span{font:bold 12px monospace;letter-spacing:2px;color:var(--lime)}button,summary{cursor:pointer;font:inherit;font-weight:600}button{border:1px solid #354047;background:#19242b;color:inherit;padding:9px 14px;border-radius:10px}button:hover{border-color:var(--lime)}button[aria-pressed=true],#fire{background:var(--lime);color:#152021;border-color:transparent}#a[aria-pressed=true]{background:#ffce90}button:disabled{opacity:.45;cursor:default}
+nav{display:grid;grid-template-columns:repeat(5,1fr);margin:0 0 12px}nav button{padding:9px 0}nav i{font:11px monospace;opacity:.66;margin-right:7px}canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:pointer;touch-action:manipulation;border-radius:15px}
+#status{font-size:14px;color:var(--grey);min-width:12ch}#commands{margin-top:14px}#fire{min-width:124px}label{display:flex;gap:10px;align-items:center}input{accent-color:var(--lime);width:106px}
+aside{border-top:1px solid #314047;margin-top:20px;padding-top:20px}#pads{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}#pads button{font-size:14px}details,p{color:var(--grey);font-size:14px}summary{margin:12px 0}a{color:var(--lime)}.embed main{width:100%;padding:0}.embed header,.embed aside,.embed nav,.embed #commands{display:none}.embed canvas{border-radius:0}
+@media(max-width:680px){main{padding-top:12px}h1{font-size:23px}nav{gap:4px}nav i{display:none}nav button,button{font-size:14px;padding:9px}header span{font-size:10px}#status{order:4;width:100%}#fire{min-width:90px}input{width:74px}label{font-size:13px}#commands{gap:6px}}
+#force{margin:0 0 11px;gap:7px}#force button{padding:7px 13px;font-size:14px}
+#force small{color:var(--grey)}#force .row{gap:5px}#compare{border-color:#537263;color:var(--lime)}
+#force [aria-pressed=true]{background:#c9f6ef;color:#152021}
+#pairNow{font-size:14px;color:#c9f6ef}
+.embed #force,.embed #notice,[hidden]{display:none!important}
+#notice{background:#312a22;border-radius:9px;padding:8px 12px;color:#ffdb9e;margin-bottom:10px;font-size:13px}
+#notice a{color:inherit}#pads [data-power]{border-color:#7b9b6e;color:var(--lime)}
+#pads [data-nc]{border-color:#b48e5d;color:#ffda98}#nc[aria-pressed=true]{background:#ffda98;color:#152021}
+@media(max-width:680px){#force button{padding:7px 9px;font-size:13px}#force small{display:none}#force{gap:5px}#pairNow{order:5;width:100%}#pairNow:empty{display:none}}
+</style></head>
+<body><main><header><div><span>AI SOUND SKILL　/　05</span><h1>五项挑战</h1></div><div class="row"><button id="a">1　合成声</button><button id="b">2　实录版</button></div></header>
+<div id="notice" hidden>加录版含非商用音效。金色按钮、网球和乒乓球的「加录」仅限非商业用途。<a href="#creditsTitle">查看作者与许可</a></div>
+<nav id="games" aria-label="选择项目"></nav>
+<div class="row" id="force">
+<div class="row" id="forceControls" role="group" aria-label="击球力度">
+<button id="normal">普通</button><button id="heavy">强击</button><button id="nc" hidden>加录 · 非商用</button>
+<small>按 T 切换</small></div>
+<span id="pairNow" role="status"></span>
+<div class="row"><button id="compare">▶ 普通 → 强击</button><button id="listenAll">连听四项</button></div></div>
+<canvas width="1024" height="576" id="view" tabindex="0" aria-label="指针进入亮色区域时点击或按空格击球"></canvas>
+<div id="commands" class="row"><div class="row"><button id="fire">击球　空格</button><button id="again" disabled>换轨重听　R</button></div><span id="status" role="status">瞄准亮区，一击得分</span><label>音量<input id="vol" type="range" min="0" max="100" value="55"></label></div>
+<aside><div class="row"><h2>单独听一个动作</h2><button id="stop">停止试听</button></div><div id="pads"></div>
+<p>用 1 / 2 切换音轨，Q / E 切换项目。按 R 用另一条音轨重放上一球，分数不变。普通和强击使用不同录音。单项试听始终播放实录或拟音。</p>
+<details id="creditsTitle"><summary>录音来源与许可</summary><p>片段来自 BigSoundBank 的 WAV 和 Freesound 原作者页面的 HQ MP3，常规版录音均标注 <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>。剪辑时截取动作，调整电平并淡出。合成声为本项目编写的对照。</p><div id="credits"></div></details></aside>
+</main><!--bank--><!--court--><!--play--></body></html>

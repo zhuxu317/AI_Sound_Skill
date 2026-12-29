@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>八种地面 · SFX LAB</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1e2e25;--grass:#caf36f;--paper:#f4f4ee;--dim:#556454}
+body{margin:0;font:15px/1.6 system-ui,"PingFang SC",sans-serif;background:var(--paper);color:var(--ink)}
+main{width:min(92%,900px);margin:clamp(20px,6vh,72px) auto}
+header,.line,footer,.transport,.track,label,nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.line,footer,.track{justify-content:space-between}
+header{font:700 13px ui-monospace,monospace;color:#9e330f;letter-spacing:.09em}
+header a,footer{color:var(--dim);font:500 13px system-ui,sans-serif;letter-spacing:0}
+h1,p,h2{margin:0}h1{font-size:clamp(30px,5vw,47px);margin:8px 0 2px;letter-spacing:-.03em}
+h2{font-size:clamp(18px,3vw,25px)}
+p{color:var(--dim);font-size:14px}
+button{background:white;color:inherit;cursor:pointer;touch-action:manipulation;border:1px solid #d6ddce;border-radius:12px;min-height:45px;padding:11px 20px;font:650 15px/1.35 system-ui,sans-serif}
+:focus-visible{outline:3px solid #227ab1;outline-offset:2px}
+button:hover{border-color:#6e875f}
+#grounds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:24px 0 15px}
+#grounds button{padding:0;text-align:left;overflow:hidden;border-radius:16px}
+#grounds span{display:flex;padding:10px 14px;align-items:center;justify-content:space-between}
+#grounds small{font:600 13px ui-monospace,monospace;color:#60785d}
+#grounds [aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#grounds [aria-pressed=true] small{color:var(--grass)}
+svg{width:100%;height:68px;display:block}
+section{background:var(--ink);color:white;padding:22px 25px;border-radius:20px}
+nav{padding:4px;border-radius:11px;background:#364b3b;gap:0}
+section button{background:#364b3b;border:none}
+nav button{min-height:38px;padding:7px 15px;border-radius:8px}
+nav [aria-pressed=true]{color:var(--ink);background:var(--grass)}
+.track{margin:20px 0;font:600 14px/1.5 system-ui,sans-serif;color:#d6e1cf}
+#meter{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;flex:1}
+#meter i{background:#526559;height:7px;border-radius:5px}
+#meter .on{background:var(--grass)}
+#status{font-variant-numeric:tabular-nums}
+#tour{background:var(--grass);color:var(--ink);flex:1}
+[hidden]{display:none!important}
+#modes{margin:16px 0 12px;width:fit-content}
+#route{margin:17px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#route label{font-size:14px;font-weight:600;gap:4px;min-width:0}
+select{display:block;width:100%;border:1px solid #bec9b8;border-radius:10px;min-height:44px;background:white;color:var(--ink);padding:8px;font:inherit}
+#arc{height:auto;background:#e2ebd9;border-radius:16px}
+#jumper{fill:#e65d2d;stroke:var(--ink);stroke-width:2}
+#platforms{fill:#3c5948}
+footer{margin-top:14px;line-height:1.7}
+input{width:115px;accent-color:#536d3e}
+a{color:inherit;text-underline-offset:3px}
+@media(max-width:670px){
+ #grounds{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:14px 0 11px}
+ svg{height:38px}#grounds span{padding:7px 11px}
+ #grounds button{border-radius:11px}
+ #route{gap:7px;grid-template-columns:1fr 1fr}
+ #route label:last-child{grid-column:span 2}
+ section{padding:14px;border-radius:16px}
+ button{padding:10px 13px;font-size:14px}
+ nav button{padding:7px 12px}
+ .track{margin:13px 0;font-size:13px}
+ footer{margin-top:11px;gap:7px}
+ label{width:100%}input{flex:1}
+}
+</style>
+<main>
+<header>SFX LAB　/　FOOTSTEPS <a id="credit" target="_blank" rel="noopener">Nox Sound · CC0 ↗</a></header>
+<h1>脚下的八种地面</h1>
+<nav id="modes" aria-label="试听动作"><button id="steps" aria-pressed="true">行走与奔跑</button><button id="jump" aria-pressed="false">起跳与落地</button></nav>
+<div id="walking">
+<p>点一块地面听四步。换成奔跑时，节奏和落脚的录音会一起变化。</p>
+<div id="grounds" role="group" aria-label="选地面"></div>
+</div>
+<div id="jumping" hidden>
+<p>选好两个落脚点，听两步助跑、蹬地和落地。腾空时间只改变落地时刻，保留原录音的速度。</p>
+<div id="route">
+<label>从哪里起跳<select id="from"></select></label>
+<label>落到哪里<select id="to"></select></label>
+<label>腾空时间<select id="flight"><option value="0.36">短跳 · 0.36 秒</option><option value="0.64" selected>中跳 · 0.64 秒</option><option value="0.94">长跳 · 0.94 秒</option></select></label>
+</div>
+<svg id="arc" viewBox="0 0 760 154" aria-hidden="true">
+ <path id="platforms" d="M0 128H302V154H0ZM610 128H760V154H610Z"/>
+ <path id="trace" fill="none" stroke="#85a381" stroke-width="3" stroke-dasharray="5 8"/>
+ <circle id="jumper" r="12" cx="40" cy="116"/>
+</svg>
+</div>
+<section aria-label="脚步播放器">
+<div class="line"><h2 id="current"></h2><nav id="gaits" aria-label="步态"><button id="walk" aria-pressed="true">慢步</button><button id="run" aria-pressed="false">奔跑</button></nav></div>
+<div class="track"><div id="meter" aria-hidden="true"></div><span id="status" role="status">选地面开始</span></div>
+<div class="transport"><button id="tour">▶ 走遍八种地面</button><button id="again">再听四步</button><button id="stop">■ 停止</button></div>
+</section>
+<footer><span id="hint">按 1–8 选地面，按 Esc 停止。每次脚步都从多个录次中抽取。</span>
+<label>音量 <input id="volume" type="range" min="0" max="100" value="45"></label></footer>
+</main>
+<!--SFX_BUNDLE-->
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const grounds=[
+ ['grass','草地','#cfe9aa','#608546','M1 18Q1 11 7 7M1 18Q3 13 11 12M1 18Q0 13 -3 11M19 7Q15 5 14 0M19 7Q18 2 23 -2'],
+ ['wood','木板','#edd4b9','#a46b43','M0 1H48M0 13H48M12 1V13M35 13V25M0 6Q4 11 9 6M17 7Q29 3 45 7M4 20Q19 14 28 20M41 19H48'],
+ ['gravel','碎石','#d5d9ce','#677464','M1 7L4 2 13 3 15 8 9 12 4 11ZM21 3L31 2 34 10 24 11ZM14 17L22 14 27 19 24 22 11 22ZM33 16L41 13 45 18 40 22 32 21ZM2 18l4 -2 2 4 -5 1Z'],
+ ['rock','岩石','#ddd9d3','#807569','M0 1H13L17 9 12 18 0 21M48 1H36L28 7 17 9M28 7L34 18 48 21M34 18L24 25M12 18L14 25M5 7L9 8 11 13'],
+ ['leaves','落叶','#f6d395','#af6332','M5 17Q2 4 19 2Q22 15 5 17ZM2 21L15 7M26 7Q43 3 44 20Q30 21 26 7ZM32 11L47 23'],
+ ['tile','瓷砖','#c6e7e3','#488886','M1 1H23V23H1ZM25 1H47V23H25ZM5 8L8 5M5 13L13 5M29 9L33 5'],
+ ['snow','雪地','#e1edf3','#7ba1ba','M0 18Q9 13 24 17T48 18M0 5Q11 10 24 6T48 5M9 13h1M21 11h1M31 20h1M38 12h1'],
+ ['hard_snow','硬雪','#cedeed','#587b9e','M1 10L9 7 24 9 43 5M0 18L13 15 26 19 48 15M1 4L17 1M32 12L46 9M5 22L16 20M34 22L43 20']
+];
+const meter=Array.from({length:8},()=>$('meter').appendChild(document.createElement('i')));
+let engine,terrain=0,gait='walk',frame,revision=0;
+const surfaces={grass:'草地',sand:'沙地',dirt:'土地',metal:'金属板',hard_snow:'硬雪',pebble:'黑卵石',frost:'冻砾石',wet_gravel:'湿砾石'};
+const landings={...surfaces,mud:'泥地',pool:'浅水'};
+for(const [key,name] of Object.entries(surfaces))$('from').add(new Option(name,key));
+for(const [key,name] of Object.entries(landings))$('to').add(new Option(name,key));
+$('from').value='metal';$('to').value='pool';
+const walkHint=$('hint').textContent;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const jumping=()=>!$('jumping').hidden;
+const height=()=>110*Number($('flight').value)**2;
+function place(x,y){
+ $('jumper').setAttribute('cx',x);$('jumper').setAttribute('cy',y);
+}
+function showJump(){
+ $('current').textContent=surfaces[$('from').value]+' → '+landings[$('to').value];
+ $('trace').setAttribute('d','M280 116 Q460 '+(116-2*height())+' 640 116');
+ place(40,116);
+}
+function switchMode(jump){
+ stop();
+ $('jumping').hidden=!jump;
+ for(const id of ['walking','gaits','again'])$(id).hidden=jump;
+ $('steps').setAttribute('aria-pressed',String(!jump));
+ $('jump').setAttribute('aria-pressed',String(jump));
+ $('hint').textContent=jump?'按 Esc 停止。更换落点可以保留同一组助跑与起跳声。':walkHint;
+ $('status').textContent=jump?'准备起跳':'选地面开始';
+ if(jump){showJump();$('tour').textContent='▶ 试听跳跃'}
+ else mark(terrain);
+}
+async function leap(){
+ stop();showJump();
+ const rev=revision,from=$('from').value,to=$('to').value;
+ const air=Number($('flight').value),launch=.64,land=launch+air;
+ const run=from==='metal'?'foley_catrun':'foley_'+from+'_run';
+ const ending=to==='hard_snow'?'foley_snow_land':'foley_'+to+'_land';
+ try{
+   engine ??= GameSFX.create({volume:+$('volume').value/100});
+   const ready=await engine.unlock();
+   if(rev!==revision)return;
+   if(!ready)throw Error();
+   const start=engine.context.currentTime+.04;
+   const sequence=[[run,0,-.26],[run,.32,-.18],['foley_'+from+'_jump',launch,-.1],[ending,land,.24]];
+   for(const [id,offset,pan] of sequence){
+     if(!engine.play(id,{when:start+offset,pan}))throw Error();
+   }
+   let shown=-1;
+   function tick(){
+     if(revision!==rev)return;
+     const t=Math.max(0,engine.context.currentTime-start);
+     const phase=t>=land?3:t>=launch?2:t>=.32?1:0;
+     if(phase!==shown){
+       shown=phase;
+       $('status').textContent=['助跑 1 / 2','助跑 2 / 2','起跳','落地'][phase];
+       meter.forEach((m,j)=>m.classList.toggle('on',j<(phase+1)*2));
+     }
+     const u=Math.min(1,Math.max(0,(t-launch)/air));
+     if(reduce.matches)place(t>=land?640:40,116);
+     else if(t<launch)place(40+240*t/launch,116-7*Math.abs(Math.sin(Math.PI*t/.32)));
+     else place(280+360*u,116-4*height()*u*(1-u));
+     if(t>=land && engine.activeCount===0){$('status').textContent='播放完毕';return}
+     frame=requestAnimationFrame(tick);
+   }
+   tick();
+ }catch(e){if(rev===revision){stop();$('status').textContent='未能播放，请重试'}}
+}
+const eventFor=i=>'foley_'+grounds[i][0]+'_'+gait;
+function mark(index){
+ terrain=index;
+ $('current').textContent=grounds[index][1]+' · '+$(gait).textContent;
+ for(const [i,b] of [...$('grounds').children].entries())b.setAttribute('aria-pressed',String(i===terrain));
+ for(const id of ['walk','run'])$(id).setAttribute('aria-pressed',String(id===gait));
+ $('tour').textContent=gait==='walk'?'▶ 走遍八种地面':'▶ 跑遍八种地面';
+}
+function stop(){
+ revision++;cancelAnimationFrame(frame);
+ engine?.stopAll();
+ meter.forEach(m=>m.classList.remove('on'));
+ if(jumping())place(40,116);
+ $('status').textContent='已停止';
+}
+async function audition(index,all=false){
+ stop();mark(index);
+ const rev=revision;
+ try{
+   engine ??= GameSFX.create({volume:+$('volume').value/100});
+   const ready=await engine.unlock();
+   if(rev!==revision)return;
+   if(!ready)throw Error();
+   const period=gait==='walk' ? .51 : .305;
+   const start=engine.context.currentTime+.02,n=all?32:4;
+   for(let i=0;i<n;i++){
+     const at=all?Math.floor(i/4):index;
+     engine.play(eventFor(at),{when:start+i*period,pan:i%2 ? .13 : -.13});
+   }
+   let shown=-1;
+   function tick(){
+     if(revision!==rev)return;
+     const i=Math.floor((engine.context.currentTime-start)/period);
+     if(i>=n){
+       if(engine.activeCount){frame=requestAnimationFrame(tick);return}
+       $('status').textContent='播放完毕';return;
+     }
+     if(i!==shown&&i>=0){
+       shown=i;
+       const on=all?Math.floor(i/4):index;
+       if(terrain!==on)mark(on);
+       meter.forEach((m,j)=>m.classList.toggle('on',j<=(all?on:2*(i%4)+1)));
+       $('status').textContent=(i+1)+' / '+n+' 步';
+     }
+     frame=requestAnimationFrame(tick);
+   }
+   tick();
+ }catch(e){if(rev===revision){stop();$('status').textContent='请检查音频权限'}}
+}
+grounds.forEach(([key,label,base,ink,shape],i)=>{
+ const b=document.createElement('button');b.dataset.surface=key;
+ b.innerHTML='<svg aria-hidden="true"><defs><pattern id="p'+i+'" width="48" height="24" patternUnits="userSpaceOnUse"><path d="'+shape+'" fill="none" stroke="'+ink+'" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></pattern></defs><rect width="100%" height="100%" fill="'+base+'"/><rect width="100%" height="100%" fill="url(#p'+i+')"/></svg><span>'+label+'<small>0'+(i+1)+'</small></span>';
+ b.onclick=()=>audition(i);$('grounds').appendChild(b);
+});
+$('credit').href=GameSFXBank.sources[GameSFXBank.events[eventFor(0)].sources[0]].url;
+for(const id of ['walk','run'])$(id).onclick=()=>{gait=id;audition(terrain)};
+$('volume').oninput=e=>engine?.setVolume(+e.target.value/100);
+$('tour').onclick=()=>jumping()?leap():audition(0,true);
+$('steps').onclick=()=>switchMode(false);
+$('jump').onclick=()=>switchMode(true);
+for(const id of ['from','to','flight'])$(id).onchange=()=>{stop();showJump();$('status').textContent='准备起跳'};
+$('again').onclick=()=>audition(terrain);
+$('stop').onclick=stop;
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')stop();
+ if(!jumping()&&/^[1-8]$/.test(e.key)&&!e.repeat&&!e.altKey&&!e.ctrlKey&&!e.metaKey)audition(Number(e.key)-1);
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+mark(0);
+if(location.hash==='#jump')switchMode(true);
+window.addEventListener('hashchange',()=>switchMode(location.hash==='#jump'));
+</script>
+</html>

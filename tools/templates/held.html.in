@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>持续动作 · SFX LAB</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#202920;--paper:#f4f4ed;--rust:#a93914;--orange:#ff8d57;--muted:#637061;--line:#d8ddcf;--mint:#b9e2bf}
+body{font:16px/1.55 system-ui,"PingFang SC",sans-serif;margin:0;color:var(--ink);background:var(--paper)}
+main{margin:auto;padding:clamp(18px,5vw,64px) 0;width:min(92%,940px)}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,5vw,48px);letter-spacing:-.03em;margin:4px 0}
+h2{font-size:clamp(20px,3.4vw,28px)}p{color:var(--muted);font-size:14px}
+header,.row,footer,.buttons,.presets{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,footer{justify-content:space-between}
+header,code,time{font:600 13px/1.35 ui-monospace,monospace}
+header{letter-spacing:.12em;color:var(--rust)}
+header span:last-child{font-size:12px;letter-spacing:0;color:var(--muted)}
+button,select{appearance:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;cursor:pointer;font:600 15px/1.4 system-ui,sans-serif;touch-action:manipulation}
+button:hover,select:hover{border-color:var(--orange)}
+:focus-visible{outline:3px solid #3399db;outline-offset:3px}
+.chooser{display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));gap:8px;margin:25px 0 16px}
+.chooser button{padding:13px 11px;text-align:left;background:transparent;border-radius:10px;font-size:14px}
+.chooser small{display:block;margin-bottom:5px;font:600 12px monospace;color:var(--muted)}
+.chooser [aria-pressed=true]{border-color:var(--ink);background:white;box-shadow:inset 0 -4px var(--orange)}
+label.pick{display:none;position:relative;margin:18px 0 12px}
+label.pick:after{content:"⌄";position:absolute;right:15px;top:5px;font-size:22px;pointer-events:none}
+select{width:100%}
+.panel{background:var(--ink);color:var(--paper);padding:clamp(16px,3vw,32px);border-radius:22px}
+#status{color:var(--mint);font-size:14px;font-weight:600}
+time{font-size:20px;color:var(--orange);font-variant-numeric:tabular-nums}
+#plot{position:relative;margin:20px 0 10px;background:#303c33;border-radius:9px;overflow:hidden}
+canvas{width:100%;height:clamp(94px,16vw,162px);display:block}
+#cursor{width:2px;position:absolute;inset:0 auto 0 0;background:white;box-shadow:0 0 9px #fff}
+#band{position:absolute;top:0;bottom:0;background:rgba(236,181,99,.07);border-inline:1px dashed #fead7688}
+.keys{display:flex;gap:6px;justify-content:space-between;color:#c5cec2;font:500 13px/1.4 system-ui,sans-serif}
+.keys b:before{content:"";display:inline-block;margin-right:7px;border-radius:50%;width:9px;height:9px;background:var(--mint)}
+.keys b:nth-child(2):before{background:var(--orange)}.keys b:last-child:before{background:#abb9df}
+.buttons{margin:25px 0 14px}
+.panel button{border:none;background:#3d4b40;min-height:54px}
+#hold{flex:1;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;background:var(--orange);color:#1d281d;font-size:17px}
+#hold[aria-pressed=true]{background:var(--mint);box-shadow:inset 0 2px 4px #20392766}
+#hold span{margin-right:7px}.panel p{color:#becbbe;font-size:13px}
+.presets{margin:17px 0 22px;gap:8px}
+.presets button{padding:10px 15px;border-radius:30px}
+.presets b{font-size:14px;margin-right:4px}
+label.volume{display:flex;align-items:center;gap:9px;margin-left:auto;font-size:14px}
+input{accent-color:var(--rust);cursor:pointer;width:120px}
+footer{padding-top:15px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+a{color:inherit;text-underline-offset:3px}
+@media(max-width:710px){.chooser{display:none}label.pick{display:block}label.volume{width:100%;margin:9px 0 0}input{flex:1}.keys{font-size:12px}.presets button{flex:1;padding:10px 6px}.panel{border-radius:15px}.buttons{gap:8px}#stop{padding:10px}h2{font-size:18px}.row{gap:6px}.presets{margin-bottom:15px}}
+@media(max-width:380px){.keys b:before{display:none}.presets b{width:100%}header{font-size:12px}.panel{padding:13px}footer{gap:5px}}
+</style>
+<main>
+<header><span>SFX LAB　/　HOLD</span><span>实地录音　·　CC0</span></header>
+<h1>按住，听它运转</h1>
+<p>按下时听启动，松开后听它慢慢停下来。也可以点下方的时长直接比较。</p>
+<nav class="chooser" aria-label="选择声音" id="sounds"></nav>
+<label class="pick"><select id="choose" aria-label="选择声音"></select></label>
+<section class="panel" aria-label="试听台">
+<div class="row"><h2 id="title"></h2><time id="elapsed">0.00 s</time></div>
+<div id="status" role="status">等待按下</div>
+<div id="plot"><div id="band"></div><canvas aria-label="录音波形，橙色区域可反复循环"></canvas><div id="cursor" hidden></div></div>
+<div class="keys"><b id="attack"></b><b id="loop"></b><b id="tail"></b></div>
+<div class="buttons">
+<button id="hold" aria-pressed="false"><span aria-hidden="true">●</span>按住试听</button>
+<button id="stop">■ 停止</button>
+</div>
+<p id="tip">按住空格键也能试听。按 Esc 可以立即停止。</p>
+</section>
+<div class="presets"><b>按住时长</b><button data-sec="0.5">0.5 秒</button><button data-sec="2">2 秒</button><button data-sec="6">6 秒</button>
+<label class="volume">音量<input type="range" id="volume" min="0" max="100" value="42"></label></div>
+<footer><span>录音　<a id="credit" target="_blank" rel="noopener"></a></span><code id="key"></code></footer>
+</main>
+<!--SFX_BUNDLE-->
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const bank = GameSFXBank, ids = Object.keys(bank.events);
+let id, engine, play, pointer, frame, data, duration, points;
+const hold = $('hold'), statusText = $('status'), canvas = document.querySelector('canvas');
+const sec = t => t.toFixed(2)+' s';
+function paint(){
+ const ratio = Math.min(3,devicePixelRatio || 1);
+ canvas.width = Math.round(canvas.clientWidth * ratio);
+ canvas.height = Math.round(canvas.clientHeight * ratio);
+ const c=canvas.getContext('2d'), w=canvas.width, h=canvas.height, step=Math.round(4*ratio);
+ let peak=0;
+ for(const sample of data)peak=Math.max(peak,Math.abs(sample));
+ for(let x=0;x<w;x+=step){
+   const pos=x/w*duration;
+   c.fillStyle=pos<points.loopStart?'#b9e2bf':pos<points.loopEnd?'#ff925d':'#abb9df';
+   let level=0;
+   for(let i=Math.floor(x/w*data.length);i<Math.min(data.length,(x+step)/w*data.length);i++)level=Math.max(level,Math.abs(data[i]));
+   const bar=Math.max(ratio, Math.pow(level/peak,.66)*h*.87);
+   c.fillRect(x,(h-bar)/2,Math.max(1,step*.59),bar);
+ }
+}
+function phase(text,down){
+ if(statusText.textContent!==text)statusText.textContent=text;
+ if(hold.getAttribute('aria-pressed')!==String(down))hold.setAttribute('aria-pressed',String(down));
+}
+function stop(){
+ cancelAnimationFrame(frame);
+ play=null;pointer=null;engine?.stopAll();
+ $('cursor').hidden=true;$('elapsed').textContent=sec(0);phase('等待按下',false);
+}
+function select(idNew){
+ stop();id=idNew;
+ const sound=bank.events[id], clip=sound.clips[0], src=bank.sources[sound.sources[0]];
+ points=sound.sustain;
+ const raw=atob(clip.pcm);
+ data=new Int16Array(raw.length/2);
+ for(let i=0;i<data.length;i++)data[i]=raw.charCodeAt(2*i)|(raw.charCodeAt(2*i+1)<<8);
+ duration=data.length/clip.rate;
+ $('choose').value=id;
+ for(const b of $('sounds').children)b.setAttribute('aria-pressed',String(b.dataset.id===id));
+ $('title').textContent=sound.label;
+ $('credit').href=src.url;$('credit').textContent=src.author+' ↗';
+ $('key').textContent=id;
+ $('attack').textContent='启动 '+sec(points.loopStart);
+ $('loop').textContent='循环 '+sec(points.loopEnd-points.loopStart);
+ $('tail').textContent='收尾 '+sec(duration-points.tailStart);
+ $('band').style.left=100*points.loopStart/duration+'%';
+ $('band').style.width=100*(points.loopEnd-points.loopStart)/duration+'%';
+ paint();
+}
+function tick(){
+ if(!play)return;
+ const elapsed=Math.max(0,engine.context.currentTime-play.start);
+ const p=points;
+ const inTail=elapsed>=play.end;
+ const pos=inTail ? p.tailStart+elapsed-play.end :
+  elapsed<p.loopEnd ? elapsed : p.loopStart+(elapsed-p.loopStart)%(p.loopEnd-p.loopStart);
+ $('elapsed').textContent=sec(Math.min(elapsed,play.end));
+ if(pos>=duration){play=null;$('cursor').hidden=true;phase('播放完毕',false);return}
+ phase(inTail?'松开 · 播放录音尾声':pos<p.loopStart?'启动中':'持续运转',!inTail);
+ $('cursor').hidden=false;
+ $('cursor').style.left=100*pos/duration+'%';
+ frame=requestAnimationFrame(tick);
+}
+function fail(){
+ stop();phase('暂时无法播放，请检查浏览器音频权限后重试。',false);
+}
+function start(end=Infinity,token=null){
+ stop();pointer=token;
+ try{
+   engine ??= GameSFX.create({volume:Number($('volume').value)/100});
+   const ready=engine.unlock(), now=engine.context.currentTime;
+   const handle=engine.hold(id,{when:now});
+   if(!handle)return fail();
+   play={handle,start:now,end};
+   if(Number.isFinite(end))handle.release(now+end);
+   tick();
+   ready.then(ok=>{if(!ok && play?.handle===handle)fail()},()=>{if(play?.handle===handle)fail()});
+ }catch(e){fail()}
+}
+function release(token){
+ if(!play||pointer!==token||Number.isFinite(play.end))return;
+ pointer=null;
+ const when=Math.max(play.start+.055,engine.context.currentTime);
+ play.end=when-play.start;play.handle.release(when);
+}
+ids.forEach((key,i)=>{
+ const label=bank.events[key].label;
+ const b=document.createElement('button'), n=document.createElement('small');
+ n.textContent=String(i+1).padStart(2,'0')+' / '+bank.events[key].tags[0];
+ b.append(n,document.createTextNode(label));b.dataset.id=key;
+ b.onclick=()=>select(key);$('sounds').append(b);
+ $('choose').add(new Option(label,key));
+});
+$('choose').onchange=e=>select(e.target.value);
+$('volume').oninput=e=>engine?.setVolume(Number(e.target.value)/100);
+$('stop').onclick=stop;
+for(const btn of document.querySelectorAll('[data-sec]'))btn.onclick=()=>start(Number(btn.dataset.sec));
+hold.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ hold.setPointerCapture(e.pointerId);start(Infinity,e.pointerId);
+};
+hold.onpointerup=hold.onlostpointercapture=e=>release(e.pointerId);
+hold.onpointercancel=e=>{if(pointer===e.pointerId)stop()};
+hold.oncontextmenu=e=>e.preventDefault();
+hold.onclick=e=>{if(!e.detail && !play)start(2)};
+document.addEventListener('keydown',e=>{
+ if(e.code==='Escape')stop();
+ if(e.code!=='Space' && !(e.code==='Enter'&&e.target===hold))return;
+ if(e.target!==hold && e.target!==document.body)return;
+ e.preventDefault();if(!e.repeat)start(Infinity,e.code);
+});
+document.addEventListener('keyup',e=>{if(pointer===e.code){e.preventDefault();release(e.code)}});
+window.addEventListener('blur',stop);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+window.addEventListener('resize',paint);
+select(ids[0]);
+</script>
+</html>

@@ -4,6 +4,10 @@
 
 **把遊戲或短劇交給 AI，讓它挑選音效、對準動作，再混出一版給你試聽。**
 
+**[▶ 線上玩運動五合一](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [試聽音效](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+
+[精簡版 · 317 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完整版 · 1,601 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  程式碼 MIT · 音效庫 CC0
+
 [![空港槍戰 · 海岸賽車 · 月下交鋒 · 賭場牌局](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
 
 **[▶ 開啟或下載 24 秒示範影片](../examples/showreel.mp4?raw=true)**　·　[純音訊示範 ↗](../examples/compare.wav?raw=true)
@@ -11,6 +15,8 @@
 空港槍戰 · 海岸賽車 · 月下交鋒 · 賭場牌局
 
 每個場景先聽 3 秒 **A · 基礎合成**，再用相同畫面聽 3 秒 **B · Skill 混音**。兩版已調到相近的響度。
+
+[三種音效比較 · 僅限非商用](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ## 複製一段提示詞就能試
 

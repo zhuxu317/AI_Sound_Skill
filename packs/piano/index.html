@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>钢琴力度 · SFX LAB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f4ed;color:#222d3a;font:16px/1.6 system-ui,sans-serif}
+main{width:min(92%,810px);margin:clamp(22px,6vh,72px) auto}
+header,footer,.bar,.controls,label{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header{font:700 13px ui-monospace,monospace;letter-spacing:.08em;color:#a03917}
+h1{font-size:clamp(28px,5vw,47px);margin:12px 0 0;line-height:1.28}
+p{margin:.5em 0 1.2em;color:#525c67;font-size:15px}
+a{font:600 14px system-ui,sans-serif;letter-spacing:0;color:inherit;text-underline-offset:4px}
+button{border:1px solid #d6dbde;border-radius:12px;min-height:46px;background:#fff;color:inherit;font:600 15px system-ui,sans-serif;cursor:pointer;touch-action:manipulation;padding:10px 16px}
+button:focus-visible,a:focus-visible{outline:3px solid #137eaa;outline-offset:3px}
+#keys{display:grid;grid-template-columns:60px repeat(5,minmax(0,1fr));gap:9px;margin:20px 0}
+#keys span{align-self:center;text-align:center;font-size:14px;color:#505a67;font-weight:600}
+#keys button{padding:5px 1px;min-height:68px;font:600 18px Georgia,serif;border-color:transparent;border-bottom:3px solid #0002}
+#keys button[aria-pressed=true]{outline:2px solid #212d3b;outline-offset:1px}
+#keys button.active{background:#f7bd68;color:#182a38;transform:translateY(2px);border-bottom-color:transparent}
+.v0{background:white}.v1{background:#dce5f0}.v2{background:#446281;color:white}.v3{background:#233952;color:white}
+section{background:#182a38;color:white;padding:20px 23px;border-radius:19px}
+.bar{margin-bottom:15px}
+#save{color:#cedfee;font-family:ui-monospace,monospace;word-break:break-all}
+.controls button{background:#30465a;border:none;flex:1}
+#ramp{background:#f7bd68;color:#182a38;flex:2}#combo{flex:2}
+footer{color:#4c5964;font-size:14px;margin-top:15px}
+input{accent-color:#314d68}
+@media(max-width:550px){
+ #keys{gap:6px;grid-template-columns:36px repeat(5,minmax(0,1fr))}
+ #keys button{min-height:58px;font-size:16px;border-radius:9px}
+ #keys span{font-size:13px}
+ section{padding:16px}.controls,.bar{gap:8px}.controls button{padding:8px 6px;font-size:14px}
+ #ramp{min-width:100%}label{width:100%}input{flex:1}
+}
+@media(prefers-reduced-motion:reduce){#keys button.active{transform:none}}
+</style>
+<main>
+<header>SFX LAB　/　PIANO <a href="https://github.com/facebookincubator/Meta-open-sound/tree/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments/meta-piano" target="_blank" rel="noopener">Meta Piano · CC0 ↗</a></header>
+<h1>同一个音，四种力度</h1>
+<p>竖着听一列，比较轻触和重按时的音头与余韵。横着听一行，试试连续拾取物品时的提示音。每个格子对应一份独立录音。</p>
+<div id="keys" role="group" aria-label="钢琴录音"></div>
+<section>
+<div class="bar"><strong id="status" role="status"></strong><a id="save" target="_blank" rel="noopener"></a></div>
+<div class="controls">
+<button id="ramp">▶ 同音四档</button><button id="combo">▶ 连拾五枚</button><button id="stop">■ 停止</button>
+</div>
+</section>
+<footer><span>按 1–5 试听当前力度的一行，按 Esc 停止。</span>
+<label>音量 <input type="range" id="volume" min="0" max="100" value="40"></label></footer>
+<p>点文件名可在新标签页打开 WAV 并另存。音频由 Ogg Opus 转为 48 kHz 单声道，保留自然衰减。请保留本页和同目录的音频文件。</p>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const notes=['C4','G4','D5','E5','G5'];
+const levels=[['pp','很轻'],['mp','稍轻'],['mf','稍强'],['ff','很强']];
+const pads=[],active=new Set(),pending=[];
+let chosen=12,revision=0;
+function label(name){
+ const s=document.createElement('span');s.textContent=name;$('keys').appendChild(s);
+}
+function pick(i){
+ chosen=i;
+ pads.forEach((pad,j)=>pad.btn.setAttribute('aria-pressed',String(i===j)));
+ $('status').textContent=pads[i].title;
+ $('save').href=pads[i].file;$('save').textContent=pads[i].file;
+}
+function stop(){
+ revision++;
+ while(pending.length)clearTimeout(pending.pop());
+ for(const a of active)a.pause();
+ active.clear();pads.forEach(p=>p.btn.classList.remove('active'));
+ $('status').textContent='已停止';
+}
+function note(i){
+ const rev=revision,pad=pads[i],a=pad.audio;
+ pick(i);
+ if(a.currentTime>0)a.currentTime=0;
+ a.volume=+$('volume').value/100;
+ pad.btn.classList.add('active');active.add(a);
+ a.play().catch(e=>{
+   if(rev!==revision||e.name==='AbortError')return;
+   stop();$('status').textContent=e.name==='NotAllowedError'?'请直接点按琴键':'请检查同目录的 WAV 文件';
+ });
+}
+function play(ids,spacing=0){
+ stop();
+ const rev=revision;
+ note(ids[0]);
+ ids.slice(1).forEach((id,k)=>pending.push(setTimeout(()=>{if(rev===revision)note(id)},(k+1)*spacing)));
+}
+label('');notes.forEach(label);
+levels.forEach(([dynamic,cn],v)=>{
+ label(cn);
+ notes.forEach((name,n)=>{
+   const i=v*5+n,btn=document.createElement('button');
+   const title=name+' · '+cn+' '+dynamic,file='piano_'+name.toLowerCase()+'_'+dynamic+'-01.wav';
+   const audio=new Audio(file);audio.preload='auto';
+   btn.className='v'+v;btn.textContent=dynamic;btn.setAttribute('aria-label',title);
+   btn.onclick=()=>play([i]);
+   audio.onended=()=>{active.delete(audio);btn.classList.remove('active')};
+   pads.push({title,file,audio,btn});$('keys').appendChild(btn);
+ });
+});
+pick(chosen);
+$('volume').oninput=()=>{for(const a of active)a.volume=+$('volume').value/100};
+$('ramp').onclick=()=>play(levels.map((_,i)=>i*5+chosen%5),1250);
+$('combo').onclick=()=>play(notes.map((_,i)=>5*Math.floor(chosen/5)+i),245);
+$('stop').onclick=stop;
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')stop();
+ if(/^[1-5]$/.test(e.key)&&!e.repeat&&!e.metaKey&&!e.altKey&&!e.ctrlKey)
+   play([5*Math.floor(chosen/5)+Number(e.key)-1]);
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+</script>
+</html>

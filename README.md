@@ -4,6 +4,10 @@
 
 **Sound effects for games and short films. Let your AI agent pick the sounds, sync them to the action and mix a preview.**
 
+**[▶ Play the sports demo](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [Browse sounds](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+
+[Core · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Full · 1,601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  MIT code · CC0 sound library
+
 [![Air battle · Racing · Sword duel · Poker](examples/showreel.jpg)](examples/showreel.mp4?raw=true)
 
 **[▶ Watch or download the 24-second demo](examples/showreel.mp4?raw=true)**　·　[Sound-only demo ↗](examples/compare.wav?raw=true)
@@ -11,6 +15,10 @@
 Air battle · Racing · Sword duel · Poker
 
 In each scene, hear **A · simple synth** for 3 seconds, then **B · Skill mix** over the same action. Loudness is matched.
+
+[Download the five-sport game](examples/sports.html?raw=true) and open it offline. Press **T** to switch between regular and power shots. Time a shot, then press **R** to hear the same play with the other sound mix. [Browse the 74 sports sounds](packs/sports/README.md).
+
+[Game Lab · noncommercial only](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ## Try it in your project
 

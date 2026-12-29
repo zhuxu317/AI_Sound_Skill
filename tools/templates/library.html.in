@@ -113,7 +113,7 @@ details{margin:9px 0 0}h2{font-size:16px}
 <div id="app" hidden>
 <header>
 <div><mark>SFX LAB</mark><h1 id="heading">游戏音效库</h1><p id="intro"></p></div>
-<div class="links"><a href="field.html">连续实录对比</a><a href="packs.html" id="extras">扩展素材库</a><a id="other"></a><a href="drop.html">落球实验</a>
+<div class="links"><a href="packs.html" id="extras">全库搜索</a><a href="../packs/held/index.html">按住试听</a><a href="../packs/rooms/index.html">空间混响</a><a href="../packs/foley/steps.html">八种地面</a><a href="window.html">开关窗试听</a><a href="field.html">连续实录对比</a><a id="other"></a><a href="drop.html">落球实验</a>
 <a id="terms" target="_blank" rel="noopener"></a></div>
 </header>
 <section class="scenes">

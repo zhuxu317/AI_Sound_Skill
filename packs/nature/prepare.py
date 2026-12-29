@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build or verify this nature pack. Requires Python 3.9+, NumPy, FFmpeg with libopus."""
+"""Build or verify a long audio pack. Requires Python 3.9+, NumPy, FFmpeg with libopus."""
 import argparse
 import hashlib
 import json
@@ -150,15 +150,24 @@ def render(src, spec, path):
         edge_edit = "淡入 0.5 秒，淡出 2 秒，单次播放"
     audio, gain, reduction = set_level(audio)
     payload = audio.tobytes()
+    # Shorter Ogg pages improve local media clock estimates on two VBR tracks.
+    # This controls the container only, leaving Opus frames and fades intact.
+    page_ms = spec.get("page_ms")
+    if page_ms is not None and page_ms not in (60, 80):
+        raise ValueError("Unsupported Ogg page interval")
+    page_args = ["-page_duration", str(page_ms*1000)] if page_ms else []
     ff([*PCM, "-i", "-", "-map_metadata", "-1", "-c:a", "libopus", "-application", "audio",
         "-b:a", "192k", "-vbr", "on", "-compression_level", "10", "-fflags", "+bitexact",
-        "-flags:a", "+bitexact", "-f", "ogg", "-y", str(path)], payload)
+        "-flags:a", "+bitexact", *page_args, "-f", "ogg", "-y", str(path)], payload)
     end = spec["start"] + spec["duration"] + spec["overlap"]
     dynamics = f"双声道联动限峰，最大衰减 {reduction:.1f} dB。" if reduction >= 0.05 else ""
     changes = (f"原音轨 {spec['start']:g}–{end:g} 秒，{spec['highpass']} Hz 二阶高通，"
                f"{edge_edit}，增益 {gain:+.1f} dB。{dynamics}"
                "48 kHz 双声道 Ogg Opus，目标码率 192 kb/s。")
-    return dict(id=spec["id"], label=spec["label"], file=path.name, duration=spec["duration"],
+    if page_ms:
+        changes += f"Ogg 目标分页间隔 {page_ms} 毫秒。"
+    metadata = {"section": spec["section"]} if "section" in spec else {}
+    return dict(id=spec["id"], label=spec["label"], file=path.name, duration=spec["duration"], **metadata,
                 loop=bool(spec["overlap"]), tags=spec["tags"], author=spec["author"], source=spec["source"], license="CC0-1.0",
                 license_url=LICENSE, changes=changes, sha256=sha(path))
 
@@ -191,24 +200,25 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--ffmpeg", default=os.environ.get("FFMPEG", "ffmpeg"))
     parser.add_argument("--cache", type=Path, help="Original recordings, outside the pack")
-    parser.add_argument("--out", type=Path, default=HERE)
+    parser.add_argument("--pack", type=Path, default=HERE, help="Folder with sources.json")
+    parser.add_argument("--out", type=Path, help="Defaults to the source manifest folder")
     parser.add_argument("--download", action="store_true", help="Fetch missing public originals")
     parser.add_argument("--check", action="store_true", help="Verify outputs offline")
     args = parser.parse_args()
     FFMPEG = args.ffmpeg
-    specs = json.loads((HERE / "sources.json").read_text("utf-8"))["recordings"]
+    specs = json.loads((args.pack / "sources.json").read_text("utf-8"))["recordings"]
     ids = [s["id"] for s in specs]
     if (not specs or len(set(ids)) != len(ids) or
             len({s["cache"] for s in specs}) != len(ids) or
             len(set(s["source_sha256"] for s in specs)) != len(ids)):
         raise ValueError("Duplicate or missing recordings")
     for s in specs:
-        if (not re.fullmatch("nature_[a-z0-9_]+", s["id"]) or
+        if (not re.fullmatch("(nature|city)_[a-z0-9_]+", s["id"]) or
                 not re.fullmatch("[a-z0-9_.-]+", s["cache"]) or s["cache"] in (".", "..") or
                 s["license"] != "CC0-1.0" or not s["source"].startswith("https://") or
                 not s["download"].startswith("https://")):
             raise ValueError("Invalid recording specification")
-    out = args.out.resolve()
+    out = (args.out or args.pack).resolve()
     manifest = out / "ambience.json"
     if args.check:
         tracks = json.loads(manifest.read_text("utf-8"))["tracks"]
@@ -216,7 +226,7 @@ def main():
             raise ValueError("Manifest IDs or hashes do not match")
         for track, spec in zip(tracks, specs):
             if (track["file"] != spec["id"] + ".ogg" or track["loop"] is not bool(spec["overlap"]) or
-                    track["license_url"] != LICENSE or
+                    track["license_url"] != LICENSE or track.get("section") != spec.get("section") or
                     any(track[k] != spec[k] for k in ("source","author","label","duration","license","tags"))):
                 raise ValueError(f"Metadata mismatch: {track['id']}")
             check(out / track["file"], track)

@@ -4,6 +4,10 @@
 
 **ゲームや短編ドラマの場面に合わせて、AI が効果音を選び、動きに合わせてミックスします。**
 
+**[▶ スポーツゲームを遊ぶ](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html)** · [効果音を試聴](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html) · [v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0)
+
+[基本版 · 317点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完全版 · 1,601点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  コード MIT · 効果音 CC0
+
 [![空中戦 · カーレース · 剣戟 · ポーカー](../examples/showreel.jpg)](../examples/showreel.mp4?raw=true)
 
 **[▶ 24 秒の比較動画を開く・ダウンロード](../examples/showreel.mp4?raw=true)**　·　[音声のみのデモ ↗](../examples/compare.wav?raw=true)
@@ -11,6 +15,8 @@
 空中戦 · カーレース · 剣戟 · ポーカー
 
 各場面で **A · シンプルな合成音** を 3 秒、続いて同じ映像で **B · Skill のミックス** を 3 秒再生します。音量感はそろえてあります。
+
+[ゲーム音の比較 · 非商用限定](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
 
 ## プロンプトをコピーして試す
 

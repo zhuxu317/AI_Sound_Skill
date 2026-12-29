@@ -12,8 +12,9 @@
 | 铁匠铺 · 本地 10 秒 | 先比较铁砧、钢材与热锻，随后是链条、气压释放和电机停转 | [作者授权](https://oree.storijapan.net/praxis/sound-of-work/)和 [COOL 1.0](https://oree.storijapan.net/cool/)，已在本地测试 7 类、21 条。仅提供[处理脚本](../tools/prepare_workshop.py)，仓库和安装包均不含该组录音 |
 | [鸥鸣和拍岸 · 4 秒](video-demo/mission-creek-gulls-waves.wav) | 从第 12 至 16 秒提取。原作者描述了音轨中的两种声音 | [Mission Creek 原片](https://commons.wikimedia.org/w/index.php?title=File:After_Sunset_on_the_Sandbar_at_the_Mouth_of_Mission_Creek.webm&oldid=948987582)，Extemporalist 自制，文件标为 CC0 |
 | [林间风声 · 4 秒](video-demo/darke-lake-wind.wav) | 从第 20 至 24 秒提取。保留左右声道，避开后段低频突起 | [Darke Lake 原片](https://commons.wikimedia.org/w/index.php?title=File:Overlooking_Driftwood_on_a_Late_Winter_Evening_at_Darke_Lake,_in_BC_Canada.webm&oldid=748272452)，同作者自制，文件标为 CC0 |
+| [Albany 鸟鸣 · 16 秒](video-demo/albany_birdsong.wav) | 从第 1.5 至 17.5 秒提取，保留左右声道 | [作者与自制声明](https://commons.wikimedia.org/w/index.php?title=File:Birdsong_at_the_Australian_Wildlife_Park%2C_Albany.webm&oldid=1297597562) · CC0 |
 
-后两段是立体声取样实验，单列在 [video-demo](video-demo/README.md)，不计入 317 条核心音效。两段均来自有损 Opus 音轨，转为 WAV 便于编辑，无法恢复压缩前的细节。未制作无缝循环，建议游戏长环境底声另选无明显重复事件的长录音。
+后三段是立体声取样实验，单列在 [video-demo](video-demo/README.md)，不计入 317 条核心音效。三段均来自有损 Opus 音轨，转为 WAV 便于编辑，无法恢复压缩前的细节。未制作无缝循环，建议游戏长环境底声另选无明显重复事件的长录音。
 
 ## 哪条路线更合适
 

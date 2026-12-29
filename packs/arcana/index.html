@@ -130,7 +130,7 @@ footer{padding:20px 0;margin-top:25px;border-top:1px solid var(--edge);flex-wrap
    <button id="play">▶ 试听</button><button id="stop">■ 停止</button>
    <button id="random">随机试听</button>
    <label><span>音量</span><input type="range" aria-label="主音量" id="volume" min="0" max="100" value="50"></label>
-   <a class="download" id="download" download>↓ WAV</a>
+   <a class="download" id="download">↓ WAV</a>
   </div>
  </section>
  <nav id="filter" aria-label="音效类别"><input type="search" id="search" placeholder="搜索名称、作者、标签" aria-label="搜索名称、作者、标签"></nav>
@@ -149,6 +149,12 @@ footer{padding:20px 0;margin-top:25px;border-top:1px solid var(--edge);flex-wrap
  const $ = id => document.getElementById(id);
  if (!window.ARCANA) { $('title').textContent='请保留同目录的 catalog.js'; return; }
  const {items,authors} = window.ARCANA;
+ const download=$('download'), local=location.protocol==='file:';
+ if(local){
+   download.textContent='WAV ↗';
+   download.target='_blank';
+   download.rel='noopener';
+ }
  const colors = {'奇幻':'#cbb6ff','恐怖':'#ffa98e','科幻':'#98ddff','界面':'#adf1d0'};
  const total = rows => rows.reduce((n,r)=>n+r[3].length,0);
  const rows = [], filters = [];
@@ -212,9 +218,9 @@ footer{padding:20px 0;margin-top:25px;border-top:1px solid var(--edge);flex-wrap
    $('eyebrow').textContent=tags[0]+' / '+num(index)+' · '+clips.length+' 个版本';
    $('time').textContent=seconds(duration);
    const file=key+'-'+num(index)+'.wav';
-   $('download').download=file;
-   $('download').href=file;
-   $('download').title=file;
+   download.href=file;
+   if(!local)download.download=file;
+   download.title=local ? file+' · 在新标签页打开，可用浏览器的“另存为”保存' : '下载 '+file;
    row.length.textContent=seconds(duration);
    const bars=Array.from(atob(encoded),(v,i)=>{
      const h=Math.max(.4,v.charCodeAt(0)*46/255);

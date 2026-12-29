@@ -2,7 +2,11 @@
 from pathlib import Path
 import subprocess
 import sys
-from zipfile import ZIP_DEFLATED, ZipFile
+from tempfile import TemporaryDirectory
+if __package__:
+    from .build_packs import write_zip
+else:
+    from build_packs import write_zip
 
 ROOT = Path(__file__).resolve().parents[1]
 SFX = ROOT / "game-sfx-engineer/scripts/sfx.py"
@@ -37,24 +41,51 @@ a{{display:inline-block;background:#252820;color:white;padding:12px 22px;border-
 def listening_pack():
     """Self-contained demos with friendly names, independent of the large packs."""
     names = {"library.html": "01 打开音效库.html", "listen.html": "02 三种音源对比.html",
-             "drop.html": "03 落球实验.html", "field.html": "04 连续实录对比.html"}
+             "drop.html": "03 落球实验.html", "field.html": "04 连续实录对比.html",
+             "../packs/held/index.html": "05 按住试听.html",
+             "../packs/rooms/index.html": "06 换个空间.html",
+             "../packs/foley/steps.html": "07 八种地面.html"}
     out = ROOT / "dist/AI_Sound_Skill-listen.zip"
-    out.parent.mkdir(exist_ok=True)
-    with ZipFile(out, "w", ZIP_DEFLATED) as archive:
-        for filename, title in names.items():
-            page = (ROOT / "examples" / filename).read_text(encoding="utf-8")
-            page = page.replace('<a href="packs.html" id="extras">扩展素材库</a>', '')
-            for src, dest in names.items():
-                page = page.replace(f'href="{src}"', f'href="{dest}"')
-                page = page.replace(f"'{src}'", f"'{dest}'")
-            archive.writestr(title, page)
-    print(out.name)
+    pages = {}
+    for filename, title in names.items():
+        page = (ROOT / "examples" / filename).read_text(encoding="utf-8")
+        page = page.replace('<a href="packs.html" id="extras">全库搜索</a>', '')
+        page = page.replace('<a href="window.html">开关窗试听</a>', '')
+        for src, dest in names.items():
+            page = page.replace(f'href="{src}"', f'href="{dest}"')
+            page = page.replace(f"'{src}'", f"'{dest}'")
+        pages[title] = page
+    write_zip(out, pages)
+
+
+def room_demo():
+    build("rooms", "../packs/rooms/index", "sample", "wood step_concrete glass door_open", "--variants", "1")
+    page = ROOT/"packs/rooms/index.html"
+    with TemporaryDirectory() as tmp:
+        js = Path(tmp)/"rooms.js"
+        subprocess.run([sys.executable, "-B", "packs/rooms/bundle.py", "--out", js], cwd=ROOT, check=True)
+        text = page.read_text(encoding="utf-8")
+        script = js.read_text(encoding="utf-8")
+        if text.count("<!--ROOM_BUNDLE-->") != 1 or "</script" in script.lower():
+            raise ValueError("Check room demo template")
+        page.write_text(text.replace("<!--ROOM_BUNDLE-->", "<script>\n"+script+"</script>"), encoding="utf-8")
 
 
 if __name__ == "__main__":
     build("lab", "listen", "both", "shot metal swing step ui pickup water")
     build("drop", "drop", "sample", "wood glass stone metal soft")
     build("library", "library", "sample", "all")
+    build("held", "../packs/held/index", "sample", "@held", "--pack", "packs/held/pack.json")
+    steps = ["foley_"+surface+"_"+gait for surface in
+             ("grass","wood","gravel","rock","leaves","tile","snow","hard_snow")
+             for gait in ("walk","run")]
+    for surface in ("grass","sand","dirt","metal","hard_snow","pebble","frost","wet_gravel"):
+        steps.append("foley_catrun" if surface == "metal" else f"foley_{surface}_run")
+        steps.append(f"foley_{surface}_jump")
+        steps.append("foley_snow_land" if surface == "hard_snow" else f"foley_{surface}_land")
+    steps.extend(["foley_pool_land", "foley_mud_land"])
+    build("steps", "../packs/foley/steps", "sample", " ".join(steps), "--pack", "packs/foley/pack.json")
+    room_demo()
     workshop = ROOT / "game-sfx-engineer/optional/workshop/pack.json"
     if workshop.is_file():
         build("library", "workshop", "sample", "@workshop", "--pack", str(workshop))

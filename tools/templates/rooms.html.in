@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一声，换个空间 · SFX LAB</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f4f4ed;--ink:#202920;--orange:#ff9058;--dim:#586656;--rust:#9a390f;--line:#dadfd3}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"PingFang SC",sans-serif}
+main{max-width:940px;width:92%;margin:clamp(20px,5vh,54px) auto}
+header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--dim);font-size:13px}
+header b{letter-spacing:.14em;color:var(--rust);font:700 13px/1.6 monospace}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,4.6vw,46px);letter-spacing:-.02em}h2{font-size:17px}
+p{color:var(--dim)}button{cursor:pointer;touch-action:manipulation;color:inherit;background:white;border:1px solid var(--line);padding:10px 14px;min-height:44px;border-radius:12px;font:600 15px/1.5 system-ui,sans-serif}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+button:hover{border-color:var(--rust)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #1684d1;outline-offset:3px}
+ul,li{list-style:none;padding:0;margin:0}
+#source,.spread,.actions,footer,#deck .top,label{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#source{margin:22px 0 18px}
+#rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:15px}
+#rooms button{text-align:left;padding:12px 15px;border-radius:14px}
+.spread,footer,#deck .top{justify-content:space-between}
+#rooms small{font:500 13px ui-monospace,monospace;color:var(--dim)}
+#rooms [aria-pressed=true] small{color:#d3e7d2}
+canvas{display:block;width:100%;height:54px;margin-top:9px}
+#deck{padding:20px 24px;border-radius:17px;background:#e5e9df}
+#deck p{font-size:14px;margin-top:5px}
+#deck button{border-color:transparent;min-height:48px}
+.actions{margin:15px 0}
+#compare{background:var(--orange);flex:1}
+#wet{background:var(--ink);color:white}
+footer{font-size:13px;color:var(--dim);margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}
+a{color:var(--rust);text-underline-offset:3px}
+#status{color:var(--rust);font-size:14px;font-weight:600}
+input{width:140px;accent-color:var(--rust)}
+@media(max-width:670px){#rooms{grid-template-columns:repeat(2,minmax(0,1fr))}#rooms button{padding:9px 12px}canvas{height:37px}#source{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:14px 0}#source button{padding:7px}#deck{padding:15px}#compare{flex-basis:100%}#deck button{padding:8px;flex-grow:1}#rooms small{font-size:12px}.actions{gap:7px}#deck .top{gap:3px}p{font-size:14px}#status{font-size:13px}footer{margin-top:11px}}
+</style>
+<main>
+<header><b>SFX LAB　/　SPACE</b><span>真实空间采样　·　6 处</span></header>
+<h1>同一声，换个空间</h1>
+<p>选一个声音，再点房间试听。每次用同一条录音，留意声音停下后，回响还会持续多久。</p>
+<div id="source" role="group" aria-label="声音"></div>
+<div id="rooms" role="group" aria-label="空间"></div>
+<section id="deck">
+<div class="top"><h2 id="name"></h2><span id="status" role="status">准备试听</span></div>
+<p id="desc"></p>
+<div class="actions">
+<button id="compare">▶ 原声 → 空间声</button>
+<button id="dry">原声</button>
+<button id="wet">空间声</button>
+<button id="stop">■ 停止</button>
+</div>
+<div class="spread"><label>音量 <input type="range" min="0" max="80" value="38" id="level"></label>
+<a id="credit" rel="noopener" target="_blank"></a></div>
+</section>
+<footer><span>波形按各自时长绘制。毫秒数表示剪辑后回响累计达到 90% 能量的时间。</span><span>来源为 CC0 试听副本。按 Esc 停止。</span></footer>
+</main>
+<!--SFX_BUNDLE-->
+<!--ROOM_BUNDLE-->
+<script>
+'use strict';
+const $=id=>document.getElementById(id), rooms=GameSFXRooms.rooms;
+const sounds={wood:'敲木块',step_concrete:'水泥脚步',glass:'玻璃轻响',door_open:'开门'};
+let sound='wood',room='church',ctx,mixer,engine,loading,revision=0,wait;
+function button(group,id,label){
+ const b=document.createElement('button');
+ b.dataset.id=id;b.textContent=label;
+ b.onclick=()=>{if(group==='rooms')room=id;else sound=id;update();start('wet')};
+ $(group).appendChild(b);
+ return b;
+}
+function draw(canvas,data){
+ const scale=Math.min(2,devicePixelRatio||1);
+ const w=canvas.width=canvas.clientWidth*scale,h=canvas.height=canvas.clientHeight*scale;
+ const c=canvas.getContext('2d');
+ c.fillStyle=canvas.parentElement.getAttribute('aria-pressed')==='true'?'#ff975d':'#65846e';
+ const stride=Math.round(4*scale),length=data.length;
+ for(let x=0;x<w;x+=stride){
+   let a=0;
+   for(let i=Math.floor(x/w*length);i<Math.min(length,Math.ceil((x+stride)/w*length));i++)a=Math.max(a,data[i]);
+   const size=Math.max(1,Math.sqrt(a/32768)*h);
+   c.fillRect(x,(h-size)/2,stride*.6,size);
+ }
+}
+const waveforms=[];
+for(const [key,label] of Object.entries(sounds))button('source',key,label);
+for(const [key,row] of Object.entries(rooms)){
+ const b=button('rooms',key,'');
+ const top=document.createElement('div'),time=document.createElement('small');
+ top.className='spread';top.textContent=row.label;time.textContent=row.energy90_ms+' ms';top.append(time);
+ const canvas=document.createElement('canvas');canvas.setAttribute('aria-hidden','true');
+ b.append(top,canvas);
+ // The bank's canonical PCM16 WAV headers are exactly 44 bytes.
+ const raw=atob(row.wav), data=new Float32Array(row.frames);
+ for(let i=0;i<data.length;i++){
+   for(let k=0;k<row.channels;k++){
+     const off=44+2*(i*row.channels+k);
+     const v=raw.charCodeAt(off)+256*raw.charCodeAt(off+1);
+     data[i]=Math.max(data[i],Math.abs(v>32767?v-65536:v));
+   }
+ }
+ waveforms.push([canvas,data]);
+}
+function update(){
+ for(const group of ['source','rooms']){
+   for(const b of $(group).children)b.setAttribute('aria-pressed',String(b.dataset.id===(group==='rooms'?room:sound)));
+ }
+ for(const [canvas,data] of waveforms)draw(canvas,data);
+ $('name').textContent=sounds[sound]+'　/　'+rooms[room].label;
+ $('desc').textContent=rooms[room].description;
+ $('credit').textContent=rooms[room].author+' · 录音出处 ↗';
+ $('credit').href=rooms[room].url;
+}
+// Inverse RMS ratios measured over the complete dry and wet renders,
+ // including the tails (tests/rooms.cjs, 48 kHz, one fixed take per cue).
+ const trims={"wood":{"bedroom":0.7516,"bathroom":1.1557,"stairs":1.2123,"hall":0.8584,"parking":0.8408,"church":0.908},"step_concrete":{"bedroom":0.8069,"bathroom":0.8914,"stairs":1.0268,"hall":0.8569,"parking":0.8303,"church":0.8996},"glass":{"bedroom":1.1519,"bathroom":1.212,"stairs":1.0118,"hall":1.0376,"parking":1.3061,"church":1.1276},"door_open":{"bedroom":0.9285,"bathroom":1.0302,"stairs":0.9738,"hall":0.9372,"parking":0.9296,"church":0.9661}};
+ function demoGain(cue,space){return space?trims[cue][space]:1}
+ function stop(){
+ revision++;
+ clearTimeout(wait);
+ engine?.stopAll();
+ mixer?.select(null);
+ $('status').textContent='已停止';
+}
+async function init(){
+ ctx=new (window.AudioContext||window.webkitAudioContext)();
+ const resume=ctx.resume();
+ const [bus]=await Promise.all([GameSFXRooms.create(ctx),resume]);
+ mixer=bus;
+ engine=GameSFX.create({context:ctx,output:mixer.input,random:()=>.5,volume:+$('level').value/100});
+}
+async function start(mode){
+ stop();
+ const ticket=revision;
+ try{
+   $('status').textContent='载入中…';
+   if(!loading)loading=init();
+   if(ctx?.state==='suspended')await ctx.resume();
+   await loading;
+   if(revision!==ticket)return;
+   const clip=GameSFXBank.events[sound].clips[0];
+   const length=atob(clip.pcm).length/(2*clip.rate);
+   function trigger(wet){
+     if(revision!==ticket)return;
+     mixer.select(wet?room:null);
+     engine.play(sound,{gain:demoGain(sound,wet?room:null)});
+     $('status').textContent=wet?'正在播放 · '+rooms[room].label:'正在播放 · 原声';
+     if(mode==='compare'&&!wet)wait=setTimeout(()=>trigger(true),1000*Math.max(1.15,length+.62));
+     else wait=setTimeout(()=>{$('status').textContent='播放完毕'},1000*(length+(wet?rooms[room].frames/rooms[room].rate:0)));
+   }
+   trigger(mode==='wet');
+ }catch(e){
+   if(ticket===revision){loading=null;$('status').textContent='播放失败，请检查音频权限后重试。'}
+ }
+}
+for(const mode of ['dry','wet','compare'])$(mode).onclick=()=>start(mode);
+$('stop').onclick=stop;
+$('level').oninput=e=>engine?.setVolume(+e.target.value/100);
+window.addEventListener('keydown',e=>{if(e.key==='Escape')stop()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+window.addEventListener('resize',update);
+update();
+</script>
+</html>

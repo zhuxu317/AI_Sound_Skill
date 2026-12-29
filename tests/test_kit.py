@@ -173,7 +173,8 @@ class Kit(unittest.TestCase):
     def test_video_provenance(self):
         clips = ROOT / "research/video-demo"
         records = list(clips.glob("*.json"))
-        self.assertEqual(len(records), 2)
+        lengths = {"mission-creek-gulls-waves": 4, "darke-lake-wind": 4, "albany_birdsong": 16}
+        self.assertEqual({p.stem for p in records}, set(lengths))
         for p in records:
             source = json.loads(p.read_text())
             audio = clips/source["output"]
@@ -181,7 +182,9 @@ class Kit(unittest.TestCase):
             self.assertEqual(len(source["original_sha256"]),64)
             self.assertTrue(source["rights_note"] and source["source"] and source["license_url"])
             with wave.open(str(audio)) as f:
-                self.assertEqual((f.getnchannels(), f.getframerate(), f.getnframes()), (2,48000,192000))
+                self.assertEqual(source["duration_seconds"],lengths[p.stem])
+                self.assertEqual((f.getnchannels(),f.getframerate(),f.getnframes()),
+                                 (2,48000,48000*lengths[p.stem]))
 
     @unittest.skipUnless(shutil.which("ffmpeg"), "Optional media conversion requires FFmpeg")
     def test_video_excerpt(self):

@@ -3275,6 +3275,1458 @@
       "voices": 4,
       "cooldown": 0.046,
       "priority": 2
+    },
+    "foley_grass_walk": {
+      "label": "草地慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "grass",
+        "walk",
+        "footstep",
+        "脚步",
+        "草地",
+        "走路",
+        "walk",
+        "草坪",
+        "lawn"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Walk/Footsteps_Walk_Grass_Mono_45.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Walk/Footsteps_Walk_Grass_Mono_33.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Walk/Footsteps_Walk_Grass_Mono_08.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Walk/Footsteps_Walk_Grass_Mono_27.wav"
+      ],
+      "files": [
+        "foley_grass_walk-01.wav",
+        "foley_grass_walk-02.wav",
+        "foley_grass_walk-03.wav",
+        "foley_grass_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_grass_run": {
+      "label": "草地奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "grass",
+        "run",
+        "footstep",
+        "脚步",
+        "草地",
+        "跑步",
+        "running",
+        "草坪",
+        "lawn"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Run/Footsteps_Grass_Run_13.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Run/Footsteps_Grass_Run_07.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Run/Footsteps_Grass_Run_08.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Run/Footsteps_Grass_Run_03.wav"
+      ],
+      "files": [
+        "foley_grass_run-01.wav",
+        "foley_grass_run-02.wav",
+        "foley_grass_run-03.wav",
+        "foley_grass_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_wood_walk": {
+      "label": "木板慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "wood",
+        "walk",
+        "footstep",
+        "脚步",
+        "木板",
+        "走路",
+        "walk",
+        "木地板",
+        "floor",
+        "planks"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Wood/Footsteps_Wood_Walk/Footsteps_Wood_Walk_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Wood/Footsteps_Wood_Walk/Footsteps_Wood_Walk_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Wood/Footsteps_Wood_Walk/Footsteps_Wood_Walk_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Wood/Footsteps_Wood_Walk/Footsteps_Wood_Walk_10.wav"
+      ],
+      "files": [
+        "foley_wood_walk-01.wav",
+        "foley_wood_walk-02.wav",
+        "foley_wood_walk-03.wav",
+        "foley_wood_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_wood_run": {
+      "label": "木板奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "wood",
+        "run",
+        "footstep",
+        "脚步",
+        "木板",
+        "跑步",
+        "running",
+        "木地板",
+        "floor",
+        "planks"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Wood/Footsteps_Wood_Run/Footsteps_Wood_Run_09.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Wood/Footsteps_Wood_Run/Footsteps_Wood_Run_07.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Wood/Footsteps_Wood_Run/Footsteps_Wood_Run_10.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Wood/Footsteps_Wood_Run/Footsteps_Wood_Run_08.wav"
+      ],
+      "files": [
+        "foley_wood_run-01.wav",
+        "foley_wood_run-02.wav",
+        "foley_wood_run-03.wav",
+        "foley_wood_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_gravel_walk": {
+      "label": "碎石慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "walk",
+        "footstep",
+        "脚步",
+        "碎石",
+        "走路",
+        "walk",
+        "小石子",
+        "松散砾石",
+        "pebbles"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Gravel/Footsteps_Gravel_Walk/Footsteps_Gravel_Walk_09.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Gravel/Footsteps_Gravel_Walk/Footsteps_Gravel_Walk_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Gravel/Footsteps_Gravel_Walk/Footsteps_Gravel_Walk_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Gravel/Footsteps_Gravel_Walk/Footsteps_Gravel_Walk_07.wav"
+      ],
+      "files": [
+        "foley_gravel_walk-01.wav",
+        "foley_gravel_walk-02.wav",
+        "foley_gravel_walk-03.wav",
+        "foley_gravel_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_gravel_run": {
+      "label": "碎石奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "run",
+        "footstep",
+        "脚步",
+        "碎石",
+        "跑步",
+        "running",
+        "小石子",
+        "松散砾石",
+        "pebbles"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Gravel/Footsteps_Gravel_Run/Footsteps_Gravel_Run_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Gravel/Footsteps_Gravel_Run/Footsteps_Gravel_Run_10.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Gravel/Footsteps_Gravel_Run/Footsteps_Gravel_Run_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Gravel/Footsteps_Gravel_Run/Footsteps_Gravel_Run_07.wav"
+      ],
+      "files": [
+        "foley_gravel_run-01.wav",
+        "foley_gravel_run-02.wav",
+        "foley_gravel_run-03.wav",
+        "foley_gravel_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_rock_walk": {
+      "label": "岩石慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "rock",
+        "walk",
+        "footstep",
+        "脚步",
+        "岩石",
+        "走路",
+        "walk",
+        "石面",
+        "石地",
+        "stone"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Rock/Footsteps_Rock_Walk/Footsteps_Rock_Walk_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Rock/Footsteps_Rock_Walk/Footsteps_Rock_Walk_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Rock/Footsteps_Rock_Walk/Footsteps_Rock_Walk_06.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Rock/Footsteps_Rock_Walk/Footsteps_Rock_Walk_01.wav"
+      ],
+      "files": [
+        "foley_rock_walk-01.wav",
+        "foley_rock_walk-02.wav",
+        "foley_rock_walk-03.wav",
+        "foley_rock_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_rock_run": {
+      "label": "岩石奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "rock",
+        "run",
+        "footstep",
+        "脚步",
+        "岩石",
+        "跑步",
+        "running",
+        "石面",
+        "石地",
+        "stone"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Rock/Footsteps_Rock_Run/Footsteps_Rock_Run_08.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Rock/Footsteps_Rock_Run/Footsteps_Rock_Run_07.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Rock/Footsteps_Rock_Run/Footsteps_Rock_Run_10.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Rock/Footsteps_Rock_Run/Footsteps_Rock_Run_06.wav"
+      ],
+      "files": [
+        "foley_rock_run-01.wav",
+        "foley_rock_run-02.wav",
+        "foley_rock_run-03.wav",
+        "foley_rock_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_snow_walk": {
+      "label": "雪地慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "snow",
+        "walk",
+        "footstep",
+        "脚步",
+        "雪地",
+        "走路",
+        "walk",
+        "雪面",
+        "雪",
+        "snowfield"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Walk/Footsteps_Snow_Walk_11.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Walk/Footsteps_Snow_Walk_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Walk/Footsteps_Snow_Walk_06.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Walk/Footsteps_Snow_Walk_12.wav"
+      ],
+      "files": [
+        "foley_snow_walk-01.wav",
+        "foley_snow_walk-02.wav",
+        "foley_snow_walk-03.wav",
+        "foley_snow_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_snow_run": {
+      "label": "雪地奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "snow",
+        "run",
+        "footstep",
+        "脚步",
+        "雪地",
+        "跑步",
+        "running",
+        "雪面",
+        "雪",
+        "snowfield"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Run/Footsteps_Snow_Run_07.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Run/Footsteps_Snow_Run_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Run/Footsteps_Snow_Run_08.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Run/Footsteps_Snow_Run_01.wav"
+      ],
+      "files": [
+        "foley_snow_run-01.wav",
+        "foley_snow_run-02.wav",
+        "foley_snow_run-03.wav",
+        "foley_snow_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_hard_snow_walk": {
+      "label": "硬雪慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "snow",
+        "hard",
+        "walk",
+        "footstep",
+        "脚步",
+        "硬雪",
+        "走路",
+        "walk",
+        "压实的雪",
+        "冻雪",
+        "packed",
+        "snow"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Walk/Footsteps_Snow_Hard_Walk_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Walk/Footsteps_Snow_Hard_Walk_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Walk/Footsteps_Snow_Hard_Walk_09.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Walk/Footsteps_Snow_Hard_Walk_07.wav"
+      ],
+      "files": [
+        "foley_hard_snow_walk-01.wav",
+        "foley_hard_snow_walk-02.wav",
+        "foley_hard_snow_walk-03.wav",
+        "foley_hard_snow_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_hard_snow_run": {
+      "label": "硬雪奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "snow",
+        "hard",
+        "run",
+        "footstep",
+        "脚步",
+        "硬雪",
+        "跑步",
+        "running",
+        "压实的雪",
+        "冻雪",
+        "packed",
+        "snow"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Run/Footsteps_Snow_Hard_Run_10.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Run/Footsteps_Snow_Hard_Run_09.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Run/Footsteps_Snow_Hard_Run_11.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Run/Footsteps_Snow_Hard_Run_06.wav"
+      ],
+      "files": [
+        "foley_hard_snow_run-01.wav",
+        "foley_hard_snow_run-02.wav",
+        "foley_hard_snow_run-03.wav",
+        "foley_hard_snow_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_leaves_walk": {
+      "label": "落叶慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "leaves",
+        "walk",
+        "footstep",
+        "脚步",
+        "落叶",
+        "走路",
+        "walk",
+        "林地",
+        "leaf"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Leaves/Footsteps_Leaves_Walk/Footsteps_Leaves_Walk_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Leaves/Footsteps_Leaves_Walk/Footsteps_Leaves_Walk_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Leaves/Footsteps_Leaves_Walk/Footsteps_Leaves_Walk_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Leaves/Footsteps_Leaves_Walk/Footsteps_Leaves_Walk_04.wav"
+      ],
+      "files": [
+        "foley_leaves_walk-01.wav",
+        "foley_leaves_walk-02.wav",
+        "foley_leaves_walk-03.wav",
+        "foley_leaves_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_leaves_run": {
+      "label": "落叶奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "leaves",
+        "run",
+        "footstep",
+        "脚步",
+        "落叶",
+        "跑步",
+        "running",
+        "林地",
+        "leaf"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Leaves/Footsteps_Leaves_Run/Footsteps_Leaves_Run_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Leaves/Footsteps_Leaves_Run/Footsteps_Leaves_Run_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Leaves/Footsteps_Leaves_Run/Footsteps_Leaves_Run_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Leaves/Footsteps_Leaves_Run/Footsteps_Leaves_Run_05.wav"
+      ],
+      "files": [
+        "foley_leaves_run-01.wav",
+        "foley_leaves_run-02.wav",
+        "foley_leaves_run-03.wav",
+        "foley_leaves_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_tile_walk": {
+      "label": "瓷砖慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "tile",
+        "walk",
+        "footstep",
+        "脚步",
+        "瓷砖",
+        "走路",
+        "walk",
+        "硬地",
+        "走廊",
+        "floor"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_08.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Tile/Footsteps_Tile_Walk/Footsteps_Tile_Walk_01.wav"
+      ],
+      "files": [
+        "foley_tile_walk-01.wav",
+        "foley_tile_walk-02.wav",
+        "foley_tile_walk-03.wav",
+        "foley_tile_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_grass_jump": {
+      "label": "草地起跳",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "grass",
+        "jump",
+        "footstep",
+        "脚步",
+        "草地",
+        "跳跃",
+        "蹬地",
+        "起飞",
+        "takeoff",
+        "jump",
+        "start",
+        "草坪",
+        "lawn"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Jump/Footsteps_Grass_Jump_Start_06.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Jump/Footsteps_Grass_Jump_Start_09.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Jump/Footsteps_Grass_Jump_Start_08.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Jump/Footsteps_Grass_Jump_Start_10.wav"
+      ],
+      "files": [
+        "foley_grass_jump-01.wav",
+        "foley_grass_jump-02.wav",
+        "foley_grass_jump-03.wav",
+        "foley_grass_jump-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_grass_land": {
+      "label": "草地落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "grass",
+        "land",
+        "footstep",
+        "脚步",
+        "草地",
+        "跳跃",
+        "着地",
+        "落下",
+        "impact",
+        "jump",
+        "landing",
+        "草坪",
+        "lawn"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Jump/Footsteps_Grass_Jump_Land_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Jump/Footsteps_Grass_Jump_Land_07.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Jump/Footsteps_Grass_Jump_Land_08.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Grass/Footsteps_Grass_Jump/Footsteps_Grass_Jump_Land_01.wav"
+      ],
+      "files": [
+        "foley_grass_land-01.wav",
+        "foley_grass_land-02.wav",
+        "foley_grass_land-03.wav",
+        "foley_grass_land-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_metal_jump": {
+      "label": "金属板起跳",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "metalv1",
+        "jump",
+        "footstep",
+        "脚步",
+        "金属板",
+        "跳跃",
+        "蹬地",
+        "起飞",
+        "takeoff",
+        "jump",
+        "start",
+        "金属",
+        "metal",
+        "walkway"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Jump/Footsteps_MetalV1_Jump_Start_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Jump/Footsteps_MetalV1_Jump_Start_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Jump/Footsteps_MetalV1_Jump_Start_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Metal/Footsteps_Metal_Jump/Footsteps_MetalV1_Jump_Start_01.wav"
+      ],
+      "files": [
+        "foley_metal_jump-01.wav",
+        "foley_metal_jump-02.wav",
+        "foley_metal_jump-03.wav",
+        "foley_metal_jump-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_hard_snow_jump": {
+      "label": "硬雪起跳",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "snow",
+        "hard",
+        "jump",
+        "footstep",
+        "脚步",
+        "硬雪",
+        "跳跃",
+        "蹬地",
+        "起飞",
+        "takeoff",
+        "jump",
+        "start",
+        "冻雪",
+        "压实的雪",
+        "packed",
+        "snow"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Jump/Footsteps_Snow_Hard_Jump_Start_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Jump/Footsteps_Snow_Hard_Jump_Start_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Jump/Footsteps_Snow_Hard_Jump_Start_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Snow/Footsteps_Snow_Jump/Footsteps_Snow_Hard_Jump_Start_01.wav"
+      ],
+      "files": [
+        "foley_hard_snow_jump-01.wav",
+        "foley_hard_snow_jump-02.wav",
+        "foley_hard_snow_jump-03.wav",
+        "foley_hard_snow_jump-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_sand_run": {
+      "label": "沙地奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "sand",
+        "run",
+        "footstep",
+        "脚步",
+        "沙地",
+        "脚步",
+        "跑步",
+        "running",
+        "沙滩",
+        "海滩",
+        "beach"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Run/Footsteps_Sand_Run_08.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Run/Footsteps_Sand_Run_19.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Run/Footsteps_Sand_Run_07.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Run/Footsteps_Sand_Run_12.wav"
+      ],
+      "files": [
+        "foley_sand_run-01.wav",
+        "foley_sand_run-02.wav",
+        "foley_sand_run-03.wav",
+        "foley_sand_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_sand_jump": {
+      "label": "沙地起跳",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "sand",
+        "jump",
+        "footstep",
+        "脚步",
+        "沙地",
+        "跳跃",
+        "蹬地",
+        "起飞",
+        "takeoff",
+        "jump",
+        "start",
+        "沙滩",
+        "海滩",
+        "beach"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Jump/Footsteps_Sand_Jump_Start_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Jump/Footsteps_Sand_Jump_Start_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Jump/Footsteps_Sand_Jump_Start_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Jump/Footsteps_Sand_Jump_Start_04.wav"
+      ],
+      "files": [
+        "foley_sand_jump-01.wav",
+        "foley_sand_jump-02.wav",
+        "foley_sand_jump-03.wav",
+        "foley_sand_jump-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_sand_land": {
+      "label": "沙地落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "sand",
+        "land",
+        "footstep",
+        "脚步",
+        "沙地",
+        "跳跃",
+        "着地",
+        "落下",
+        "impact",
+        "jump",
+        "landing",
+        "沙滩",
+        "海滩",
+        "beach"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Jump/Footsteps_Sand_Jump_Land_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Jump/Footsteps_Sand_Jump_Land_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Jump/Footsteps_Sand_Jump_Land_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Sand/Footsteps_Sand_Jump/Footsteps_Sand_Jump_Land_03.wav"
+      ],
+      "files": [
+        "foley_sand_land-01.wav",
+        "foley_sand_land-02.wav",
+        "foley_sand_land-03.wav",
+        "foley_sand_land-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_pebble_walk": {
+      "label": "黑卵石慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "black",
+        "pebble",
+        "walk",
+        "footstep",
+        "脚步",
+        "黑卵石",
+        "脚步",
+        "行走",
+        "walking",
+        "卵石滩",
+        "鹅卵石",
+        "黑石",
+        "beach"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Black_Pebble_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Black_Pebble_Mono_09.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Black_Pebble_Mono_03.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Black_Pebble_Mono_05.wav"
+      ],
+      "files": [
+        "foley_pebble_walk-01.wav",
+        "foley_pebble_walk-02.wav",
+        "foley_pebble_walk-03.wav",
+        "foley_pebble_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_pebble_jump": {
+      "label": "黑卵石起跳",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "black",
+        "pebble",
+        "jump",
+        "footstep",
+        "脚步",
+        "黑卵石",
+        "跳跃",
+        "蹬地",
+        "起飞",
+        "takeoff",
+        "jump",
+        "start",
+        "卵石滩",
+        "鹅卵石",
+        "黑石",
+        "beach"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Black_Pebble_Mono_03.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Black_Pebble_Mono_01.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Black_Pebble_Mono_05.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Black_Pebble_Mono_02.wav"
+      ],
+      "files": [
+        "foley_pebble_jump-01.wav",
+        "foley_pebble_jump-02.wav",
+        "foley_pebble_jump-03.wav",
+        "foley_pebble_jump-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_pebble_land": {
+      "label": "黑卵石落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "black",
+        "pebble",
+        "land",
+        "footstep",
+        "脚步",
+        "黑卵石",
+        "跳跃",
+        "着地",
+        "落下",
+        "impact",
+        "jump",
+        "landing",
+        "卵石滩",
+        "鹅卵石",
+        "黑石",
+        "beach"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Black_Pebble_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Black_Pebble_Mono_05.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Black_Pebble_Mono_02.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Black_Pebble_Mono_01.wav"
+      ],
+      "files": [
+        "foley_pebble_land-01.wav",
+        "foley_pebble_land-02.wav",
+        "foley_pebble_land-03.wav",
+        "foley_pebble_land-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_frost_run": {
+      "label": "冻砾石奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "frozen",
+        "run",
+        "footstep",
+        "脚步",
+        "冻砾石",
+        "脚步",
+        "跑步",
+        "running",
+        "冰面",
+        "冻土",
+        "碎石"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Gravel_Frozen_Mono_03.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Gravel_Frozen_Mono_01.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Gravel_Frozen_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Gravel_Frozen_Mono_09.wav"
+      ],
+      "files": [
+        "foley_frost_run-01.wav",
+        "foley_frost_run-02.wav",
+        "foley_frost_run-03.wav",
+        "foley_frost_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_frost_jump": {
+      "label": "冻砾石起跳",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "frozen",
+        "jump",
+        "footstep",
+        "脚步",
+        "冻砾石",
+        "跳跃",
+        "蹬地",
+        "起飞",
+        "takeoff",
+        "jump",
+        "start",
+        "冰面",
+        "冻土",
+        "碎石"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Gravel_Frozen_Mono_02.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Gravel_Frozen_Mono_01.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Gravel_Frozen_Mono_05.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Gravel_Frozen_Mono_03.wav"
+      ],
+      "files": [
+        "foley_frost_jump-01.wav",
+        "foley_frost_jump-02.wav",
+        "foley_frost_jump-03.wav",
+        "foley_frost_jump-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_frost_land": {
+      "label": "冻砾石落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "frozen",
+        "land",
+        "footstep",
+        "脚步",
+        "冻砾石",
+        "跳跃",
+        "着地",
+        "落下",
+        "impact",
+        "jump",
+        "landing",
+        "冰面",
+        "冻土",
+        "碎石"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Gravel_Frozen_Mono_03.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Gravel_Frozen_Mono_01.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Gravel_Frozen_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Gravel_Frozen_Mono_02.wav"
+      ],
+      "files": [
+        "foley_frost_land-01.wav",
+        "foley_frost_land-02.wav",
+        "foley_frost_land-03.wav",
+        "foley_frost_land-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_wet_gravel_walk": {
+      "label": "湿砾石慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "wet",
+        "walk",
+        "footstep",
+        "脚步",
+        "湿砾石",
+        "脚步",
+        "行走",
+        "walking",
+        "湿地",
+        "雨后",
+        "碎石"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Gravel_Wet_Mono_10.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Gravel_Wet_Mono_01.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Gravel_Wet_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Walk/Footsteps_Iceland_Walk_Gravel_Wet_Mono_03.wav"
+      ],
+      "files": [
+        "foley_wet_gravel_walk-01.wav",
+        "foley_wet_gravel_walk-02.wav",
+        "foley_wet_gravel_walk-03.wav",
+        "foley_wet_gravel_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_wet_gravel_run": {
+      "label": "湿砾石奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "wet",
+        "run",
+        "footstep",
+        "脚步",
+        "湿砾石",
+        "脚步",
+        "跑步",
+        "running",
+        "湿地",
+        "雨后",
+        "碎石"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Gravel_Wet_Mono_06.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Gravel_Wet_Mono_02.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Gravel_Wet_Mono_05.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Run/Footsteps_Iceland_Run_Gravel_Wet_Mono_09.wav"
+      ],
+      "files": [
+        "foley_wet_gravel_run-01.wav",
+        "foley_wet_gravel_run-02.wav",
+        "foley_wet_gravel_run-03.wav",
+        "foley_wet_gravel_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_wet_gravel_jump": {
+      "label": "湿砾石起跳",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "wet",
+        "jump",
+        "footstep",
+        "脚步",
+        "湿砾石",
+        "跳跃",
+        "蹬地",
+        "起飞",
+        "takeoff",
+        "jump",
+        "start",
+        "湿地",
+        "雨后",
+        "碎石"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Gravel_Wet_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Gravel_Wet_Mono_02.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Gravel_Wet_Mono_03.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Start_Gravel_Wet_Mono_05.wav"
+      ],
+      "files": [
+        "foley_wet_gravel_jump-01.wav",
+        "foley_wet_gravel_jump-02.wav",
+        "foley_wet_gravel_jump-03.wav",
+        "foley_wet_gravel_jump-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_wet_gravel_land": {
+      "label": "湿砾石落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "gravel",
+        "wet",
+        "land",
+        "footstep",
+        "脚步",
+        "湿砾石",
+        "跳跃",
+        "着地",
+        "落下",
+        "impact",
+        "jump",
+        "landing",
+        "湿地",
+        "雨后",
+        "碎石"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Gravel_Wet_Mono_03.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Gravel_Wet_Mono_04.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Gravel_Wet_Mono_02.wav",
+        "Essentials_Series_NOX_SOUND/Iceland_Packs_NOX_SOUND/Iceland_Footsteps_Pack_NOX_SOUND/Footsteps_Iceland_Jump/Footsteps_Iceland_Jump_Land_Gravel_Wet_Mono_01.wav"
+      ],
+      "files": [
+        "foley_wet_gravel_land-01.wav",
+        "foley_wet_gravel_land-02.wav",
+        "foley_wet_gravel_land-03.wav",
+        "foley_wet_gravel_land-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_mud_walk": {
+      "label": "泥地慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "mud",
+        "walk",
+        "footstep",
+        "脚步",
+        "泥地",
+        "脚步",
+        "行走",
+        "walking",
+        "泥土",
+        "泥浆",
+        "泥泞",
+        "swamp"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Walk/Footsteps_Mud_Walk_10.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Walk/Footsteps_Mud_Walk_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Walk/Footsteps_Mud_Walk_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Walk/Footsteps_Mud_Walk_08.wav"
+      ],
+      "files": [
+        "foley_mud_walk-01.wav",
+        "foley_mud_walk-02.wav",
+        "foley_mud_walk-03.wav",
+        "foley_mud_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_mud_run": {
+      "label": "泥地奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "mud",
+        "run",
+        "footstep",
+        "脚步",
+        "泥地",
+        "脚步",
+        "跑步",
+        "running",
+        "泥土",
+        "泥浆",
+        "泥泞",
+        "swamp"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Run/Footsteps_Mud_Run_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Run/Footsteps_Mud_Run_03.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Run/Footsteps_Mud_Run_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Run/Footsteps_Mud_Run_07.wav"
+      ],
+      "files": [
+        "foley_mud_run-01.wav",
+        "foley_mud_run-02.wav",
+        "foley_mud_run-03.wav",
+        "foley_mud_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_mud_land": {
+      "label": "泥地落地",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "mud",
+        "land",
+        "footstep",
+        "脚步",
+        "泥地",
+        "跳跃",
+        "着地",
+        "落下",
+        "impact",
+        "jump",
+        "landing",
+        "泥土",
+        "泥浆",
+        "泥泞",
+        "swamp"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Jump/Footsteps_Mud_Jump_Land_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Jump/Footsteps_Mud_Jump_Land_05.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Jump/Footsteps_Mud_Jump_Land_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Mud/Footsteps_Mud_Jump/Footsteps_Mud_Jump_Land_04.wav"
+      ],
+      "files": [
+        "foley_mud_land-01.wav",
+        "foley_mud_land-02.wav",
+        "foley_mud_land-03.wav",
+        "foley_mud_land-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_pool_walk": {
+      "label": "浅水慢步",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "water",
+        "walk",
+        "footstep",
+        "脚步",
+        "浅水",
+        "脚步",
+        "行走",
+        "walking",
+        "水坑",
+        "水洼",
+        "水花",
+        "puddle",
+        "splash",
+        "pool"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Walk/Footsteps_WaterV1_Walk_06.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Walk/Footsteps_WaterV1_Walk_10.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Walk/Footsteps_WaterV1_Walk_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Walk/Footsteps_WaterV1_Walk_05.wav"
+      ],
+      "files": [
+        "foley_pool_walk-01.wav",
+        "foley_pool_walk-02.wav",
+        "foley_pool_walk-03.wav",
+        "foley_pool_walk-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
+    },
+    "foley_pool_run": {
+      "label": "浅水奔跑",
+      "group": "foley",
+      "tags": [
+        "步态",
+        "water",
+        "run",
+        "footstep",
+        "脚步",
+        "浅水",
+        "脚步",
+        "跑步",
+        "running",
+        "水坑",
+        "水洼",
+        "水花",
+        "puddle",
+        "splash",
+        "pool"
+      ],
+      "originals": [
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Run/Footsteps_Water_Run_04.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Run/Footsteps_Water_Run_01.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Run/Footsteps_Water_Run_02.wav",
+        "Essentials_Series_NOX_SOUND/Footsteps_Essentials_NOX_SOUND/Footsteps_Water/Footsteps_Water_Run/Footsteps_Water_Run_03.wav"
+      ],
+      "files": [
+        "foley_pool_run-01.wav",
+        "foley_pool_run-02.wav",
+        "foley_pool_run-03.wav",
+        "foley_pool_run-04.wav"
+      ],
+      "sources": [
+        "foley-steps-outdoor"
+      ],
+      "gain": 0.56,
+      "pitch": 0,
+      "voices": 4,
+      "cooldown": 0.05,
+      "priority": 2
     }
   }
 }

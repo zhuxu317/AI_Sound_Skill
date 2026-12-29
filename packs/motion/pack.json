@@ -109,6 +109,1469 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "checked": "2026-12-15",
       "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-doors": {
+      "title": "Door Open, Door Close Set",
+      "author": "qubodup",
+      "url": "https://opengameart.org/content/door-open-door-close-set",
+      "archive": "qubodup-DoorSet.7z",
+      "archive_url": "https://opengameart.org/sites/default/files/qubodup-DoorSet.7z",
+      "sha256": "88502c82451a646fa4bc1b9021a26bbd3441b2850a613784a05336067b11a25d",
+      "license_evidence": "CC0 on creator page. Attribution requested as qubodup. Uses the lossless FLAC files, not the Ogg copies.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-owl-fx": {
+      "title": "Sound Effects Pack",
+      "author": "OwlishMedia",
+      "url": "https://opengameart.org/node/86682",
+      "archive": "Owlish Media Sound Effects.zip",
+      "archive_url": "https://opengameart.org/sites/default/files/Owlish%20Media%20Sound%20Effects.zip",
+      "sha256": "57d7059fe2c0ea5f47c7554ace22a538ea22ab40bfc0906b71aa259afffd3d18",
+      "license_evidence": "CC0 on the creator page. Author-recorded sounds. Uses only recordings from the Paper, Water and Cloth, Rustle directories.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1502": {
+      "title": "Electric car window, opening #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/electric-car-window-opening-1-s1502.html",
+      "files": {
+        "1502.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1502.wav",
+          "sha256": "379deafa9e806bc426f013aef3ee76daf40e66046794ee81abaa947831c21b4b"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3512": {
+      "title": "Power window rolled down.",
+      "author": "Le tiroir du fond",
+      "url": "https://bigsoundbank.com/power-window-rolled-down--s3512.html",
+      "files": {
+        "3512.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3512.wav",
+          "sha256": "7cc64c5d6e298be356dcb8363f8ae69f24a88c2a91f7f99fb1cce70459e0d083"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Le tiroir du fond, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1503": {
+      "title": "Electric car window, closing #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/electric-car-window-closing-1-s1503.html",
+      "files": {
+        "1503.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1503.wav",
+          "sha256": "f508aa64556ae03fb78dc104c1737208dccd318fa21850dd17513ebe37e440fe"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3511": {
+      "title": "Power window raised",
+      "author": "Le tiroir du fond",
+      "url": "https://bigsoundbank.com/power-window-raised-s3511.html",
+      "files": {
+        "3511.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3511.wav",
+          "sha256": "e17af89419494d3bc7f3e854f6b093aebb38cabb9f40b1a78d0f91fbeb830fa8"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Le tiroir du fond, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1525": {
+      "title": "Car trunk #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/car-trunk-2-s1525.html",
+      "files": {
+        "1525.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1525.wav",
+          "sha256": "2a8c5eda657c59d762b78b1b71f4ed6462dc73b666db1e3beced5193e650419a"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1512": {
+      "title": "Car trunk #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/car-trunk-1-s1512.html",
+      "files": {
+        "1512.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1512.wav",
+          "sha256": "0bd61924686a2331c8302a39797ad69577d5c7bdc3d74fce43c8947090f00ce9"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3100": {
+      "title": "Handbrake, activated #1",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/handbrake-activated-1-s3100.html",
+      "files": {
+        "3100.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3100.wav",
+          "sha256": "713feae17a7407b3072209b00c81e529852005245a94e73ca11bb94fc249f0e1"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3111": {
+      "title": "Windshield wipers, slow #2",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/windshield-wipers-slow-2-s3111.html",
+      "files": {
+        "3111.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3111.wav",
+          "sha256": "dab857eb71b9cbd3f2fe9bf5a5a30662bbdc688f9d3f70e99e2dc994b0ba858b"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0896": {
+      "title": "Ford Courier Engine",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ford-courier-engine-s0896.html",
+      "files": {
+        "0896.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0896.wav",
+          "sha256": "118724b27f95d26def7ea2a1f28f4a8917b6bae5e562dd632cc128f6c51c4f46"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0967": {
+      "title": "Big diesel engine",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/big-diesel-engine-s0967.html",
+      "files": {
+        "0967.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0967.wav",
+          "sha256": "84349d8a6ef95cb790be9099bf5bdc3fcf271c0ee73cc2a2fbc4b829623fbb64"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-horn": {
+      "title": "Car Horn",
+      "author": "15HPanska_Ruttner_Jan",
+      "url": "https://commons.wikimedia.org/wiki/File:Car_Horn.wav",
+      "files": {
+        "Car_Horn.wav": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Car_Horn.wav",
+          "sha256": "f44a161267e00c374ea6670292e70491e18f7c49a9448fc3a96960525adcfeb6"
+        }
+      },
+      "original_page": "https://freesound.org/people/15HPanska_Ruttner_Jan/sounds/461679/",
+      "license_evidence": "CC0 on both the Commons WAV page and the original Freesound recording by the credited author. Recording position unspecified. Grouped by the reflected sound.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0008": {
+      "title": "Scissors",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/scissors-s0008.html",
+      "files": {
+        "0008.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0008.wav",
+          "sha256": "1a50eb2df0add84de0de699379dc6f6ffb5739822575a8ec5a625f06dc3874b4"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1251": {
+      "title": "News Paper, Manipulations",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/news-paper-manipulations-s1251.html",
+      "files": {
+        "1251.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1251.wav",
+          "sha256": "03173ee8e0ed9665d4523030465b9c196271b2f9ea1073e81da730a3c1700d21"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0794": {
+      "title": "Small ratchet",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/small-ratchet-s0794.html",
+      "files": {
+        "0794.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0794.wav",
+          "sha256": "73514f00fe02898aaa4f02b4fa165696be77629cf09f5a70a1a421600e8b354f"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0029": {
+      "title": "Computer mouse",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/computer-mouse-s0029.html",
+      "files": {
+        "0029.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0029.wav",
+          "sha256": "bc62304b9aa40f92b46343c35b41cd18f9396f17fbb7cdf44da26c5bfa05d9e3"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1539": {
+      "title": "Barn lock, unlocking",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/barn-lock-unlocking-s1539.html",
+      "files": {
+        "1539.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1539.wav",
+          "sha256": "83b64245784ca802c7c623d372295bc9e2dea57dbf0349e11cc62bc843e8a7cc"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2836": {
+      "title": "Typewriter #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/typewriter-3-s2836.html",
+      "files": {
+        "2836.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2836.wav",
+          "sha256": "c280aac0150d9ce6f8a5e41aabc2dd6fd51dceaf3219800e4c3bb33a4fb31c41"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2839": {
+      "title": "Typewriter #6",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/typewriter-6-s2839.html",
+      "files": {
+        "2839.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2839.wav",
+          "sha256": "f759ee9d6305402314c189d10ea74b993cb6fe500e6dd30e7b395b0d08861529"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0721": {
+      "title": "Vacuum - on and off",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/vacuum-on-and-off-s0721.html",
+      "files": {
+        "0721.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0721.wav",
+          "sha256": "59254e08f6e3b064ff79c6b26a73e3fd3027f5d784b75bdf0216a306a2c8eb1e"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1630": {
+      "title": "Microwave oven #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/microwave-oven-2-s1630.html",
+      "files": {
+        "1630.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1630.wav",
+          "sha256": "a838ca8c5e8c4d3b4c30f9dcce989fe3c689e0f99c1def1049bda1196ad52d88"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1108": {
+      "title": "Hammer fall on concrete",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/hammer-fall-on-concrete-s1108.html",
+      "files": {
+        "1108.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1108.wav",
+          "sha256": "f96371117b02a6a70f643aee72d554e91cb733c7e339ac76285777deb353fb17"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1540": {
+      "title": "Barn lock, locking",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/barn-lock-locking-s1540.html",
+      "files": {
+        "1540.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1540.wav",
+          "sha256": "4d238d86f1bf7e16d96f41a04953ad2973fc4d56132d89c1b5636b627f2bea81"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-vhs": {
+      "title": "VHS SFX",
+      "author": "Gravy59",
+      "url": "https://commons.wikimedia.org/wiki/File:VHS_SFX.flac",
+      "files": {
+        "VHS_SFX.flac": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/VHS_SFX.flac",
+          "sha256": "c4eadcbab278ddc70bf88f2de989986a3d27983d11729dcd08173f37d33cdbfc"
+        }
+      },
+      "license_evidence": "Creator-uploaded recording marked own work and CC0 1.0 on Wikimedia Commons. Only the early mechanical action is used.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0613": {
+      "title": "Pen click",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/pen-click-s0613.html",
+      "files": {
+        "0613.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0613.wav",
+          "sha256": "5f889e7d334cd63501534d1bd6d0e28dc8362e18d920ded73fa0bc60bdad1752"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0810": {
+      "title": "Clicks pen",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/clicks-pen-s0810.html",
+      "files": {
+        "0810.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0810.wav",
+          "sha256": "5701590cfef3d7f810313bcfc4d3ab855694482a91ffde9d5d60552eb7ea3ddc"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0026": {
+      "title": "Electric switch",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/electric-switch-s0026.html",
+      "files": {
+        "0026.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0026.wav",
+          "sha256": "836d737af5128b7f4a975062e7360df5f777871070d1dac6d8686bb5e5b37ef8"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0540": {
+      "title": "Old switch",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/old-switch-s0540.html",
+      "files": {
+        "0540.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0540.wav",
+          "sha256": "cc3e8616f03787e463e14c112c02d02aa3dc8c733bf9a0cdab3369a472049ae8"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0792": {
+      "title": "Metal drawer #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/metal-drawers-1-s0792.html",
+      "files": {
+        "0792.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0792.wav",
+          "sha256": "e36ac45de0670227968b1629d161be6ada2e669a7e55a08c2f26970bc9a8fa58"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0793": {
+      "title": "Metal drawer #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/metal-drawers-2-s0793.html",
+      "files": {
+        "0793.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0793.wav",
+          "sha256": "f3a04b4e4dea3a2e2dc64d31d0abb697617db6a9670961988b067818df50d507"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page identifies Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0319": {
+      "title": "Knock on a Glass Door #1",
+      "author": "DavidGreck",
+      "url": "https://bigsoundbank.com/knock-on-a-glass-door-1-s0319.html",
+      "files": {
+        "0319.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0319.wav",
+          "sha256": "14bb1363b43437788a96af100e1e674a7016031cac267cdcd99de84fdff95a78"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits DavidGreck, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0320": {
+      "title": "Knock on a Glass Door #2",
+      "author": "DavidGreck",
+      "url": "https://bigsoundbank.com/knock-on-the-glass-door-2-s0320.html",
+      "files": {
+        "0320.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0320.wav",
+          "sha256": "b5bb63218b1453ce075354bd1b0c794612a488db421c062a2956162150ee269b"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits DavidGreck, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1189": {
+      "title": "Large Plate, set on Table",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/large-plate-set-on-table-s1189.html",
+      "files": {
+        "1189.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1189.wav",
+          "sha256": "3ab52dbcdf11b5faba0e489c2decf5544a87b8213d7bfa956742182620664d2b"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1190": {
+      "title": "Small plate, set on table",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/small-plate-set-on-table-s1190.html",
+      "files": {
+        "1190.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1190.wav",
+          "sha256": "62f52d88cabc20c4b433c2efe75d09b2131d5cf0ef05edbfb88261628b35b45f"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1183": {
+      "title": "6 large plates taken in hands #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/6-large-plates-taken-in-hands-1-s1183.html",
+      "files": {
+        "1183.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1183.wav",
+          "sha256": "48fdb5418494fc9900b7a04a7a3b86c2eba5d55c54cf79f034cf028bf9953a27"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1186": {
+      "title": "6 large plates taken in hands #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/6-large-plates-taken-in-hands-2-s1186.html",
+      "files": {
+        "1186.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1186.wav",
+          "sha256": "cc658257db2b405663dd4cc161f0696692a9162ff29a0c63ab1035f70b8de4fa"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1184": {
+      "title": "6 small plates taken in hands #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/6-small-plates-taken-in-hands-1-s1184.html",
+      "files": {
+        "1184.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1184.wav",
+          "sha256": "3952caf0f40fe14e83af0761fa92b3b55204ef2688f90eaeda2d1b2902551501"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1185": {
+      "title": "6 small plates taken in hands #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/6-small-plates-taken-in-hands-2-s1185.html",
+      "files": {
+        "1185.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1185.wav",
+          "sha256": "bd7306c4e8ac66fa3f0b25f0aef298c62bd65d5866e06fe45c020177262b1490"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1193": {
+      "title": "Cutlery, Manipulations on Plate",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/cutlery-manipulations-on-plate-s1193.html",
+      "files": {
+        "1193.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1193.wav",
+          "sha256": "83a6494d915ba94b1531f2c70fcfa758785d174118c726f86fcc8a6b1e793cb5"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1196": {
+      "title": "Teaspoon, handled on a plate",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/teaspoon-handled-on-a-plate-s1196.html",
+      "files": {
+        "1196.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1196.wav",
+          "sha256": "615f625a3199dd36d3824e8edb5b6eeba95006660aa7747ce61660da3cce3713"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1641": {
+      "title": "Sweeping broken plates",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/sweeping-broken-plates-s1641.html",
+      "files": {
+        "1641.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1641.wav",
+          "sha256": "3c778eeb598e078ded0e66d14ef1915785348a39d3a1995cfdced5052720be55"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1642": {
+      "title": "Sweeping broken plate",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/sweeping-broken-plate-s1642.html",
+      "files": {
+        "1642.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1642.wav",
+          "sha256": "c22db54b44b0a521b95d520ce67a5f5a3750b53ff45698069d6295e787989108"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2123": {
+      "title": "Ice cubes in a glass #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ice-cubes-in-a-glass-1-s2123.html",
+      "files": {
+        "2123.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2123.wav",
+          "sha256": "a586927702750003d6d148b8909b6527378eb6c8ea7121223daf52b50860b071"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2124": {
+      "title": "Ice cubes in a glass #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ice-cubes-in-a-glass-2-s2124.html",
+      "files": {
+        "2124.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2124.wav",
+          "sha256": "902250c9ae9c039c9140736629987d33bec2c50de507d17b1e13ca250edca34a"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2125": {
+      "title": "Ice cubes in a glass #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ice-cubes-in-a-glass-3-s2125.html",
+      "files": {
+        "2125.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2125.wav",
+          "sha256": "7ee7f28f33a2f8607978c1e7ec892d0311dd68dd75cf36c0c352949b65a6163c"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2128": {
+      "title": "Ice cubes in a glass #6",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ice-cubes-in-a-glass-6-s2128.html",
+      "files": {
+        "2128.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2128.wav",
+          "sha256": "7e2066725068834031147d8cb84361f92628cf0011230ba347e7420ab4b0e1f4"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3312": {
+      "title": "Hot Water in Mug #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/hot-water-in-mug-2-s3312.html",
+      "files": {
+        "3312.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3312.wav",
+          "sha256": "4df4279a189e04e08e5b04797972812b6b84bc9f0eab2f6a91686f61e7763c2b"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3313": {
+      "title": "Room-temperature water in a mug #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/room-temperature-water-in-a-mug-1-s3313.html",
+      "files": {
+        "3313.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3313.wav",
+          "sha256": "bd7a0e7c590d529549b6752a0d72d8d541d83b854ef131273bf8bdbca61a0c30"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3314": {
+      "title": "Cold Water in a Mug #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/cold-water-in-a-mug-2-s3314.html",
+      "files": {
+        "3314.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3314.wav",
+          "sha256": "030de9af1b9338b8fff7e5f4b3e41efc0417a00343c7f18b8897af7cfd9bcdd5"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0775": {
+      "title": "Plastic bottle crushed #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/plastic-bottle-crushed-1-s0775.html",
+      "files": {
+        "0775.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0775.wav",
+          "sha256": "e8ba58e9d5832b887f0abf0d9f5ba28365082fc5730593258ad1d2009a0fc963"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0777": {
+      "title": "Plastic bottle crushed #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/plastic-bottle-crushed-3-s0777.html",
+      "files": {
+        "0777.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0777.wav",
+          "sha256": "ae677a69e5b99d53dcac3fc39df946fe6744e1fe1e48d86dcb5335bdf1f9ed50"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0355": {
+      "title": "Small chain #1",
+      "author": "DenisChardonnet",
+      "url": "https://bigsoundbank.com/small-chain-1-s0355.html",
+      "files": {
+        "0355.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0355.wav",
+          "sha256": "f931be0acefddee5b75e92036f7ae742933b784b09307b0d7163f45aa70e8464"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits DenisChardonnet, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0357": {
+      "title": "Small chain #3",
+      "author": "DenisChardonnet",
+      "url": "https://bigsoundbank.com/small-chain-3-s0357.html",
+      "files": {
+        "0357.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0357.wav",
+          "sha256": "a431c61d8bd3f572b63f5f1c517917c5ef0fb3040c44877e42ce064dd1619607"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits DenisChardonnet, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0615": {
+      "title": "Small chain #5",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/small-chain-5-s0615.html",
+      "files": {
+        "0615.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0615.wav",
+          "sha256": "348afc9dff2451e8e1f2c061070a460e3f7486ed31d9db64d4d46aad57291cd9"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3325": {
+      "title": "Zipper #10",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/zipper-10-s3325.html",
+      "files": {
+        "3325.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3325.wav",
+          "sha256": "d84fcfcc71b3c483a87d70b3a55908926a500cb182f3e56b83c8e5db9a20447b"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3326": {
+      "title": "Zipper #11",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/zipper-11-s3326.html",
+      "files": {
+        "3326.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3326.wav",
+          "sha256": "2f70bdb6d633140f01aafcd1e00b49e02cdab22979bc1d6350c736ef78ed65d7"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3327": {
+      "title": "Zipper #12",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/zipper-12-s3327.html",
+      "files": {
+        "3327.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3327.wav",
+          "sha256": "196e0be921b1d2ef946cf23f7815d5f7dcdbb8e4e1a1ec7eb68e7d25bdc91680"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3328": {
+      "title": "Zipper #13",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/zipper-13-s3328.html",
+      "files": {
+        "3328.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3328.wav",
+          "sha256": "d7580e16c306ce14cfd42fffa09d932f890fd84c942078a9a239e640335ef4c9"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3330": {
+      "title": "Zipper #15",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/zipper-15-s3330.html",
+      "files": {
+        "3330.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3330.wav",
+          "sha256": "e6e821cfdd2e800056d7dabf9c51d19d3459c62cd9aaebc4ca70d77a86a28b35"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2236": {
+      "title": "Ping-pong ball, bounce #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ping-pong-ball-bounce-1-s2236.html",
+      "files": {
+        "2236.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2236.wav",
+          "sha256": "e67697b29bbca413d1a380f0e9c70e16af1a5f1231068fa94f5546cb018d4543"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2237": {
+      "title": "Ping-pong ball, bounce #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ping-pong-ball-bounce-2-s2237.html",
+      "files": {
+        "2237.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2237.wav",
+          "sha256": "ce2e1a66985df3cf54a7895e9821c66ba858dd0dfb7477728b0c89f90821cbf3"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2238": {
+      "title": "Ping-pong ball, bounce #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ping-pong-ball-bounce-3-s2238.html",
+      "files": {
+        "2238.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2238.wav",
+          "sha256": "0e6e670a8f8fa6c65990f5856bbb13f3b0c9369baa8b0e861c9bb3da5e26191a"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2239": {
+      "title": "Ping-pong ball, bounce #4",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ping-pong-ball-bounce-4-s2239.html",
+      "files": {
+        "2239.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2239.wav",
+          "sha256": "43b43ea6021de0cacd7684642a8a661fe45b501f006d1ab37416c2b2ed3a9358"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2240": {
+      "title": "Glass ball, bounce #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/glass-ball-bounce-1-s2240.html",
+      "files": {
+        "2240.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2240.wav",
+          "sha256": "26cf205217c0455efb01846c74b40c6f15c53b98e5e2f2f698136ac24eafaaca"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2241": {
+      "title": "Glass ball, bounce #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/glass-ball-bounce-2-s2241.html",
+      "files": {
+        "2241.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2241.wav",
+          "sha256": "d33f6bdab7519f170721a047d2529ed9af0a7816bb89ad3eaf8b5da36d05ab20"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2242": {
+      "title": "Metal ball, bounce #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/metal-ball-bounce-1-s2242.html",
+      "files": {
+        "2242.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2242.wav",
+          "sha256": "b1f6ebf8df2c90774b3d79a0427ba65a35983a7c1fd406c27408312286df14e4"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-2243": {
+      "title": "Metal ball, bounce #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/metal-ball-bounce-2-s2243.html",
+      "files": {
+        "2243.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2243.wav",
+          "sha256": "18137e3721c671814ce97846fadf49cbd30c7b8fe28bd772268ab81657cee5f7"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0584": {
+      "title": "Tennis Ball: Bounce",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/tennis-ball-bounce-s0584.html",
+      "files": {
+        "0584.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0584.wav",
+          "sha256": "eb1af1dbab90826daef8f875e2e84d6e29375447da22e796fa6c8e580167ea1f"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-1044": {
+      "title": "Ball Kicked",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/ball-kicked-s1044.html",
+      "files": {
+        "1044.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1044.wav",
+          "sha256": "70b89e193c25464e24b751e38b06389c2ebe0561e629288e3df51ded1622481e"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0537": {
+      "title": "Badminton: racket shuttlecock",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/badminton-racket-shuttlecock-s0537.html",
+      "files": {
+        "0537.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0537.wav",
+          "sha256": "8c367226acc6dd64b26527aa0b1c31146270165f956698d912a95d47cf3a4a2a"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-0938": {
+      "title": "Gnashing basketball",
+      "author": "ThibaudVaerman",
+      "url": "https://bigsoundbank.com/gnashing-basketball-s0938.html",
+      "files": {
+        "0938.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0938.wav",
+          "sha256": "25f1e6d32e8604c8add0602895cda8d3d80c3e7c1659fd8cdb39493d84032f58"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits ThibaudVaerman, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3543": {
+      "title": "Parisian Skate Park Ambience #1",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/parisian-skate-park-ambience-1-s3543.html",
+      "files": {
+        "3543.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3543.wav",
+          "sha256": "9311980a6ad2fa99a71009eaada41ead28cd3973d5913d1015819fdac78bde0f"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3544": {
+      "title": "Parisian Skate Park Ambience #2",
+      "author": "Joseph Sardin & Axeline T.",
+      "url": "https://bigsoundbank.com/parisian-skate-park-ambience-2-s3544.html",
+      "files": {
+        "3544.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3544.wav",
+          "sha256": "68276bf14c2099e809aee4864663969e9ae334d1a7bec0f8559de80d02c66af6"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin & Axeline T., declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3292": {
+      "title": "Dumbbell, carried #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/dumbbell-carried-1-s3292.html",
+      "files": {
+        "3292.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3292.wav",
+          "sha256": "ddc75d578f93bb2122d7230227363da1fb6d81deabc2e1faf790d04b49466f0a"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3293": {
+      "title": "Dumbbell, carried #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/dumbbell-carried-2-s3293.html",
+      "files": {
+        "3293.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3293.wav",
+          "sha256": "4d06c1c5e17e80dc3aa51de75ec90fedc7fc49a18d3c2624bafe28de9a29d51b"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3294": {
+      "title": "Dumbbell, carried #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/dumbbell-carried-3-s3294.html",
+      "files": {
+        "3294.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3294.wav",
+          "sha256": "5cdeb2bc35960b9969eef74070d48814cb245e67d62506483e4093596f1169e7"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3295": {
+      "title": "Dumbbell, placed #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/dumbbell-placed-3-s3295.html",
+      "files": {
+        "3295.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3295.wav",
+          "sha256": "c9da73a4ee1f750343b5f032747b9ecff3229a2d141343e281a4edfded2a35e3"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3296": {
+      "title": "Dumbbell, placed #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/dumbbell-placed-2-s3296.html",
+      "files": {
+        "3296.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3296.wav",
+          "sha256": "dd06c945b86f67138854c7e5c24ff75a58957796bc6692a7ce8d9099e6fcfb2e"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3297": {
+      "title": "Dumbbell, placed #3",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/dumbbell-placed-3-s3297.html",
+      "files": {
+        "3297.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3297.wav",
+          "sha256": "8fd17a3317ee7a30bb50288f3077d280fc5ac05d0f8dd65e0cc44bbc2a1ce38d"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3290": {
+      "title": "Dumbbell, use #1",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/dumbbell-use-1-s3290.html",
+      "files": {
+        "3290.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3290.wav",
+          "sha256": "f5ca65346ffd28abc65db1e5135b525e993fc5860e894414fdab1e1c6bf1f661"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
+    },
+    "motion-bsb-3291": {
+      "title": "Dumbbell, use #2",
+      "author": "Joseph Sardin",
+      "url": "https://bigsoundbank.com/dumbbell-use-2-s3291.html",
+      "files": {
+        "3291.wav": {
+          "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3291.wav",
+          "sha256": "11dbcf48a5c1aae77d1746b31627854c768124bbbda7a11345d065dad0ccfc71"
+        }
+      },
+      "publisher": "BigSoundBank",
+      "terms": "https://bigsoundbank.com/licenses.html",
+      "license_evidence": "The individual recording page credits Joseph Sardin, declares CC0 and expressly permits editing and redistribution. The linked license page names CC0 1.0 Universal.",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked": "2026-12-15",
+      "changes": "Selected actions or short excerpts. Stereo averaged or one channel retained where summing attenuates the sound. Applied high-pass, onset trim, fades and level matching. Mono PCM16 at 44.1 kHz. Per-file details in edits.json."
     }
   },
   "events": {
@@ -425,22 +1888,31 @@
         "brake",
         "click",
         "ratchet",
-        "棘轮"
+        "棘轮",
+        "手刹",
+        "咔嗒"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Hand_Brake_Mono_01.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Hand_Brake_Mono_01.wav",
+        "3100.wav"
       ],
       "files": [
-        "motion_car_brake_click-01.wav"
+        "motion_car_brake_click-01.wav",
+        "motion_car_brake_click-02.wav"
       ],
       "sources": [
-        "motion-nox"
+        "motion-nox",
+        "motion-bsb-3100"
       ],
       "gain": 0.77,
       "pitch": 0.014,
       "voices": 4,
       "cooldown": 0.028,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-nox",
+        "motion-bsb-3100"
+      ]
     },
     "motion_car_window_down": {
       "label": "电动车窗下降",
@@ -452,22 +1924,37 @@
         "down",
         "electric",
         "open",
-        "玻璃"
+        "玻璃",
+        "车窗",
+        "降窗",
+        "power",
+        "lowering"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Electric_Window_Opening_Mono.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Electric_Window_Opening_Mono.wav",
+        "1502.wav",
+        "3512.wav"
       ],
       "files": [
-        "motion_car_window_down-01.wav"
+        "motion_car_window_down-01.wav",
+        "motion_car_window_down-02.wav",
+        "motion_car_window_down-03.wav"
       ],
       "sources": [
-        "motion-nox"
+        "motion-nox",
+        "motion-bsb-1502",
+        "motion-bsb-3512"
       ],
       "gain": 0.76,
       "pitch": 0.007,
       "voices": 2,
       "cooldown": 0.13,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-nox",
+        "motion-bsb-1502",
+        "motion-bsb-3512"
+      ]
     },
     "motion_car_window_up": {
       "label": "电动车窗上升",
@@ -479,22 +1966,37 @@
         "up",
         "electric",
         "close",
-        "玻璃"
+        "玻璃",
+        "车窗",
+        "升窗",
+        "power",
+        "rising"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Electric_Window_Closing_Mono.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Electric_Window_Closing_Mono.wav",
+        "1503.wav",
+        "3511.wav"
       ],
       "files": [
-        "motion_car_window_up-01.wav"
+        "motion_car_window_up-01.wav",
+        "motion_car_window_up-02.wav",
+        "motion_car_window_up-03.wav"
       ],
       "sources": [
-        "motion-nox"
+        "motion-nox",
+        "motion-bsb-1503",
+        "motion-bsb-3511"
       ],
       "gain": 0.76,
       "pitch": 0.007,
       "voices": 2,
       "cooldown": 0.13,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-nox",
+        "motion-bsb-1503",
+        "motion-bsb-3511"
+      ]
     },
     "motion_car_trunk_button": {
       "label": "按下尾箱开关",
@@ -505,22 +2007,35 @@
         "trunk",
         "button",
         "latch",
-        "后备箱"
+        "后备箱",
+        "车尾箱",
+        "锁扣"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Trunk_Open_Button_Mono.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Trunk_Open_Button_Mono.wav",
+        "1525.wav",
+        "1512.wav"
       ],
       "files": [
-        "motion_car_trunk_button-01.wav"
+        "motion_car_trunk_button-01.wav",
+        "motion_car_trunk_button-02.wav",
+        "motion_car_trunk_button-03.wav"
       ],
       "sources": [
-        "motion-nox"
+        "motion-nox",
+        "motion-bsb-1525",
+        "motion-bsb-1512"
       ],
       "gain": 0.78,
       "pitch": 0.016,
       "voices": 4,
       "cooldown": 0.046,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-nox",
+        "motion-bsb-1525",
+        "motion-bsb-1512"
+      ]
     },
     "motion_car_trunk_open": {
       "label": "掀起轿车尾箱",
@@ -609,13 +2124,19 @@
         "wiper",
         "out",
         "windshield",
-        "刮水"
+        "刮水",
+        "车外",
+        "雨刮",
+        "往返",
+        "sweep"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Exterior_Solo_Mono.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Exterior_Solo_Mono.wav",
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Exterior_Loop_Mono.wav"
       ],
       "files": [
-        "motion_car_wiper_out-01.wav"
+        "motion_car_wiper_out-01.wav",
+        "motion_car_wiper_out-02.wav"
       ],
       "sources": [
         "motion-nox"
@@ -635,22 +2156,36 @@
         "wiper",
         "in",
         "windshield",
-        "刮水"
+        "刮水",
+        "车内",
+        "雨刮",
+        "往返",
+        "sweep"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Interior_Solo_Mono.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Interior_Solo_Mono.wav",
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Wiper_Interior_Loop_Mono.wav",
+        "3111.wav"
       ],
       "files": [
-        "motion_car_wiper_in-01.wav"
+        "motion_car_wiper_in-01.wav",
+        "motion_car_wiper_in-02.wav",
+        "motion_car_wiper_in-03.wav"
       ],
       "sources": [
-        "motion-nox"
+        "motion-nox",
+        "motion-bsb-3111"
       ],
       "gain": 0.76,
       "pitch": 0.007,
       "voices": 2,
       "cooldown": 0.13,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-nox",
+        "motion-nox",
+        "motion-bsb-3111"
+      ]
     },
     "motion_car_horn_out": {
       "label": "喇叭 · 车外",
@@ -662,22 +2197,31 @@
         "out",
         "honk",
         "exterior",
-        "鸣笛"
+        "鸣笛",
+        "车外",
+        "喇叭"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Horn_Exterior_Mono.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Horn_Exterior_Mono.wav",
+        "Car_Horn.wav"
       ],
       "files": [
-        "motion_car_horn_out-01.wav"
+        "motion_car_horn_out-01.wav",
+        "motion_car_horn_out-02.wav"
       ],
       "sources": [
-        "motion-nox"
+        "motion-nox",
+        "motion-horn"
       ],
       "gain": 0.65,
       "pitch": 0.0,
       "voices": 2,
       "cooldown": 0.145,
-      "priority": 4
+      "priority": 4,
+      "take_sources": [
+        "motion-nox",
+        "motion-horn"
+      ]
     },
     "motion_car_horn_in": {
       "label": "喇叭 · 车内",
@@ -714,13 +2258,18 @@
         "car",
         "warning",
         "signal",
-        "警告"
+        "警告",
+        "车内",
+        "警示音",
+        "仪表"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Warning_Interior_Loop_Mono_02.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Warning_Interior_Loop_Mono_02.wav",
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Warning_Interior_Loop_Mono_01.wav"
       ],
       "files": [
-        "motion_car_warning-01.wav"
+        "motion_car_warning-01.wav",
+        "motion_car_warning-02.wav"
       ],
       "sources": [
         "motion-nox"
@@ -740,22 +2289,31 @@
         "start",
         "engine",
         "ignition",
-        "引擎"
+        "引擎",
+        "启动",
+        "点火"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Start_Engine_Exterior_Mono.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Start_Engine_Exterior_Mono.wav",
+        "0896.wav"
       ],
       "files": [
-        "motion_car_start-01.wav"
+        "motion_car_start-01.wav",
+        "motion_car_start-02.wav"
       ],
       "sources": [
-        "motion-nox"
+        "motion-nox",
+        "motion-bsb-0896"
       ],
       "gain": 0.76,
       "pitch": 0.007,
       "voices": 2,
       "cooldown": 0.13,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-nox",
+        "motion-bsb-0896"
+      ]
     },
     "motion_car_stop": {
       "label": "发动机熄火",
@@ -766,22 +2324,30 @@
         "stop",
         "engine",
         "off",
-        "引擎"
+        "引擎",
+        "熄火"
       ],
       "originals": [
-        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Stop_Engine_Exterior_Mono.wav"
+        "Essentials_Series_NOX_SOUND/Vehicle_Essentials_NOX_SOUND/Vehicle_Essential_Car/Vehicle_Car_Stop_Engine_Exterior_Mono.wav",
+        "0967.wav"
       ],
       "files": [
-        "motion_car_stop-01.wav"
+        "motion_car_stop-01.wav",
+        "motion_car_stop-02.wav"
       ],
       "sources": [
-        "motion-nox"
+        "motion-nox",
+        "motion-bsb-0967"
       ],
       "gain": 0.76,
       "pitch": 0.007,
       "voices": 2,
       "cooldown": 0.13,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-nox",
+        "motion-bsb-0967"
+      ]
     },
     "motion_car_idle_out": {
       "label": "怠速 · 车外",
@@ -1632,19 +3198,29 @@
         "门轴"
       ],
       "originals": [
-        "Keys, Locks, Door/Key_Lock_Door_02.wav"
+        "Keys, Locks, Door/Key_Lock_Door_02.wav",
+        "qubodup-DoorSet/flac/qubodup-DoorOpen04.flac",
+        "qubodup-DoorSet/flac/qubodup-DoorOpen03.flac"
       ],
       "files": [
-        "motion_hinge_chirp-01.wav"
+        "motion_hinge_chirp-01.wav",
+        "motion_hinge_chirp-02.wav",
+        "motion_hinge_chirp-03.wav"
       ],
       "sources": [
-        "motion-owl"
+        "motion-owl",
+        "motion-doors"
       ],
       "gain": 0.78,
       "pitch": 0.016,
       "voices": 4,
       "cooldown": 0.046,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-owl",
+        "motion-doors",
+        "motion-doors"
+      ]
     },
     "motion_keyring": {
       "label": "钥匙串摇动",
@@ -1927,10 +3503,14 @@
         "把手"
       ],
       "originals": [
-        "Keys, Locks, Door/Key_Lock_Door_47.wav"
+        "Keys, Locks, Door/Key_Lock_Door_47.wav",
+        "Keys, Locks, Door/Key_Lock_Door_01.wav",
+        "Keys, Locks, Door/Key_Lock_Door_49.wav"
       ],
       "files": [
-        "motion_door_latch-01.wav"
+        "motion_door_latch-01.wav",
+        "motion_door_latch-02.wav",
+        "motion_door_latch-03.wav"
       ],
       "sources": [
         "motion-owl"
@@ -1952,19 +3532,67 @@
         "关门"
       ],
       "originals": [
-        "Keys, Locks, Door/Key_Lock_Door_48.wav"
+        "Keys, Locks, Door/Key_Lock_Door_48.wav",
+        "qubodup-DoorSet/flac/qubodup-DoorClose06.flac",
+        "qubodup-DoorSet/flac/qubodup-DoorClose04.flac"
       ],
       "files": [
-        "motion_door_slam-01.wav"
+        "motion_door_slam-01.wav",
+        "motion_door_slam-02.wav",
+        "motion_door_slam-03.wav"
       ],
       "sources": [
-        "motion-owl"
+        "motion-owl",
+        "motion-doors"
       ],
       "gain": 0.79,
       "pitch": 0.012,
       "voices": 3,
       "cooldown": 0.07,
-      "priority": 3
+      "priority": 3,
+      "take_sources": [
+        "motion-owl",
+        "motion-doors",
+        "motion-doors"
+      ]
+    },
+    "motion_glass_knock": {
+      "label": "连敲玻璃门",
+      "group": "motion",
+      "tags": [
+        "门与锁",
+        "glass",
+        "door",
+        "knock",
+        "five",
+        "taps",
+        "敲门",
+        "敲击",
+        "玻璃门",
+        "连敲",
+        "五下"
+      ],
+      "originals": [
+        "0319.wav",
+        "0320.wav"
+      ],
+      "files": [
+        "motion_glass_knock-01.wav",
+        "motion_glass_knock-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-0319",
+        "motion-bsb-0320"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-0319",
+        "motion-bsb-0320"
+      ]
     },
     "motion_pot_tap": {
       "label": "厨具轻撞",
@@ -2201,10 +3829,12 @@
         "抽屉"
       ],
       "originals": [
-        "Kitchen/Kitchen_24.wav"
+        "Kitchen/Kitchen_24.wav",
+        "Kitchen/Kitchen_23.wav"
       ],
       "files": [
-        "motion_tray_slide-01.wav"
+        "motion_tray_slide-01.wav",
+        "motion_tray_slide-02.wav"
       ],
       "sources": [
         "motion-owl"
@@ -2214,6 +3844,267 @@
       "voices": 3,
       "cooldown": 0.07,
       "priority": 3
+    },
+    "motion_plate_set": {
+      "label": "餐盘落桌",
+      "group": "motion",
+      "tags": [
+        "厨房",
+        "plate",
+        "place",
+        "dish",
+        "wood",
+        "table",
+        "set",
+        "down",
+        "餐具",
+        "餐盘",
+        "盘子",
+        "放下",
+        "木桌",
+        "落桌"
+      ],
+      "originals": [
+        "1189.wav",
+        "1190.wav"
+      ],
+      "files": [
+        "motion_plate_set-01.wav",
+        "motion_plate_set-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-1189",
+        "motion-bsb-1190"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-1189",
+        "motion-bsb-1190"
+      ]
+    },
+    "motion_plate_stack": {
+      "label": "拿起一叠餐盘",
+      "group": "motion",
+      "tags": [
+        "厨房",
+        "plates",
+        "dish",
+        "pickup",
+        "stack",
+        "clatter",
+        "餐具",
+        "餐盘",
+        "盘子",
+        "拿取",
+        "叠盘",
+        "碰响"
+      ],
+      "originals": [
+        "1183.wav",
+        "1186.wav",
+        "1184.wav",
+        "1185.wav"
+      ],
+      "files": [
+        "motion_plate_stack-01.wav",
+        "motion_plate_stack-02.wav",
+        "motion_plate_stack-03.wav",
+        "motion_plate_stack-04.wav"
+      ],
+      "sources": [
+        "motion-bsb-1183",
+        "motion-bsb-1186",
+        "motion-bsb-1184",
+        "motion-bsb-1185"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-1183",
+        "motion-bsb-1186",
+        "motion-bsb-1184",
+        "motion-bsb-1185"
+      ]
+    },
+    "motion_cutlery_scrape": {
+      "label": "餐具刮过盘面",
+      "group": "motion",
+      "tags": [
+        "厨房",
+        "cutlery",
+        "scrape",
+        "plate",
+        "fork",
+        "spoon",
+        "tableware",
+        "餐具",
+        "餐盘",
+        "盘子",
+        "摩擦",
+        "刮擦",
+        "勺子",
+        "餐叉"
+      ],
+      "originals": [
+        "1193.wav",
+        "1196.wav"
+      ],
+      "files": [
+        "motion_cutlery_scrape-01.wav",
+        "motion_cutlery_scrape-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-1193",
+        "motion-bsb-1196"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-1193",
+        "motion-bsb-1196"
+      ]
+    },
+    "motion_plate_sweep": {
+      "label": "清扫碎盘",
+      "group": "motion",
+      "tags": [
+        "厨房",
+        "plate",
+        "broken",
+        "pieces",
+        "brush",
+        "sweep",
+        "shards",
+        "破盘",
+        "碎片",
+        "刷子",
+        "打扫",
+        "清理",
+        "地面"
+      ],
+      "originals": [
+        "1641.wav",
+        "1642.wav"
+      ],
+      "files": [
+        "motion_plate_sweep-01.wav",
+        "motion_plate_sweep-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-1641",
+        "motion-bsb-1642"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-1641",
+        "motion-bsb-1642"
+      ]
+    },
+    "motion_ice_glass": {
+      "label": "冰块落入玻璃杯",
+      "group": "motion",
+      "tags": [
+        "厨房",
+        "ice",
+        "cubes",
+        "glass",
+        "drink",
+        "drop",
+        "冰块",
+        "玻璃杯",
+        "饮料",
+        "加冰",
+        "碰响"
+      ],
+      "originals": [
+        "2123.wav",
+        "2124.wav",
+        "2125.wav",
+        "2128.wav"
+      ],
+      "files": [
+        "motion_ice_glass-01.wav",
+        "motion_ice_glass-02.wav",
+        "motion_ice_glass-03.wav",
+        "motion_ice_glass-04.wav"
+      ],
+      "sources": [
+        "motion-bsb-2123",
+        "motion-bsb-2124",
+        "motion-bsb-2125",
+        "motion-bsb-2128"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-2123",
+        "motion-bsb-2124",
+        "motion-bsb-2125",
+        "motion-bsb-2128"
+      ]
+    },
+    "motion_mug_pour": {
+      "label": "向马克杯倒水",
+      "group": "motion",
+      "tags": [
+        "厨房",
+        "mug",
+        "pour",
+        "water",
+        "fill",
+        "hot",
+        "cold",
+        "cup",
+        "加水",
+        "倒水",
+        "注水",
+        "热水",
+        "冷水",
+        "马克杯",
+        "水流"
+      ],
+      "originals": [
+        "3312.wav",
+        "3313.wav",
+        "3314.wav"
+      ],
+      "files": [
+        "motion_mug_pour-01.wav",
+        "motion_mug_pour-02.wav",
+        "motion_mug_pour-03.wav"
+      ],
+      "sources": [
+        "motion-bsb-3312",
+        "motion-bsb-3313",
+        "motion-bsb-3314"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1,
+      "take_sources": [
+        "motion-bsb-3312",
+        "motion-bsb-3313",
+        "motion-bsb-3314"
+      ]
     },
     "motion_snip": {
       "label": "剪刀单剪",
@@ -2250,22 +4141,32 @@
         "snipping",
         "scissors",
         "cut",
-        "文具"
+        "文具",
+        "剪刀",
+        "剪切",
+        "连剪"
       ],
       "originals": [
-        "Paper & Stationery/Stationery_02.wav"
+        "Paper & Stationery/Stationery_02.wav",
+        "0008.wav"
       ],
       "files": [
-        "motion_snipping-01.wav"
+        "motion_snipping-01.wav",
+        "motion_snipping-02.wav"
       ],
       "sources": [
-        "motion-owl"
+        "motion-owl",
+        "motion-bsb-0008"
       ],
       "gain": 0.78,
       "pitch": 0.016,
       "voices": 4,
       "cooldown": 0.046,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-owl",
+        "motion-bsb-0008"
+      ]
     },
     "motion_tape_pull": {
       "label": "撕开胶带",
@@ -2335,22 +4236,35 @@
         "paper",
         "stack",
         "shift",
-        "整理"
+        "整理",
+        "sheets",
+        "pages",
+        "手册",
+        "报纸",
+        "翻动",
+        "纸叠"
       ],
       "originals": [
-        "Paper & Stationery/Stationery_13.wav"
+        "Paper & Stationery/Stationery_13.wav",
+        "1251.wav"
       ],
       "files": [
-        "motion_paper_stack-01.wav"
+        "motion_paper_stack-01.wav",
+        "motion_paper_stack-02.wav"
       ],
       "sources": [
-        "motion-owl"
+        "motion-owl",
+        "motion-bsb-1251"
       ],
       "gain": 0.67,
       "pitch": 0.017,
       "voices": 3,
       "cooldown": 0.06,
-      "priority": 1
+      "priority": 1,
+      "take_sources": [
+        "motion-owl",
+        "motion-bsb-1251"
+      ]
     },
     "motion_paper_slap": {
       "label": "纸张拍落",
@@ -2514,19 +4428,26 @@
         "棘轮"
       ],
       "originals": [
-        "Paper & Stationery/Stationery_34.wav"
+        "Paper & Stationery/Stationery_34.wav",
+        "0794.wav"
       ],
       "files": [
-        "motion_ratchet-01.wav"
+        "motion_ratchet-01.wav",
+        "motion_ratchet-02.wav"
       ],
       "sources": [
-        "motion-owl"
+        "motion-owl",
+        "motion-bsb-0794"
       ],
       "gain": 0.78,
       "pitch": 0.016,
       "voices": 4,
       "cooldown": 0.046,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-owl",
+        "motion-bsb-0794"
+      ]
     },
     "motion_button_run": {
       "label": "连续短按",
@@ -2537,22 +4458,33 @@
         "run",
         "rapid",
         "click",
-        "文具"
+        "文具",
+        "点击",
+        "鼠标",
+        "双击",
+        "开关"
       ],
       "originals": [
-        "Paper & Stationery/Stationery_40.wav"
+        "Paper & Stationery/Stationery_40.wav",
+        "0029.wav"
       ],
       "files": [
-        "motion_button_run-01.wav"
+        "motion_button_run-01.wav",
+        "motion_button_run-02.wav"
       ],
       "sources": [
-        "motion-owl"
+        "motion-owl",
+        "motion-bsb-0029"
       ],
       "gain": 0.77,
       "pitch": 0.014,
       "voices": 4,
       "cooldown": 0.028,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-owl",
+        "motion-bsb-0029"
+      ]
     },
     "motion_shutter": {
       "label": "相机快门",
@@ -2592,10 +4524,12 @@
         "轴承"
       ],
       "originals": [
-        "Misc/Fidget_Spinner1.wav"
+        "Misc/Fidget_Spinner1.wav",
+        "Misc/Fidget_Spinner2.wav"
       ],
       "files": [
-        "motion_spinner-01.wav"
+        "motion_spinner-01.wav",
+        "motion_spinner-02.wav"
       ],
       "sources": [
         "motion-owl"
@@ -2616,19 +4550,189 @@
         "喷雾"
       ],
       "originals": [
-        "Misc/Nasal_Spray.wav"
+        "Misc/Nasal_Spray.wav",
+        "Water/spray-bottle.wav"
       ],
       "files": [
-        "motion_pump-01.wav"
+        "motion_pump-01.wav",
+        "motion_pump-02.wav"
       ],
       "sources": [
-        "motion-owl"
+        "motion-owl",
+        "motion-owl-fx"
       ],
       "gain": 0.78,
       "pitch": 0.016,
       "voices": 4,
       "cooldown": 0.046,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-owl",
+        "motion-owl-fx"
+      ]
+    },
+    "motion_pencil_sketch": {
+      "label": "铅笔连续书写",
+      "group": "motion",
+      "tags": [
+        "桌面",
+        "writing",
+        "pencil",
+        "sketch",
+        "scratch",
+        "paper",
+        "画画",
+        "素描",
+        "写字",
+        "笔尖",
+        "纸张"
+      ],
+      "originals": [
+        "Paper/pencil-scratch-1.wav",
+        "Paper/pencil-scratch-2.wav"
+      ],
+      "files": [
+        "motion_pencil_sketch-01.wav",
+        "motion_pencil_sketch-02.wav"
+      ],
+      "sources": [
+        "motion-owl-fx"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1
+    },
+    "motion_sketchbook": {
+      "label": "翻动素描本",
+      "group": "motion",
+      "tags": [
+        "桌面",
+        "sketchbook",
+        "page",
+        "flip",
+        "turn",
+        "drawing",
+        "画册",
+        "本子",
+        "翻页",
+        "纸张"
+      ],
+      "originals": [
+        "Paper/paper-sketchbook-page-flips-1.wav",
+        "Paper/paper-sketchbook-page-flips-2.wav"
+      ],
+      "files": [
+        "motion_sketchbook-01.wav",
+        "motion_sketchbook-02.wav"
+      ],
+      "sources": [
+        "motion-owl-fx"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1
+    },
+    "motion_paper_crumple_long": {
+      "label": "持续揉纸",
+      "group": "motion",
+      "tags": [
+        "桌面",
+        "crumple",
+        "paper",
+        "rustle",
+        "wad",
+        "草稿纸",
+        "纸张",
+        "揉成团"
+      ],
+      "originals": [
+        "Paper/crumples1.wav",
+        "Paper/crumples2.wav"
+      ],
+      "files": [
+        "motion_paper_crumple_long-01.wav",
+        "motion_paper_crumple_long-02.wav"
+      ],
+      "sources": [
+        "motion-owl-fx"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1
+    },
+    "motion_page_turn": {
+      "label": "单页翻动",
+      "group": "motion",
+      "tags": [
+        "桌面",
+        "paper",
+        "page",
+        "turn",
+        "sheet",
+        "office",
+        "纸张",
+        "翻页",
+        "读书"
+      ],
+      "originals": [
+        "Paper/pageturn1.wav",
+        "Paper/pageturn2.wav"
+      ],
+      "files": [
+        "motion_page_turn-01.wav",
+        "motion_page_turn-02.wav"
+      ],
+      "sources": [
+        "motion-owl-fx"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1
+    },
+    "motion_pen_click": {
+      "label": "圆珠笔按扣",
+      "group": "motion",
+      "tags": [
+        "桌面",
+        "pen",
+        "click",
+        "ballpoint",
+        "retractable",
+        "按动",
+        "笔尖",
+        "圆珠笔",
+        "按扣",
+        "文具"
+      ],
+      "originals": [
+        "0613.wav",
+        "0810.wav"
+      ],
+      "files": [
+        "motion_pen_click-01.wav",
+        "motion_pen_click-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-0613",
+        "motion-bsb-0810"
+      ],
+      "gain": 0.77,
+      "pitch": 0.014,
+      "voices": 4,
+      "cooldown": 0.028,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-0613",
+        "motion-bsb-0810"
+      ]
     },
     "motion_plastic_crack": {
       "label": "塑料脆响",
@@ -2750,6 +4854,161 @@
       "cooldown": 0.046,
       "priority": 2
     },
+    "motion_light_switch": {
+      "label": "照明开关",
+      "group": "motion",
+      "tags": [
+        "生活",
+        "switch",
+        "light",
+        "lamp",
+        "toggle",
+        "开灯",
+        "关灯",
+        "拨动",
+        "电灯",
+        "墙面"
+      ],
+      "originals": [
+        "0026.wav",
+        "0540.wav"
+      ],
+      "files": [
+        "motion_light_switch-01.wav",
+        "motion_light_switch-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-0026",
+        "motion-bsb-0540"
+      ],
+      "gain": 0.77,
+      "pitch": 0.014,
+      "voices": 4,
+      "cooldown": 0.028,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-0026",
+        "motion-bsb-0540"
+      ]
+    },
+    "motion_metal_drawer": {
+      "label": "推回金属抽屉",
+      "group": "motion",
+      "tags": [
+        "生活",
+        "metal",
+        "drawer",
+        "slide",
+        "close",
+        "cupboard",
+        "推拉",
+        "合上",
+        "柜子",
+        "抽屉",
+        "滑轨"
+      ],
+      "originals": [
+        "0792.wav",
+        "0793.wav"
+      ],
+      "files": [
+        "motion_metal_drawer-01.wav",
+        "motion_metal_drawer-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-0792",
+        "motion-bsb-0793"
+      ],
+      "gain": 0.79,
+      "pitch": 0.012,
+      "voices": 3,
+      "cooldown": 0.07,
+      "priority": 3,
+      "take_sources": [
+        "motion-bsb-0792",
+        "motion-bsb-0793"
+      ]
+    },
+    "motion_bottle_crush": {
+      "label": "压扁塑料瓶",
+      "group": "motion",
+      "tags": [
+        "生活",
+        "plastic",
+        "bottle",
+        "crush",
+        "squeeze",
+        "crumple",
+        "塑料瓶",
+        "捏扁",
+        "挤压",
+        "瓶身"
+      ],
+      "originals": [
+        "0775.wav",
+        "0777.wav"
+      ],
+      "files": [
+        "motion_bottle_crush-01.wav",
+        "motion_bottle_crush-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-0775",
+        "motion-bsb-0777"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1,
+      "take_sources": [
+        "motion-bsb-0775",
+        "motion-bsb-0777"
+      ]
+    },
+    "motion_fine_chain": {
+      "label": "细链连续晃动",
+      "group": "motion",
+      "tags": [
+        "生活",
+        "small",
+        "fine",
+        "chain",
+        "metal",
+        "jingle",
+        "rattle",
+        "细链",
+        "金属",
+        "链条",
+        "连响",
+        "摇晃"
+      ],
+      "originals": [
+        "0355.wav",
+        "0357.wav",
+        "0615.wav"
+      ],
+      "files": [
+        "motion_fine_chain-01.wav",
+        "motion_fine_chain-02.wav",
+        "motion_fine_chain-03.wav"
+      ],
+      "sources": [
+        "motion-bsb-0355",
+        "motion-bsb-0357",
+        "motion-bsb-0615"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-0355",
+        "motion-bsb-0357",
+        "motion-bsb-0615"
+      ]
+    },
     "motion_lever": {
       "label": "机械拨杆",
       "group": "motion",
@@ -2782,22 +5041,36 @@
         "clank",
         "metal",
         "clunk",
-        "撞击"
+        "撞击",
+        "门闩",
+        "门锁",
+        "lock"
       ],
       "originals": [
-        "clank1.wav"
+        "clank1.wav",
+        "1539.wav",
+        "1540.wav"
       ],
       "files": [
-        "motion_clank-01.wav"
+        "motion_clank-01.wav",
+        "motion_clank-02.wav",
+        "motion_clank-03.wav"
       ],
       "sources": [
-        "motion-mechanical"
+        "motion-mechanical",
+        "motion-bsb-1539",
+        "motion-bsb-1540"
       ],
       "gain": 0.78,
       "pitch": 0.016,
       "voices": 4,
       "cooldown": 0.046,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-mechanical",
+        "motion-bsb-1539",
+        "motion-bsb-1540"
+      ]
     },
     "motion_light_clunk": {
       "label": "机关轻扣",
@@ -2833,22 +5106,32 @@
         "机械",
         "rattle",
         "ratchet",
-        "摇动"
+        "摇动",
+        "录像机",
+        "VHS",
+        "抖动"
       ],
       "originals": [
-        "rattle1.wav"
+        "rattle1.wav",
+        "VHS_SFX.flac"
       ],
       "files": [
-        "motion_rattle-01.wav"
+        "motion_rattle-01.wav",
+        "motion_rattle-02.wav"
       ],
       "sources": [
-        "motion-mechanical"
+        "motion-mechanical",
+        "motion-vhs"
       ],
       "gain": 0.78,
       "pitch": 0.016,
       "voices": 4,
       "cooldown": 0.046,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-mechanical",
+        "motion-vhs"
+      ]
     },
     "motion_squeaky_click": {
       "label": "带吱声的按钮",
@@ -2886,22 +5169,36 @@
         "typewriter",
         "type",
         "keyboard",
-        "机械键"
+        "机械键",
+        "打字机",
+        "按键",
+        "文字"
       ],
       "originals": [
-        "typewriter.wav"
+        "typewriter.wav",
+        "2836.wav",
+        "2839.wav"
       ],
       "files": [
-        "motion_typewriter-01.wav"
+        "motion_typewriter-01.wav",
+        "motion_typewriter-02.wav",
+        "motion_typewriter-03.wav"
       ],
       "sources": [
-        "motion-mechanical"
+        "motion-mechanical",
+        "motion-bsb-2836",
+        "motion-bsb-2839"
       ],
       "gain": 0.77,
       "pitch": 0.014,
       "voices": 4,
       "cooldown": 0.028,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-mechanical",
+        "motion-bsb-2836",
+        "motion-bsb-2839"
+      ]
     },
     "motion_can_opener": {
       "label": "电动开罐器",
@@ -2935,22 +5232,30 @@
         "家电",
         "vacuum",
         "cleaner",
-        "清洁"
+        "清洁",
+        "吸尘器"
       ],
       "originals": [
-        "vacuumcleaner01.wav"
+        "vacuumcleaner01.wav",
+        "0721.wav"
       ],
       "files": [
-        "motion_vacuum-01.wav"
+        "motion_vacuum-01.wav",
+        "motion_vacuum-02.wav"
       ],
       "sources": [
-        "motion-appliance"
+        "motion-appliance",
+        "motion-bsb-0721"
       ],
       "gain": 0.61,
       "pitch": 0.0,
       "voices": 1,
       "cooldown": 0.35,
-      "priority": 1
+      "priority": 1,
+      "take_sources": [
+        "motion-appliance",
+        "motion-bsb-0721"
+      ]
     },
     "motion_tap_water": {
       "label": "水槽流水",
@@ -2964,19 +5269,29 @@
         "水龙头"
       ],
       "originals": [
-        "kitchensink01.wav"
+        "kitchensink01.wav",
+        "Water/tap-water-1.wav",
+        "Water/tap-water-2.wav"
       ],
       "files": [
-        "motion_tap_water-01.wav"
+        "motion_tap_water-01.wav",
+        "motion_tap_water-02.wav",
+        "motion_tap_water-03.wav"
       ],
       "sources": [
-        "motion-appliance"
+        "motion-appliance",
+        "motion-owl-fx"
       ],
       "gain": 0.61,
       "pitch": 0.0,
       "voices": 1,
       "cooldown": 0.35,
-      "priority": 1
+      "priority": 1,
+      "take_sources": [
+        "motion-appliance",
+        "motion-owl-fx",
+        "motion-owl-fx"
+      ]
     },
     "motion_microwave": {
       "label": "微波炉启动",
@@ -2988,22 +5303,31 @@
         "start",
         "oven",
         "厨房",
-        "提示音"
+        "提示音",
+        "微波炉",
+        "风扇"
       ],
       "originals": [
-        "microwave01.wav"
+        "microwave01.wav",
+        "1630.wav"
       ],
       "files": [
-        "motion_microwave-01.wav"
+        "motion_microwave-01.wav",
+        "motion_microwave-02.wav"
       ],
       "sources": [
-        "motion-appliance"
+        "motion-appliance",
+        "motion-bsb-1630"
       ],
       "gain": 0.76,
       "pitch": 0.007,
       "voices": 2,
       "cooldown": 0.13,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-appliance",
+        "motion-bsb-1630"
+      ]
     },
     "motion_drill_pulse": {
       "label": "电钻短按",
@@ -3073,10 +5397,12 @@
         "钻头"
       ],
       "originals": [
-        "workshop/workshop - drill long.wav"
+        "workshop/workshop - drill long.wav",
+        "workshop/workshop - drill5.wav"
       ],
       "files": [
-        "motion_drill_long-01.wav"
+        "motion_drill_long-01.wav",
+        "motion_drill_long-02.wav"
       ],
       "sources": [
         "motion-garage"
@@ -3097,10 +5423,12 @@
         "socket"
       ],
       "originals": [
-        "workshop/workshop - ratchet2.wav"
+        "workshop/workshop - ratchet2.wav",
+        "workshop/workshop - ratchet1.wav"
       ],
       "files": [
-        "motion_ratchet_wrench-01.wav"
+        "motion_ratchet_wrench-01.wav",
+        "motion_ratchet_wrench-02.wav"
       ],
       "sources": [
         "motion-garage"
@@ -3120,22 +5448,33 @@
         "fall",
         "metal",
         "clatter",
-        "金属"
+        "金属",
+        "工具落地",
+        "锤子",
+        "撞地",
+        "drop"
       ],
       "originals": [
-        "workshop/workshop - tool clatter.wav"
+        "workshop/workshop - tool clatter.wav",
+        "1108.wav"
       ],
       "files": [
-        "motion_tools_fall-01.wav"
+        "motion_tools_fall-01.wav",
+        "motion_tools_fall-02.wav"
       ],
       "sources": [
-        "motion-garage"
+        "motion-garage",
+        "motion-bsb-1108"
       ],
       "gain": 0.78,
       "pitch": 0.016,
       "voices": 4,
       "cooldown": 0.046,
-      "priority": 2
+      "priority": 2,
+      "take_sources": [
+        "motion-garage",
+        "motion-bsb-1108"
+      ]
     },
     "motion_toolbox": {
       "label": "翻找工具",
@@ -3312,10 +5651,12 @@
         "敲打"
       ],
       "originals": [
-        "workshop/workshop - low hammering.wav"
+        "workshop/workshop - low hammering.wav",
+        "workshop/workshop - lower hammering.wav"
       ],
       "files": [
-        "motion_hammer_low-01.wav"
+        "motion_hammer_low-01.wav",
+        "motion_hammer_low-02.wav"
       ],
       "sources": [
         "motion-garage"
@@ -3325,6 +5666,593 @@
       "voices": 3,
       "cooldown": 0.07,
       "priority": 3
+    },
+    "motion_zipper": {
+      "label": "短拉链滑动",
+      "group": "motion",
+      "tags": [
+        "衣物布料",
+        "zip",
+        "zipper",
+        "clothes",
+        "fabric",
+        "short",
+        "衣服",
+        "衣物",
+        "拉链",
+        "短促",
+        "滑动"
+      ],
+      "originals": [
+        "3325.wav",
+        "3326.wav",
+        "3327.wav"
+      ],
+      "files": [
+        "motion_zipper-01.wav",
+        "motion_zipper-02.wav",
+        "motion_zipper-03.wav"
+      ],
+      "sources": [
+        "motion-bsb-3325",
+        "motion-bsb-3326",
+        "motion-bsb-3327"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1,
+      "take_sources": [
+        "motion-bsb-3325",
+        "motion-bsb-3326",
+        "motion-bsb-3327"
+      ]
+    },
+    "motion_button_zip": {
+      "label": "裤扣与拉链",
+      "group": "motion",
+      "tags": [
+        "衣物布料",
+        "button",
+        "zip",
+        "zipper",
+        "clothes",
+        "fabric",
+        "pants",
+        "衣服",
+        "纽扣",
+        "裤扣",
+        "裤子",
+        "拉链",
+        "摩擦"
+      ],
+      "originals": [
+        "3328.wav",
+        "3330.wav"
+      ],
+      "files": [
+        "motion_button_zip-01.wav",
+        "motion_button_zip-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-3328",
+        "motion-bsb-3330"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1,
+      "take_sources": [
+        "motion-bsb-3328",
+        "motion-bsb-3330"
+      ]
+    },
+    "motion_blanket": {
+      "label": "翻动毯子",
+      "group": "motion",
+      "tags": [
+        "衣物布料",
+        "blanket",
+        "bed",
+        "fabric",
+        "cloth",
+        "rustle",
+        "bedding",
+        "毛毯",
+        "毯子",
+        "翻动",
+        "布料",
+        "床铺"
+      ],
+      "originals": [
+        "Cloth, Rustle/320141__owlstorm__blanket-movement-3.wav",
+        "Cloth, Rustle/320142__owlstorm__blanket-movement-4.wav",
+        "Cloth, Rustle/320144__owlstorm__blanket-movement-6.wav"
+      ],
+      "files": [
+        "motion_blanket-01.wav",
+        "motion_blanket-02.wav",
+        "motion_blanket-03.wav"
+      ],
+      "sources": [
+        "motion-owl-fx"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1
+    },
+    "motion_pingpong_hit": {
+      "label": "乒乓球落地单响",
+      "group": "motion",
+      "tags": [
+        "乒乓球",
+        "ping",
+        "pong",
+        "table",
+        "tennis",
+        "tile",
+        "bounce",
+        "single",
+        "sport",
+        "地砖",
+        "瓷砖",
+        "首次触地",
+        "一声",
+        "单次",
+        "弹跳",
+        "运动"
+      ],
+      "originals": [
+        "2236.wav",
+        "2237.wav"
+      ],
+      "files": [
+        "motion_pingpong_hit-01.wav",
+        "motion_pingpong_hit-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-2236",
+        "motion-bsb-2237"
+      ],
+      "gain": 0.77,
+      "pitch": 0.014,
+      "voices": 4,
+      "cooldown": 0.028,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-2236",
+        "motion-bsb-2237"
+      ]
+    },
+    "motion_pingpong_bounce": {
+      "label": "乒乓球落地连弹",
+      "group": "motion",
+      "tags": [
+        "乒乓球",
+        "ping",
+        "pong",
+        "table",
+        "tennis",
+        "tile",
+        "bounce",
+        "sequence",
+        "sport",
+        "地砖",
+        "瓷砖",
+        "连续",
+        "反弹",
+        "弹跳",
+        "运动"
+      ],
+      "originals": [
+        "2238.wav",
+        "2239.wav"
+      ],
+      "files": [
+        "motion_pingpong_bounce-01.wav",
+        "motion_pingpong_bounce-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-2238",
+        "motion-bsb-2239"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-2238",
+        "motion-bsb-2239"
+      ]
+    },
+    "motion_marble_glass": {
+      "label": "玻璃球落地连弹",
+      "group": "motion",
+      "tags": [
+        "弹珠",
+        "glass",
+        "ball",
+        "marble",
+        "tile",
+        "bounce",
+        "sequence",
+        "玻璃",
+        "玻璃珠",
+        "地砖",
+        "瓷砖",
+        "连续",
+        "反弹",
+        "弹跳"
+      ],
+      "originals": [
+        "2240.wav",
+        "2241.wav"
+      ],
+      "files": [
+        "motion_marble_glass-01.wav",
+        "motion_marble_glass-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-2240",
+        "motion-bsb-2241"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-2240",
+        "motion-bsb-2241"
+      ]
+    },
+    "motion_marble_metal": {
+      "label": "金属球落地连弹",
+      "group": "motion",
+      "tags": [
+        "弹珠",
+        "metal",
+        "ball",
+        "marble",
+        "tile",
+        "bounce",
+        "sequence",
+        "金属",
+        "金属珠",
+        "地砖",
+        "瓷砖",
+        "连续",
+        "反弹",
+        "弹跳"
+      ],
+      "originals": [
+        "2242.wav",
+        "2243.wav"
+      ],
+      "files": [
+        "motion_marble_metal-01.wav",
+        "motion_marble_metal-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-2242",
+        "motion-bsb-2243"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-2242",
+        "motion-bsb-2243"
+      ]
+    },
+    "motion_tennis_rebound": {
+      "label": "网球落地连弹",
+      "group": "motion",
+      "tags": [
+        "网球",
+        "tennis",
+        "ball",
+        "bounce",
+        "ground",
+        "sequence",
+        "sport",
+        "连续",
+        "反弹",
+        "弹跳",
+        "运动"
+      ],
+      "originals": [
+        "0584.wav"
+      ],
+      "files": [
+        "motion_tennis_rebound-01.wav"
+      ],
+      "sources": [
+        "motion-bsb-0584"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "motion_soccer_kick": {
+      "label": "脚踢足球",
+      "group": "motion",
+      "tags": [
+        "足球",
+        "soccer",
+        "football",
+        "kick",
+        "foot",
+        "sport",
+        "踢球",
+        "射门",
+        "传球",
+        "运动"
+      ],
+      "originals": [
+        "1044.wav"
+      ],
+      "files": [
+        "motion_soccer_kick-01.wav"
+      ],
+      "sources": [
+        "motion-bsb-1044"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "motion_badminton_hit": {
+      "label": "球拍击打羽毛球",
+      "group": "motion",
+      "tags": [
+        "羽毛球",
+        "badminton",
+        "racket",
+        "shuttlecock",
+        "hit",
+        "sport",
+        "挥拍",
+        "击球",
+        "单击",
+        "运动"
+      ],
+      "originals": [
+        "0537.wav"
+      ],
+      "files": [
+        "motion_badminton_hit-01.wav"
+      ],
+      "sources": [
+        "motion-bsb-0537"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2
+    },
+    "motion_court_squeak": {
+      "label": "室内球鞋摩擦",
+      "group": "motion",
+      "tags": [
+        "室内球场",
+        "court",
+        "shoes",
+        "squeak",
+        "shuffle",
+        "basketball",
+        "handball",
+        "sport",
+        "球鞋",
+        "鞋底",
+        "急停",
+        "脚步",
+        "篮球",
+        "手球",
+        "运动"
+      ],
+      "originals": [
+        "0938.wav"
+      ],
+      "files": [
+        "motion_court_squeak-01.wav"
+      ],
+      "sources": [
+        "motion-bsb-0938"
+      ],
+      "gain": 0.67,
+      "pitch": 0.017,
+      "voices": 3,
+      "cooldown": 0.06,
+      "priority": 1
+    },
+    "motion_skate_roll": {
+      "label": "滑板场滚轮与落地",
+      "group": "motion",
+      "tags": [
+        "滑板场",
+        "skate",
+        "park",
+        "skatepark",
+        "wheels",
+        "roll",
+        "landing",
+        "ambience",
+        "sport",
+        "滑板",
+        "滑行",
+        "轮子",
+        "轮声",
+        "滚动",
+        "环境",
+        "运动"
+      ],
+      "originals": [
+        "3543.wav",
+        "3544.wav"
+      ],
+      "files": [
+        "motion_skate_roll-01.wav",
+        "motion_skate_roll-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-3543",
+        "motion-bsb-3544"
+      ],
+      "gain": 0.61,
+      "pitch": 0.0,
+      "voices": 1,
+      "cooldown": 0.35,
+      "priority": 1,
+      "take_sources": [
+        "motion-bsb-3543",
+        "motion-bsb-3544"
+      ]
+    },
+    "motion_dumbbell_pick": {
+      "label": "抓起哑铃",
+      "group": "motion",
+      "tags": [
+        "健身",
+        "gym",
+        "dumbbell",
+        "10kg",
+        "grab",
+        "pickup",
+        "metal",
+        "sport",
+        "抓握",
+        "拿起",
+        "提起",
+        "举重",
+        "金属",
+        "运动"
+      ],
+      "originals": [
+        "3292.wav",
+        "3293.wav",
+        "3294.wav"
+      ],
+      "files": [
+        "motion_dumbbell_pick-01.wav",
+        "motion_dumbbell_pick-02.wav",
+        "motion_dumbbell_pick-03.wav"
+      ],
+      "sources": [
+        "motion-bsb-3292",
+        "motion-bsb-3293",
+        "motion-bsb-3294"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-3292",
+        "motion-bsb-3293",
+        "motion-bsb-3294"
+      ]
+    },
+    "motion_dumbbell_set": {
+      "label": "哑铃放回木地板",
+      "group": "motion",
+      "tags": [
+        "健身",
+        "gym",
+        "dumbbell",
+        "10kg",
+        "place",
+        "down",
+        "wood",
+        "floor",
+        "metal",
+        "sport",
+        "放下",
+        "落地",
+        "举重",
+        "金属",
+        "木地板",
+        "运动"
+      ],
+      "originals": [
+        "3295.wav",
+        "3296.wav",
+        "3297.wav"
+      ],
+      "files": [
+        "motion_dumbbell_set-01.wav",
+        "motion_dumbbell_set-02.wav",
+        "motion_dumbbell_set-03.wav"
+      ],
+      "sources": [
+        "motion-bsb-3295",
+        "motion-bsb-3296",
+        "motion-bsb-3297"
+      ],
+      "gain": 0.78,
+      "pitch": 0.016,
+      "voices": 4,
+      "cooldown": 0.046,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-3295",
+        "motion-bsb-3296",
+        "motion-bsb-3297"
+      ]
+    },
+    "motion_dumbbell_reps": {
+      "label": "哑铃连续训练",
+      "group": "motion",
+      "tags": [
+        "健身",
+        "gym",
+        "dumbbell",
+        "10kg",
+        "workout",
+        "sequence",
+        "reps",
+        "metal",
+        "sport",
+        "连续",
+        "训练",
+        "举重",
+        "金属",
+        "运动"
+      ],
+      "originals": [
+        "3290.wav",
+        "3291.wav"
+      ],
+      "files": [
+        "motion_dumbbell_reps-01.wav",
+        "motion_dumbbell_reps-02.wav"
+      ],
+      "sources": [
+        "motion-bsb-3290",
+        "motion-bsb-3291"
+      ],
+      "gain": 0.76,
+      "pitch": 0.007,
+      "voices": 2,
+      "cooldown": 0.13,
+      "priority": 2,
+      "take_sources": [
+        "motion-bsb-3290",
+        "motion-bsb-3291"
+      ]
     }
   }
 }

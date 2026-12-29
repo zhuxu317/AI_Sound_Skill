@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<!--
+MIT License
+
+Copyright (c) 2026 zhuxu317
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全库搜索 · SFX LAB</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f5f0;--ink:#222821;--orange:#ff8852;--line:#dfe2d9;--dim:#5d6659;--rust:#9a350f}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,"PingFang SC",sans-serif}
+main{width:min(94%,1024px);margin:4vh auto}
+a{color:inherit;text-underline-offset:4px}
+header,.spread,.line,.tools,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.spread,footer{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,39px)}h2{font-size:16px}
+mark{background:none;color:var(--rust);font:700 13px monospace;letter-spacing:.13em}
+p,footer,small{font-size:13px;color:var(--dim)}
+button,input,select,.save{color:inherit;font:550 14px system-ui,sans-serif;background:white;padding:10px 13px;border:1px solid var(--line);border-radius:9px;min-height:43px}
+button,.save,select{cursor:pointer;touch-action:manipulation;text-decoration:none;white-space:nowrap}
+button:hover,.save:hover{border-color:var(--orange)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #0f87d3;outline-offset:2px}
+#player{position:sticky;top:4px;background:var(--ink);color:white;padding:14px 19px;border-radius:15px;margin:20px 0 16px;z-index:2}
+audio{display:block;width:100%;height:40px;margin-top:12px;border-radius:30px}
+#player button{background:#373e34;border-color:#5a6257;font-size:13px;min-height:34px;padding:7px 12px}
+#player button[aria-pressed=true]{background:var(--orange);border-color:transparent;color:var(--ink)}
+#now{font-size:15px;color:#ffd6bc}
+nav{gap:6px;margin-top:12px}
+nav button{border-radius:22px;font-size:13px}
+nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:transparent}
+#sections{border-top:1px solid var(--line);padding-top:10px}
+#sections[hidden],#groups[hidden]{display:none}
+#sections button{background:transparent;border-color:transparent;padding:7px 11px;min-height:38px}
+#sections button[aria-pressed=true]{color:var(--rust);background:#ffe2d3;border-color:#f8c4a7}
+input{flex:1;font-size:16px;font-weight:400;min-width:130px}
+#count{margin:16px 2px 10px}
+article{margin:8px 0;background:white;border:1px solid var(--line);border-radius:13px;padding:14px 16px;scroll-margin-top:160px}
+article.active{border-color:var(--orange);box-shadow:0 0 0 1px var(--orange)}
+.try{background:var(--orange);border-color:transparent;font-weight:650;min-width:78px}
+.active .try{background:var(--ink);color:white}
+.save{background:var(--paper)}
+details{overflow-wrap:anywhere;color:var(--dim);font-size:13px;margin-top:8px}
+summary{cursor:pointer;width:fit-content}
+details a{margin-right:12px}
+.tools{gap:6px}
+select{max-width:165px}
+#empty{text-align:center;padding:20px}
+footer{margin:20px 0}
+@media(max-width:660px){
+header{gap:8px}#player{padding:12px;margin:12px 0}
+#player .spread{gap:4px}
+#now{font-size:13px}#player button{font-size:12px;padding:6px 9px}
+article{padding:12px;scroll-margin-top:178px}
+.tools{width:100%}.tools .save{margin-left:auto}
+button,input,select,.save{padding:9px 8px}
+.tools button,.tools select,.tools .save{font-size:13px}
+.tools select{max-width:110px}.try{min-width:65px}
+nav button{padding:7px 10px;min-height:38px}
+#sections{gap:3px}
+#sections button{padding:7px 6px}
+}
+</style>
+<main>
+<header>
+<div><mark>SFX LAB　/　CC0</mark><h1 id="heading">全库搜索</h1><p>点「试听」播放，切换版本比较。长录音可拖动进度条。</p></div>
+
+</header>
+<section id="player">
+<div class="spread"><strong id="now" role="status">选一条声音开始试听</strong>
+<div class="line"><button id="loop" aria-pressed="false">循环关</button><button id="stop">■ 停止</button></div></div>
+<audio controls preload="none"></audio>
+</section>
+<div class="line"><input id="query" type="search" placeholder="搜索声音、文件名或作者…" aria-label="搜索声音"><button id="random">随机试听</button></div>
+<nav id="groups" aria-label="主题"></nav>
+<nav id="sections" aria-label="场景" hidden></nav><p id="count" role="status"></p>
+<div id="empty" hidden><p>没有找到匹配项</p><button id="clear">清空筛选</button></div>
+<div id="list"></div>
+<footer><span>声音保存在本地文件夹，移动或分享时请保留完整目录。</span><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 ↗</a></footer>
+</main>
+<script id="data" type="application/json">{"rows":[{"id":"sport_basket_bounce","label":"\u7bee\u7403 \u00b7 \u786c\u5730\u8fd0\u7403","tags":["\u7bee\u7403","basketball","dribble","bounce","\u8fd0\u7403","\u62cd\u7403","\u786c\u5730"],"section":"\u7bee\u7403","credits":[{"author":"kyles","href":"https://freesound.org/people/kyles/sounds/453757/"}],"group":"sports","files":[{"file":"sport_basket_bounce-01.wav","duration":0.5,"original":"453757.mp3 @ 0.282021-0.782021 s","loop":false},{"file":"sport_basket_bounce-02.wav","duration":0.5,"original":"453757.mp3 @ 1.766292-2.266292 s","loop":false},{"file":"sport_basket_bounce-03.wav","duration":0.5,"original":"453757.mp3 @ 3.291875-3.791875 s","loop":false},{"file":"sport_basket_bounce-04.wav","duration":0.5,"original":"453757.mp3 @ 4.844229-5.344229 s","loop":false},{"file":"sport_basket_bounce-05.wav","duration":0.5,"original":"453757.mp3 @ 8.229417-8.729417 s","loop":false}]},{"id":"sport_basket_net","label":"\u7bee\u7403 \u00b7 \u7a7a\u5fc3\u5165\u7f51","tags":["\u7bee\u7403","basketball","swish","net","\u7a7a\u5fc3","\u5165\u7f51","\u7bee\u7f51"],"section":"\u7bee\u7403","credits":[{"author":"Hann90","href":"https://freesound.org/people/Hann90/sounds/518048/"}],"group":"sports","files":[{"file":"sport_basket_net-01.wav","duration":0.416,"original":"518048.mp3 @ 0.234937-0.650937 s","loop":false},{"file":"sport_basket_net-02.wav","duration":0.416,"original":"518048.mp3 @ 1.639229-2.055229 s","loop":false},{"file":"sport_basket_net-03.wav","duration":0.416,"original":"518048.mp3 @ 3.580292-3.996292 s","loop":false},{"file":"sport_basket_net-04.wav","duration":0.416,"original":"518048.mp3 @ 4.153229-4.569229 s","loop":false}]},{"id":"sport_shoe_squeak","label":"\u7bee\u7403 \u00b7 \u7403\u978b\u6025\u505c","tags":["\u7bee\u7403","basketball","shoe","squeak","\u7403\u978b","\u6025\u505c","\u6469\u64e6"],"section":"\u7bee\u7403","credits":[{"author":"ThibaudVaerman","href":"https://bigsoundbank.com/gnashing-basketball-s0938.html"}],"group":"sports","files":[{"file":"sport_shoe_squeak-01.wav","duration":0.31,"original":"0938.wav @ 0.274187-0.584187 s","loop":false},{"file":"sport_shoe_squeak-02.wav","duration":0.31,"original":"0938.wav @ 0.752375-1.062375 s","loop":false},{"file":"sport_shoe_squeak-03.wav","duration":0.31,"original":"0938.wav @ 2.905792-3.215792 s","loop":false},{"file":"sport_shoe_squeak-04.wav","duration":0.31,"original":"0938.wav @ 4.964875-5.274875 s","loop":false}]},{"id":"sport_basket_run","label":"\u7bee\u7403 \u00b7 \u8fde\u7eed\u8fd0\u7403","tags":["\u7bee\u7403","basketball","dribbling","run","\u8fde\u7eed","\u8fd0\u7403","\u957f\u97f3"],"section":"\u7bee\u7403","credits":[{"author":"kyles","href":"https://freesound.org/people/kyles/sounds/453757/"}],"group":"sports","files":[{"file":"sport_basket_run-01.wav","duration":5.99,"original":"453757.mp3 @ 14.471667-20.461667 s","loop":false}]},{"id":"sport_soccer_kick","label":"\u8db3\u7403 \u00b7 \u811a\u80cc\u51fb\u7403","tags":["\u8db3\u7403","soccer","football","kick","shot","\u5c04\u95e8","\u8e22\u7403"],"section":"\u8db3\u7403","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/ball-kicked-s1044.html"}],"group":"sports","files":[{"file":"sport_soccer_kick-01.wav","duration":0.59,"original":"1044.wav @ 0.307208-0.897208 s","loop":false},{"file":"sport_soccer_kick-02.wav","duration":0.59,"original":"1044.wav @ 2.413979-3.003979 s","loop":false},{"file":"sport_soccer_kick-03.wav","duration":0.59,"original":"1044.wav @ 5.216521-5.806521 s","loop":false},{"file":"sport_soccer_kick-04.wav","duration":0.59,"original":"1044.wav @ 7.955833-8.545833 s","loop":false},{"file":"sport_soccer_kick-05.wav","duration":0.59,"original":"1044.wav @ 10.697021-11.287021 s","loop":false}]},{"id":"sport_soccer_net","label":"\u8db3\u7403 \u00b7 \u7403\u7f51\u632f\u52a8","tags":["\u8db3\u7403","soccer","football","net","\u5165\u7f51","\u7403\u7f51","\u632f\u52a8"],"section":"\u8db3\u7403","credits":[{"author":"Luisa_Sanchez","href":"https://freesound.org/people/Luisa_Sanchez/sounds/816989/"}],"group":"sports","files":[{"file":"sport_soccer_net-01.wav","duration":0.48,"original":"816989.mp3 @ 0.139625-0.619625 s","loop":false}]},{"id":"sport_tennis_hit","label":"\u7f51\u7403 \u00b7 \u62cd\u7ebf\u51fb\u7403","tags":["\u7f51\u7403","tennis","racket","hit","serve","\u53d1\u7403","\u6325\u62cd"],"section":"\u7f51\u7403","credits":[{"author":"jacklilley","href":"https://freesound.org/people/jacklilley/sounds/338122/"}],"group":"sports","files":[{"file":"sport_tennis_hit-01.wav","duration":0.61,"original":"338122.mp3 @ 4.049563-4.659562 s","loop":false},{"file":"sport_tennis_hit-02.wav","duration":0.61,"original":"338122.mp3 @ 7.852521-8.462521 s","loop":false},{"file":"sport_tennis_hit-03.wav","duration":0.61,"original":"338122.mp3 @ 11.735312-12.345313 s","loop":false}]},{"id":"sport_tennis_bounce","label":"\u7f51\u7403 \u00b7 \u843d\u5730\u5f39\u8df3","tags":["\u7f51\u7403","tennis","bounce","ground","\u843d\u5730","\u53cd\u5f39"],"section":"\u7f51\u7403","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/tennis-ball-bounce-s0584.html"}],"group":"sports","files":[{"file":"sport_tennis_bounce-01.wav","duration":0.38,"original":"0584.wav @ 0.082250-0.462250 s","loop":false},{"file":"sport_tennis_bounce-02.wav","duration":0.38,"original":"0584.wav @ 3.351167-3.731167 s","loop":false},{"file":"sport_tennis_bounce-03.wav","duration":0.38,"original":"0584.wav @ 6.710625-7.090625 s","loop":false},{"file":"sport_tennis_bounce-04.wav","duration":0.38,"original":"0584.wav @ 10.482896-10.862896 s","loop":false}]},{"id":"sport_ping_hit","label":"\u4e52\u4e53\u7403 \u00b7 \u7403\u62cd\u89e6\u7403","tags":["\u4e52\u4e53\u7403","ping","pong","table","tennis","paddle","racket","\u98a0\u7403","\u7403\u62cd"],"section":"\u4e52\u4e53\u7403","credits":[{"author":"giddster","href":"https://freesound.org/people/giddster/sounds/414458/"}],"group":"sports","files":[{"file":"sport_ping_hit-01.wav","duration":0.21,"original":"414458.mp3 @ 1.205167-1.415167 s","loop":false},{"file":"sport_ping_hit-02.wav","duration":0.21,"original":"414458.mp3 @ 1.659854-1.869854 s","loop":false},{"file":"sport_ping_hit-03.wav","duration":0.21,"original":"414458.mp3 @ 3.113583-3.323583 s","loop":false},{"file":"sport_ping_hit-04.wav","duration":0.21,"original":"414458.mp3 @ 4.419958-4.629958 s","loop":false}]},{"id":"sport_ping_soft","label":"\u4e52\u4e53\u7403 \u00b7 \u539a\u80f6\u62cd","tags":["\u4e52\u4e53\u7403","ping","pong","table","tennis","padded","soft","\u539a\u80f6","\u7403\u62cd"],"section":"\u4e52\u4e53\u7403","credits":[{"author":"el_boss","href":"https://freesound.org/people/el_boss/sounds/628635/"}],"group":"sports","files":[{"file":"sport_ping_soft-01.wav","duration":0.22,"original":"628635.mp3 @ 0.246375-0.466375 s","loop":false},{"file":"sport_ping_soft-02.wav","duration":0.22,"original":"628635.mp3 @ 0.662312-0.882313 s","loop":false},{"file":"sport_ping_soft-03.wav","duration":0.22,"original":"628635.mp3 @ 1.183354-1.403354 s","loop":false}]},{"id":"sport_ping_hard","label":"\u4e52\u4e53\u7403 \u00b7 \u786c\u6728\u62cd","tags":["\u4e52\u4e53\u7403","ping","pong","table","tennis","hard","paddle","\u8584\u6728","\u7403\u62cd"],"section":"\u4e52\u4e53\u7403","credits":[{"author":"el_boss","href":"https://freesound.org/people/el_boss/sounds/628636/"}],"group":"sports","files":[{"file":"sport_ping_hard-01.wav","duration":0.22,"original":"628636.mp3 @ 2.846646-3.066646 s","loop":false},{"file":"sport_ping_hard-02.wav","duration":0.22,"original":"628636.mp3 @ 3.520708-3.740708 s","loop":false},{"file":"sport_ping_hard-03.wav","duration":0.22,"original":"628636.mp3 @ 4.156854-4.376854 s","loop":false},{"file":"sport_ping_hard-04.wav","duration":0.22,"original":"628636.mp3 @ 7.092708-7.312708 s","loop":false}]},{"id":"sport_ping_table","label":"\u4e52\u4e53\u7403 \u00b7 \u7403\u53f0\u53cd\u5f39","tags":["\u4e52\u4e53\u7403","ping","pong","table","tennis","bounce","\u7403\u684c","\u843d\u53f0"],"section":"\u4e52\u4e53\u7403","credits":[{"author":"giddster","href":"https://freesound.org/people/giddster/sounds/414460/"}],"group":"sports","files":[{"file":"sport_ping_table-01.wav","duration":0.215,"original":"414460.mp3 @ 0.393479-0.608479 s","loop":false},{"file":"sport_ping_table-02.wav","duration":0.215,"original":"414460.mp3 @ 0.887333-1.102333 s","loop":false},{"file":"sport_ping_table-03.wav","duration":0.215,"original":"414460.mp3 @ 1.331562-1.546563 s","loop":false},{"file":"sport_ping_table-04.wav","duration":0.215,"original":"414460.mp3 @ 1.734104-1.949104 s","loop":false}]},{"id":"sport_ping_rally","label":"\u4e52\u4e53\u7403 \u00b7 \u8fde\u7eed\u5bf9\u6253","tags":["\u4e52\u4e53\u7403","ping","pong","table","tennis","\u8fde\u7eed","\u5bf9\u6253","rally"],"section":"\u4e52\u4e53\u7403","credits":[{"author":"cribbler","href":"https://freesound.org/people/cribbler/sounds/376508/"}],"group":"sports","files":[{"file":"sport_ping_rally-01.wav","duration":7.99,"original":"376508.mp3 @ 0.122917-8.112917 s","loop":false}]},{"id":"sport_golf_swing","label":"\u9ad8\u5c14\u592b \u00b7 \u6728\u6746\u6325\u51fb","tags":["\u9ad8\u5c14\u592b","golf","swing","wood","\u6325\u6746"],"section":"\u9ad8\u5c14\u592b","credits":[{"author":"Christophe","href":"https://bigsoundbank.com/golf-swing-with-a-wooden-club-s0455.html"}],"group":"sports","files":[{"file":"sport_golf_swing-01.wav","duration":0.56,"original":"0455.wav @ 0.225021-0.785021 s","loop":false},{"file":"sport_golf_swing-02.wav","duration":0.56,"original":"0455.wav @ 3.266396-3.826396 s","loop":false},{"file":"sport_golf_swing-03.wav","duration":0.56,"original":"0455.wav @ 6.749792-7.309792 s","loop":false}]},{"id":"sport_golf_hit","label":"\u9ad8\u5c14\u592b \u00b7 \u6746\u9762\u51fb\u7403","tags":["\u9ad8\u5c14\u592b","golf","club","hit","drive","\u51fb\u7403","\u5f00\u7403"],"section":"\u9ad8\u5c14\u592b","credits":[{"author":"Mikes-MultiMedia","href":"https://freesound.org/people/Mikes-MultiMedia/sounds/402994/"}],"group":"sports","files":[{"file":"sport_golf_hit-01.wav","duration":0.535,"original":"402994.mp3 @ 0.941125-1.476125 s","loop":false},{"file":"sport_golf_hit-02.wav","duration":0.535,"original":"402994.mp3 @ 3.745125-4.280125 s","loop":false},{"file":"sport_golf_hit-03.wav","duration":0.535,"original":"402994.mp3 @ 7.460292-7.995292 s","loop":false},{"file":"sport_golf_hit-04.wav","duration":0.535,"original":"402994.mp3 @ 9.212708-9.747708 s","loop":false}]},{"id":"sport_golf_cup","label":"\u9ad8\u5c14\u592b \u00b7 \u7403\u843d\u6d1e\u676f","tags":["\u9ad8\u5c14\u592b","golf","cup","hole","\u5165\u6d1e","\u843d\u676f"],"section":"\u9ad8\u5c14\u592b","credits":[{"author":"Scottrex05","href":"https://freesound.org/people/Scottrex05/sounds/593482/"}],"group":"sports","files":[{"file":"sport_golf_cup-01.wav","duration":0.53,"original":"593482.mp3 @ 1.042687-1.572688 s","loop":false},{"file":"sport_golf_cup-02.wav","duration":0.53,"original":"593482.mp3 @ 4.336958-4.866958 s","loop":false},{"file":"sport_golf_cup-03.wav","duration":0.53,"original":"593482.mp3 @ 9.772917-10.302917 s","loop":false}]},{"id":"sport_badminton","label":"\u7fbd\u6bdb\u7403 \u00b7 \u9986\u5185\u51fb\u7403","tags":["\u7fbd\u6bdb\u7403","badminton","racket","shuttle","\u51fb\u7403"],"section":"\u7fbd\u6bdb\u7403","credits":[{"author":"14FPanskaBubik_Lukas","href":"https://freesound.org/people/14FPanskaBubik_Lukas/sounds/418533/"}],"group":"sports","files":[{"file":"sport_badminton-01.wav","duration":0.78,"original":"418533.mp3 @ 0.721083-1.501083 s","loop":false}]},{"id":"sport_pool_break","label":"\u53f0\u7403 \u00b7 \u5f00\u7403","tags":["\u53f0\u7403","billiards","snooker","pool","break","\u5f00\u7403","\u649e\u7403"],"section":"\u53f0\u7403","credits":[{"author":"AmberdeMeillon","href":"https://freesound.org/people/AmberdeMeillon/sounds/443052/"}],"group":"sports","files":[{"file":"sport_pool_break-01.wav","duration":1.04,"original":"443052.mp3 @ 4.388625-5.428625 s","loop":false}]},{"id":"sport_pool_click","label":"\u53f0\u7403 \u00b7 \u7403\u4f53\u78b0\u649e","tags":["\u53f0\u7403","billiards","pool","ball","click","\u78b0\u649e"],"section":"\u53f0\u7403","credits":[{"author":"Hankof","href":"https://freesound.org/people/Hankof/sounds/655629/"}],"group":"sports","files":[{"file":"sport_pool_click-01.wav","duration":0.47,"original":"655629.mp3 @ 0.151438-0.621437 s","loop":false}]},{"id":"sport_bowling","label":"\u4fdd\u9f84\u7403 \u00b7 \u7403\u74f6\u5012\u5730","tags":["\u4fdd\u9f84\u7403","bowling","pins","strike","\u5168\u4e2d","\u5012\u74f6"],"section":"\u4fdd\u9f84\u7403","credits":[{"author":"Raclure","href":"https://freesound.org/people/Raclure/sounds/458869/"}],"group":"sports","files":[{"file":"sport_bowling-01.wav","duration":1.04,"original":"458869.mp3 @ 0.022625-1.062625 s","loop":false}]},{"id":"sport_baseball","label":"\u68d2\u7403 \u00b7 \u51fb\u7403","tags":["\u68d2\u7403","baseball","bat","hit","\u51fb\u7403"],"section":"\u68d2\u7403","credits":[{"author":"martinimeniscus","href":"https://freesound.org/people/martinimeniscus/sounds/162873/"}],"group":"sports","files":[{"file":"sport_baseball-01.wav","duration":0.62,"original":"162873.mp3 @ 0.032771-0.652771 s","loop":false}]},{"id":"sport_basket_pound","label":"\u7bee\u7403 \u00b7 \u5927\u529b\u8fd0\u7403","tags":["\u7bee\u7403","basketball","heavy","pound","dribble","indoor","\u5ba4\u5185","\u7403\u9986","\u5927\u529b","\u8fd0\u7403","\u91cd\u62cd","\u91cd\u8fd0"],"section":"\u7bee\u7403","credits":[{"author":"Kohen S. (DigPro120)","href":"https://freesound.org/people/DigPro120/sounds/859910/"}],"group":"sports","files":[{"file":"sport_basket_pound-01.wav","duration":0.38,"original":"859910.mp3 @ 0.092979-0.472979 s","loop":false},{"file":"sport_basket_pound-02.wav","duration":0.38,"original":"859910.mp3 @ 1.092396-1.472396 s","loop":false},{"file":"sport_basket_pound-03.wav","duration":0.38,"original":"859910.mp3 @ 1.806208-2.186208 s","loop":false},{"file":"sport_basket_pound-04.wav","duration":0.38,"original":"859910.mp3 @ 2.798354-3.178354 s","loop":false}]},{"id":"sport_soccer_drive","label":"\u8db3\u7403 \u00b7 \u5927\u529b\u62bd\u5c04","tags":["\u8db3\u7403","soccer","football","strong","kick","power","shot","\u6b63\u811a\u80cc","\u5927\u529b","\u62bd\u5c04","\u5c04\u95e8"],"section":"\u8db3\u7403","credits":[{"author":"YannSauvin","href":"https://freesound.org/people/YannSauvin/sounds/779095/"}],"group":"sports","files":[{"file":"sport_soccer_drive-01.wav","duration":0.3,"original":"779095.mp3 @ 27.718688-28.018687 s","loop":false},{"file":"sport_soccer_drive-02.wav","duration":0.3,"original":"779095.mp3 @ 31.420750-31.720750 s","loop":false},{"file":"sport_soccer_drive-03.wav","duration":0.3,"original":"779095.mp3 @ 35.456729-35.756729 s","loop":false},{"file":"sport_soccer_drive-04.wav","duration":0.3,"original":"779095.mp3 @ 38.611417-38.911417 s","loop":false}]},{"id":"sport_tennis_sweet","label":"\u7f51\u7403 \u00b7 \u751c\u533a\u91cd\u51fb","tags":["\u7f51\u7403","tennis","serve","sweet","spot","smash","string","\u53d1\u7403","\u91cd\u51fb","\u751c\u70b9\u533a","\u751c\u533a","\u5927\u529b","\u6e05\u8106","\u62cd\u7ebf"],"section":"\u7f51\u7403","credits":[{"author":"jamesdrake89","href":"https://freesound.org/people/jamesdrake89/sounds/662264/"}],"group":"sports","files":[{"file":"sport_tennis_sweet-01.wav","duration":0.31,"original":"662264.mp3 @ 0.067375-0.377375 s","loop":false},{"file":"sport_tennis_sweet-02.wav","duration":0.31,"original":"662264.mp3 @ 5.987667-6.297667 s","loop":false},{"file":"sport_tennis_sweet-03.wav","duration":0.31,"original":"662264.mp3 @ 8.474917-8.784917 s","loop":false},{"file":"sport_tennis_sweet-04.wav","duration":0.31,"original":"662264.mp3 @ 11.658021-11.968021 s","loop":false}]},{"id":"sport_ping_smash","label":"\u4e52\u4e53\u7403 \u00b7 \u6b63\u624b\u6263\u6740","tags":["\u4e52\u4e53\u7403","table","tennis","ping","pong","smash","drive","\u6b63\u624b","\u6263\u6740","\u7206\u51b2","\u5927\u529b","\u51fb\u7403"],"section":"\u4e52\u4e53\u7403","credits":[{"author":"Chilsville","href":"https://freesound.org/people/Chilsville/sounds/610681/"}],"group":"sports","files":[{"file":"sport_ping_smash-01.wav","duration":0.118,"original":"610681.mp3 @ 0.856021-0.974021 s","loop":false},{"file":"sport_ping_smash-02.wav","duration":0.118,"original":"610681.mp3 @ 2.258313-2.376313 s","loop":false},{"file":"sport_ping_smash-03.wav","duration":0.118,"original":"610681.mp3 @ 3.525021-3.643021 s","loop":false},{"file":"sport_ping_smash-04.wav","duration":0.118,"original":"610681.mp3 @ 4.856917-4.974917 s","loop":false}]}],"groups":{"sports":"\u4f53\u80b2\u5b9e\u5f55"},"standalone":true}</script>
+<script>
+const $=id=>document.getElementById(id),voice=document.querySelector('audio');
+const {rows,groups,standalone}=JSON.parse($('data').textContent);
+const elements=[];
+const add=(parent,tag,text,cls='')=>{
+ const el=document.createElement(tag);el.className=cls;el.textContent=text;parent.appendChild(el);return el;
+};
+let current=null,group='',section='',revision=0;
+const secs=s=>s>=60?Math.floor(s/60)+' 分 '+Math.round(s%60)+' 秒':s<1?Math.round(s*1000)+' ms':Number(s.toFixed(2))+' 秒';
+if(standalone){
+ $('heading').textContent=Object.values(groups)[0];
+ document.title=$('heading').textContent+' · SFX LAB';
+}
+function loop(flag){
+ voice.loop=flag;$('loop').textContent=flag?'循环开':'循环关';$('loop').setAttribute('aria-pressed',String(flag));
+}
+$('loop').onclick=()=>loop(!voice.loop);
+function update(){
+ if(!current)return;
+ const playing=!voice.paused&&!voice.ended;
+ current.row.classList.toggle('active',playing);
+ current.button.textContent=playing?'■ 停止':'▶ 试听';
+ $('now').textContent=(playing?'播放中　':voice.ended?'已播完　':'已暂停　')+current.title;
+}
+function stop(){
+ ++revision;
+ if(current){current.row.classList.remove('active');current.button.textContent='▶ 试听'}
+ current=null;voice.pause();voice.removeAttribute('src');voice.load();loop(false);
+ $('now').textContent='已停止';
+}
+$('stop').onclick=stop;
+voice.volume=.36;
+for(const name of ['playing','ended','pause'])voice.addEventListener(name,update);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')stop()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)voice.pause()});
+for(const sound of rows){
+ const row=add($('list'),'article','');row.dataset.id=sound.id;
+ const top=add(row,'div','','spread'),label=add(top,'div','');
+ add(label,'h2',sound.label);const meta=add(label,'p','');
+ const tools=add(top,'div','','tools'),button=add(tools,'button','▶ 试听','try');
+ button.setAttribute('aria-label','试听 '+sound.label);
+ const select=add(tools,'select','');select.setAttribute('aria-label',sound.label+' 的版本');
+ sound.files.forEach((file,i)=>add(select,'option','版本 '+(i+1)+' / '+sound.files.length));
+ select.hidden=sound.files.length<2;
+ const save=add(tools,'a','↓ 下载','save');
+ const details=add(row,'details','');add(details,'summary','录音出处 · '+sound.id);
+ const credits=add(details,'div','');
+ const note=add(details,'p','');
+ const kind=sound.files[0].loop?'循环 loop':'单次 once';
+ const files=sound.files.map(f=>f.file.toLowerCase());
+ const item={row,button,select,sound,play,choose,files,keys:[sound.id,sound.label,groups[sound.group],sound.section,kind,...sound.tags,...files,...sound.credits.map(c=>c.author)].join(' ').toLowerCase()};
+ function choose(){
+   const index=select.selectedIndex,file=sound.files[index];
+   credits.replaceChildren();
+   const sources=file.credit===undefined?sound.credits:[sound.credits[file.credit]];
+   for(const c of sources){
+     const a=add(credits,'a',c.author+' ↗');a.href=c.href;a.target='_blank';a.rel='noopener';
+   }
+   item.title=sound.label+(select.hidden?'':' · '+(index+1));
+   item.loop=file.loop;
+   const directory=sound.bank?'../game-sfx-engineer/assets/'+sound.bank+'/':'../packs/'+sound.group+'/';
+   save.href=(standalone?'':directory)+file.file.split('/').map(encodeURIComponent).join('/');
+   const filename=file.file.split('/').pop(),ext=filename.split('.').pop().toUpperCase();
+   if(location.protocol==='file:'){
+     // file: URLs can be opaque origins. Browsers can ignore download and navigate away.
+     save.textContent='原 '+ext+' ↗';save.target='_blank';save.rel='noopener';
+     save.title='在新标签页打开原文件，可用浏览器的“另存为”保存';
+   }else{
+     save.download=filename;save.textContent='↓ '+ext;
+   }
+   meta.textContent=[sound.section||groups[sound.group],secs(file.duration),file.loop?'循环片段':'单次播放'].join('　·　');
+   note.textContent=filename+'　·　'+(typeof file.original==='string'?file.original:JSON.stringify(file.original));
+ }
+ async function play(){
+   stop();current=item;const ticket=revision;
+   voice.src=save.href;loop(item.loop);
+   try{await voice.play()}catch(e){
+      if(ticket===revision)$('now').textContent='未能播放，请检查解压目录或下载音频';
+   }
+ }
+ button.onclick=()=>current===item&&!voice.paused?stop():play();
+ select.onchange=()=>{choose();play()};
+ choose();elements.push(item);
+}
+function filter(){
+ const terms=$('query').value.trim().toLowerCase().split(/\s+/).map(term=>
+   /\.(wav|ogg)$/.test(term)?term.split(/[\\/]/).pop():term);
+ const shown=elements.filter(item=>{
+   item.row.hidden=!!((group&&group!==item.sound.group)||(section&&section!==item.sound.section)||terms.some(x=>!item.keys.includes(x)));
+   if(!item.row.hidden){
+     const match=item.files.findIndex(name=>terms.includes(name));
+     if(match>=0 && item.select.selectedIndex!==match){
+       if(current===item)stop();
+       item.select.selectedIndex=match;
+       item.choose();
+     }
+   }
+   return !item.row.hidden;
+ });
+ $('count').textContent=shown.length+' 个条目　/　'+shown.reduce((n,x)=>n+x.sound.files.length,0)+' 条音频';
+ $('empty').hidden=!!shown.length;$('random').disabled=!shown.length;
+ if(current?.row.hidden)stop();
+}
+$('query').oninput=filter;
+function showSections(){
+ section='';
+ const bar=$('sections');
+ bar.replaceChildren();
+ const names=[...new Set(rows.filter(r=>!group||r.group===group).map(r=>r.section).filter(Boolean))];
+ bar.hidden=(!group&&!standalone)||names.length<2;
+ if(bar.hidden)return;
+ for(const name of ['',...names]){
+   const b=add(bar,'button',name||'全部场景');
+   b.setAttribute('aria-pressed',String(!name));
+   b.onclick=()=>{
+     section=name;
+     for(const x of bar.children)x.setAttribute('aria-pressed',String(x===b));
+     filter();
+   };
+ }
+}
+for(const [id,label] of Object.entries({'':'全部',...groups})){
+ const b=add($('groups'),'button',label);b.dataset.group=id;b.setAttribute('aria-pressed',String(!id));
+ b.onclick=()=>{group=id;for(const x of $('groups').children)x.setAttribute('aria-pressed',String(x===b));showSections();filter()};
+}
+$('groups').hidden=standalone&&Object.keys(groups).length===1;
+$('clear').onclick=()=>{$('query').value='';$('groups').firstElementChild.click()};
+$('random').onclick=()=>{
+ const items=elements.filter(e=>!e.row.hidden);
+ const x=items[Math.floor(Math.random()*items.length)];
+ x.select.selectedIndex=Math.floor(Math.random()*x.sound.files.length);x.select.onchange();
+ x.row.scrollIntoView({block:'nearest'});
+};
+showSections();filter();
+</script></html>

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<!--
+MIT License
+
+Copyright (c) 2026 zhuxu317
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全库搜索 · SFX LAB</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f5f0;--ink:#222821;--orange:#ff8852;--line:#dfe2d9;--dim:#5d6659;--rust:#9a350f}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,"PingFang SC",sans-serif}
+main{width:min(94%,1024px);margin:4vh auto}
+a{color:inherit;text-underline-offset:4px}
+header,.spread,.line,.tools,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.spread,footer{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,4vw,39px)}h2{font-size:16px}
+mark{background:none;color:var(--rust);font:700 13px monospace;letter-spacing:.13em}
+p,footer,small{font-size:13px;color:var(--dim)}
+button,input,select,.save{color:inherit;font:550 14px system-ui,sans-serif;background:white;padding:10px 13px;border:1px solid var(--line);border-radius:9px;min-height:43px}
+button,.save,select{cursor:pointer;touch-action:manipulation;text-decoration:none;white-space:nowrap}
+button:hover,.save:hover{border-color:var(--orange)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #0f87d3;outline-offset:2px}
+#player{position:sticky;top:4px;background:var(--ink);color:white;padding:14px 19px;border-radius:15px;margin:20px 0 16px;z-index:2}
+audio{display:block;width:100%;height:40px;margin-top:12px;border-radius:30px}
+#player button{background:#373e34;border-color:#5a6257;font-size:13px;min-height:34px;padding:7px 12px}
+#player button[aria-pressed=true]{background:var(--orange);border-color:transparent;color:var(--ink)}
+#now{font-size:15px;color:#ffd6bc}
+nav{gap:6px;margin-top:12px}
+nav button{border-radius:22px;font-size:13px}
+nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:transparent}
+#sections{border-top:1px solid var(--line);padding-top:10px}
+#sections[hidden],#groups[hidden]{display:none}
+#sections button{background:transparent;border-color:transparent;padding:7px 11px;min-height:38px}
+#sections button[aria-pressed=true]{color:var(--rust);background:#ffe2d3;border-color:#f8c4a7}
+input{flex:1;font-size:16px;font-weight:400;min-width:130px}
+#count{margin:16px 2px 10px}
+article{margin:8px 0;background:white;border:1px solid var(--line);border-radius:13px;padding:14px 16px;scroll-margin-top:160px}
+article.active{border-color:var(--orange);box-shadow:0 0 0 1px var(--orange)}
+.try{background:var(--orange);border-color:transparent;font-weight:650;min-width:78px}
+.active .try{background:var(--ink);color:white}
+.save{background:var(--paper)}
+details{overflow-wrap:anywhere;color:var(--dim);font-size:13px;margin-top:8px}
+summary{cursor:pointer;width:fit-content}
+details a{margin-right:12px}
+.tools{gap:6px}
+select{max-width:165px}
+#empty{text-align:center;padding:20px}
+footer{margin:20px 0}
+@media(max-width:660px){
+header{gap:8px}#player{padding:12px;margin:12px 0}
+#player .spread{gap:4px}
+#now{font-size:13px}#player button{font-size:12px;padding:6px 9px}
+article{padding:12px;scroll-margin-top:178px}
+.tools{width:100%}.tools .save{margin-left:auto}
+button,input,select,.save{padding:9px 8px}
+.tools button,.tools select,.tools .save{font-size:13px}
+.tools select{max-width:110px}.try{min-width:65px}
+nav button{padding:7px 10px;min-height:38px}
+#sections{gap:3px}
+#sections button{padding:7px 6px}
+}
+</style>
+<main>
+<header>
+<div><mark>SFX LAB　/　CC0</mark><h1 id="heading">全库搜索</h1><p>点「试听」播放，切换版本比较。长录音可拖动进度条。</p></div>
+
+</header>
+<section id="player">
+<div class="spread"><strong id="now" role="status">选一条声音开始试听</strong>
+<div class="line"><button id="loop" aria-pressed="false">循环关</button><button id="stop">■ 停止</button></div></div>
+<audio controls preload="none"></audio>
+</section>
+<div class="line"><input id="query" type="search" placeholder="搜索声音、文件名或作者…" aria-label="搜索声音"><button id="random">随机试听</button></div>
+<nav id="groups" aria-label="主题"></nav>
+<nav id="sections" aria-label="场景" hidden></nav><p id="count" role="status"></p>
+<div id="empty" hidden><p>没有找到匹配项</p><button id="clear">清空筛选</button></div>
+<div id="list"></div>
+<footer><span>声音保存在本地文件夹，移动或分享时请保留完整目录。</span><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 ↗</a></footer>
+</main>
+<script id="data" type="application/json">{"rows":[{"id":"fauna_cat_meow","label":"\u732b \u00b7 \u55b5\u53eb","tags":["\u732b\u4e0e\u72d7","\u732b\u54aa","\u5c0f\u732b","\u732b\u53eb","\u55b5","\u55b5\u55b5","\u55b5\u545c","\u5ba0\u7269","\u732b\u53eb\u58f0","cat","meow","mewing","pet","feline","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u732b\u4e0e\u72d7","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/little-meow-of-a-cat-s0494.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/meow-cat-1-s1889.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/meow-cat-2-s1890.html"}],"group":"fauna","files":[{"file":"fauna_cat_meow-01.wav","duration":0.466,"original":"0494.wav","loop":false,"credit":0},{"file":"fauna_cat_meow-02.wav","duration":1.684,"original":"1889.wav","loop":false,"credit":1},{"file":"fauna_cat_meow-03.wav","duration":2.17,"original":"1890.wav","loop":false,"credit":2}]},{"id":"fauna_cat_purr","label":"\u732b \u00b7 \u547c\u565c","tags":["\u732b\u4e0e\u72d7","\u732b\u54aa","\u732b","\u732b\u53eb","\u547c\u565c","\u6253\u547c\u565c","\u5495\u565c","\u5b89\u629a","\u5ba0\u7269","cat","purr","purring","pet","feline","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u732b\u4e0e\u72d7","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/cat-purring-3-s1010.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/cat-purring-2-s0981.html"}],"group":"fauna","files":[{"file":"fauna_cat_purr-01.wav","duration":6.532,"original":"1010.wav","loop":false,"credit":0},{"file":"fauna_cat_purr-02.wav","duration":5.529,"original":"0981.wav","loop":false,"credit":1}]},{"id":"fauna_cat_growl","label":"\u732b \u00b7 \u8b66\u6212\u4f4e\u543c","tags":["\u732b\u4e0e\u72d7","\u732b\u54aa","\u732b","\u732b\u53eb","\u4f4e\u543c","\u5a01\u5413","\u8b66\u6212","\u53d1\u6012","\u5ba0\u7269","cat","growl","growling","warning","pet","feline","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u732b\u4e0e\u72d7","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/growling-cat-1-s1885.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/cat-complaining-s0658.html"}],"group":"fauna","files":[{"file":"fauna_cat_growl-01.wav","duration":1.689,"original":"1885.wav","loop":false,"credit":0},{"file":"fauna_cat_growl-02.wav","duration":2.37,"original":"0658.wav","loop":false,"credit":1}]},{"id":"fauna_dog_bark","label":"\u5c0f\u578b\u72ac \u00b7 \u77ed\u5420","tags":["\u732b\u4e0e\u72d7","\u72d7","\u72ac","\u72d7\u53eb","\u6c6a","\u6c6a\u6c6a","\u72ac\u5420","\u72d7\u5420","\u5c0f\u72d7","\u5ba0\u7269","dog","small","bark","barking","woof","canine","pet","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u732b\u4e0e\u72d7","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/barking-of-a-spitz-s0682.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/small-dog-barking-s0612.html"}],"group":"fauna","files":[{"file":"fauna_dog_bark-01.wav","duration":0.58,"original":"0682.wav","loop":false,"credit":0},{"file":"fauna_dog_bark-02.wav","duration":0.771,"original":"0612.wav","loop":false,"credit":1}]},{"id":"fauna_sled_dog","label":"\u96ea\u6a47\u72ac \u00b7 \u5420\u53eb","tags":["\u732b\u4e0e\u72d7","\u72d7","\u72ac","\u72d7\u53eb","\u72ac\u5420","\u72d7\u5420","\u96ea\u6a47\u72ac","\u96ea\u5730","\u6c6a\u6c6a","dog","sled","bark","barking","woof","canine","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u732b\u4e0e\u72d7","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/barking-dog-2-s2954.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/barking-dog-3-s2955.html"}],"group":"fauna","files":[{"file":"fauna_sled_dog-01.wav","duration":0.929,"original":"2954.wav","loop":false,"credit":0},{"file":"fauna_sled_dog-02.wav","duration":1.886,"original":"2955.wav","loop":false,"credit":1}]},{"id":"fauna_old_dog","label":"\u8001\u72ac \u00b7 \u5355\u58f0\u77ed\u5420","tags":["\u732b\u4e0e\u72d7","\u72d7","\u72ac","\u72d7\u53eb","\u72ac\u5420","\u72d7\u5420","\u5355\u58f0","\u8001\u72d7","\u770b\u95e8\u72ac","\u6c6a","dog","bark","barking","old","woof","canine","guard","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u732b\u4e0e\u72d7","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/old-dog-barking-1-s2352.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/old-dog-barking-2-s2353.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/old-dog-barking-3-s2354.html"}],"group":"fauna","files":[{"file":"fauna_old_dog-01.wav","duration":0.48,"original":"2352.wav","loop":false,"credit":0},{"file":"fauna_old_dog-02.wav","duration":0.581,"original":"2353.wav","loop":false,"credit":1},{"file":"fauna_old_dog-03.wav","duration":0.441,"original":"2354.wav","loop":false,"credit":2}]},{"id":"fauna_horse_neigh","label":"\u9a6c \u00b7 \u5636\u9e23","tags":["\u9a6c\u4e0e\u9a74","\u9a6c\u5339","\u9a6c\u53eb","\u9a6c\u5636","\u5636\u9e23","\u5750\u9a91","\u519c\u573a","\u9a6c\u53a9","horse","neigh","whinny","stable","mount","farm","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u9a6c\u4e0e\u9a74","credits":[{"author":"DenisChardonnet","href":"https://bigsoundbank.com/neighing-of-a-horse-1-s0284.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/neighing-horse-2-s0859.html"}],"group":"fauna","files":[{"file":"fauna_horse_neigh-01.wav","duration":1.592,"original":"0284.wav","loop":false,"credit":0},{"file":"fauna_horse_neigh-02.wav","duration":1.991,"original":"0859.wav","loop":false,"credit":1}]},{"id":"fauna_horse_snort","label":"\u9a6c \u00b7 \u55b7\u9f3b\u4e0e\u547c\u6c14","tags":["\u9a6c\u4e0e\u9a74","\u9a6c\u5339","\u55b7\u9f3b","\u547c\u5438","\u5598\u6c14","\u5750\u9a91","\u547c\u6c14","\u9a6c\u53a9","horse","snort","breath","breathing","stable","mount","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u9a6c\u4e0e\u9a74","credits":[{"author":"DenisChardonnet","href":"https://bigsoundbank.com/breath-of-a-horse-1-s0285.html"},{"author":"DenisChardonnet","href":"https://bigsoundbank.com/breath-of-a-horse-2-s0286.html"}],"group":"fauna","files":[{"file":"fauna_horse_snort-01.wav","duration":0.574,"original":"0285.wav","loop":false,"credit":0},{"file":"fauna_horse_snort-02.wav","duration":0.601,"original":"0286.wav","loop":false,"credit":1}]},{"id":"fauna_donkey_bray","label":"\u9a74 \u00b7 \u5636\u53eb","tags":["\u9a6c\u4e0e\u9a74","\u9a74\u53eb","\u9a74\u9e23","\u9a74","\u9a91\u4e58","\u4e61\u6751","\u519c\u573a","donkey","bray","braying","farm","village","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u9a6c\u4e0e\u9a74","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/donkey-braying-1-s1549.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/donkey-braying-3-s1551.html"}],"group":"fauna","files":[{"file":"fauna_donkey_bray-01.wav","duration":1.624,"original":"1549.wav","loop":false,"credit":0},{"file":"fauna_donkey_bray-02.wav","duration":1.5,"original":"1551.wav","loop":false,"credit":1}]},{"id":"fauna_cow_moo","label":"\u725b \u00b7 \u54de\u53eb","tags":["\u725b\u4e0e\u7f8a","\u725b\u53eb","\u54de","\u5976\u725b","\u725b\u7fa4","\u519c\u573a","\u7267\u573a","cow","cattle","moo","mooing","farm","pasture","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u725b\u4e0e\u7f8a","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/cow-moos-3-s2383.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/cow-moos-5-s2385.html"}],"group":"fauna","files":[{"file":"fauna_cow_moo-01.wav","duration":2.345,"original":"2383.wav","loop":false,"credit":0},{"file":"fauna_cow_moo-02.wav","duration":2.533,"original":"2385.wav","loop":false,"credit":1}]},{"id":"fauna_sheep_bleat","label":"\u7ef5\u7f8a \u00b7 \u54a9\u53eb","tags":["\u725b\u4e0e\u7f8a","\u7ef5\u7f8a","\u7f8a","\u7f8a\u53eb","\u54a9","\u7f8a\u5708","\u519c\u573a","\u7267\u573a","sheep","bleat","bleating","baa","farm","pasture","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u725b\u4e0e\u7f8a","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/sheep-1-s2343.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/sheep-6-s2348.html"}],"group":"fauna","files":[{"file":"fauna_sheep_bleat-01.wav","duration":0.752,"original":"2343.wav","loop":false,"credit":0},{"file":"fauna_sheep_bleat-02.wav","duration":0.855,"original":"2348.wav","loop":false,"credit":1}]},{"id":"fauna_goat_bleat","label":"\u5c71\u7f8a \u00b7 \u54a9\u53eb","tags":["\u725b\u4e0e\u7f8a","\u5c71\u7f8a","\u7f8a","\u7f8a\u53eb","\u54a9","\u519c\u573a","\u7f8a\u5708","\u7267\u573a","goat","bleat","bleating","baa","farm","pasture","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u725b\u4e0e\u7f8a","credits":[{"author":"DenisChardonnet","href":"https://bigsoundbank.com/bleating-goat-1-s0279.html"},{"author":"DenisChardonnet","href":"https://bigsoundbank.com/bleating-goat-2-s0280.html"}],"group":"fauna","files":[{"file":"fauna_goat_bleat-01.wav","duration":1.097,"original":"0279.wav","loop":false,"credit":0},{"file":"fauna_goat_bleat-02.wav","duration":0.879,"original":"0280.wav","loop":false,"credit":1}]},{"id":"fauna_rooster_crow","label":"\u516c\u9e21 \u00b7 \u6253\u9e23","tags":["\u5bb6\u79bd","\u516c\u9e21","\u9e21\u53eb","\u557c\u9e23","\u6253\u9e23","\u62a5\u6653","\u6e05\u6668","\u65e9\u6668","\u519c\u573a","rooster","cock","chicken","crowing","dawn","farm","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u5bb6\u79bd","credits":[{"author":"DenisChardonnet","href":"https://bigsoundbank.com/song-of-rooster-s0283.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/cock-song-1-s0440.html"}],"group":"fauna","files":[{"file":"fauna_rooster_crow-01.wav","duration":2.225,"original":"0283.wav","loop":false,"credit":0},{"file":"fauna_rooster_crow-02.wav","duration":1.993,"original":"0440.wav","loop":false,"credit":1}]},{"id":"fauna_hen_cluck","label":"\u6bcd\u9e21 \u00b7 \u54af\u54af\u53eb","tags":["\u5bb6\u79bd","\u6bcd\u9e21","\u9e21\u53eb","\u54af\u54af","\u4e0b\u86cb","\u9e21\u7a9d","\u9e21\u820d","\u519c\u573a","hen","cluck","clucking","chicken","cackle","farm","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u5bb6\u79bd","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/hen-lays-1-s0975.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/hen-lays-2-s0976.html"}],"group":"fauna","files":[{"file":"fauna_hen_cluck-01.wav","duration":1.346,"original":"0975.wav","loop":false,"credit":0},{"file":"fauna_hen_cluck-02.wav","duration":1.708,"original":"0976.wav","loop":false,"credit":1}]},{"id":"fauna_crow_caw","label":"\u4e4c\u9e26 \u00b7 \u9e26\u9e23","tags":["\u91ce\u9e1f\u4e0e\u86d9","\u4e4c\u9e26","\u9e26\u53eb","\u9e26\u9e23","\u9e1f\u53eb","\u6797\u5730","\u68ee\u6797","\u91ce\u5916","\u9e1f\u9e23","crow","caw","bird","cawing","woodland","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u91ce\u9e1f\u4e0e\u86d9","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/crows-2-s0956.html"},{"author":"Le tiroir du fond","href":"https://bigsoundbank.com/carrion-crow-2-s3462.html"},{"author":"Le tiroir du fond","href":"https://bigsoundbank.com/carrion-crow-4-s3464.html"}],"group":"fauna","files":[{"file":"fauna_crow_caw-01.wav","duration":0.741,"original":"0956.wav","loop":false,"credit":0},{"file":"fauna_crow_caw-02.wav","duration":1.368,"original":"3462.wav","loop":false,"credit":1},{"file":"fauna_crow_caw-03.wav","duration":1.879,"original":"3464.wav","loop":false,"credit":2}]},{"id":"fauna_owl_hoot","label":"\u7070\u6797\u9e2e \u00b7 \u591c\u9e23","tags":["\u91ce\u9e1f\u4e0e\u86d9","\u732b\u5934\u9e70","\u9e2e","\u5495\u5495","\u7070\u6797\u9e2e","\u591c\u665a","\u591c\u9e1f","\u9e1f\u53eb","\u9e1f\u9e23","\u68ee\u6797","\u6797\u5730","owl","tawny","hoot","hooting","bird","night","forest","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u91ce\u9e1f\u4e0e\u86d9","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/tawny-owl-1-s1763.html"},{"author":"Joseph Sardin","href":"https://bigsoundbank.com/tawny-owl-2-s1764.html"}],"group":"fauna","files":[{"file":"fauna_owl_hoot-01.wav","duration":1.71,"original":"1763.wav","loop":false,"credit":0},{"file":"fauna_owl_hoot-02.wav","duration":1.669,"original":"1764.wav","loop":false,"credit":1}]},{"id":"fauna_frog_call","label":"\u6c60\u5858 \u00b7 \u86d9\u9e23","tags":["\u91ce\u9e1f\u4e0e\u86d9","\u9752\u86d9","\u86d9\u53eb","\u86d9\u9e23","\u6c60\u5858","\u6e7f\u5730","\u6c34\u5858","\u91ce\u5916","frog","croak","croaking","pond","marsh","wetland","\u52a8\u7269","\u5b9e\u5f55","animal","field recording"],"section":"\u91ce\u9e1f\u4e0e\u86d9","credits":[{"author":"Joseph Sardin","href":"https://bigsoundbank.com/one-frog-s0819.html"},{"author":"Navydad3","href":"https://commons.wikimedia.org/wiki/File:Pig_Frogs_10_seconds_-_220608_2764.wav"}],"group":"fauna","files":[{"file":"fauna_frog_call-01.wav","duration":2.613,"original":"0819.wav","loop":false,"credit":0},{"file":"fauna_frog_call-02.wav","duration":2.554,"original":"Pig_Frogs_10_seconds_-_220608_2764.wav","loop":false,"credit":1}]}],"groups":{"fauna":"\u52a8\u7269\u9e23\u53eb"},"standalone":true}</script>
+<script>
+const $=id=>document.getElementById(id),voice=document.querySelector('audio');
+const {rows,groups,standalone}=JSON.parse($('data').textContent);
+const elements=[];
+const add=(parent,tag,text,cls='')=>{
+ const el=document.createElement(tag);el.className=cls;el.textContent=text;parent.appendChild(el);return el;
+};
+let current=null,group='',section='',revision=0;
+const secs=s=>s>=60?Math.floor(s/60)+' 分 '+Math.round(s%60)+' 秒':s<1?Math.round(s*1000)+' ms':Number(s.toFixed(2))+' 秒';
+if(standalone){
+ $('heading').textContent=Object.values(groups)[0];
+ document.title=$('heading').textContent+' · SFX LAB';
+}
+function loop(flag){
+ voice.loop=flag;$('loop').textContent=flag?'循环开':'循环关';$('loop').setAttribute('aria-pressed',String(flag));
+}
+$('loop').onclick=()=>loop(!voice.loop);
+function update(){
+ if(!current)return;
+ const playing=!voice.paused&&!voice.ended;
+ current.row.classList.toggle('active',playing);
+ current.button.textContent=playing?'■ 停止':'▶ 试听';
+ $('now').textContent=(playing?'播放中　':voice.ended?'已播完　':'已暂停　')+current.title;
+}
+function stop(){
+ ++revision;
+ if(current){current.row.classList.remove('active');current.button.textContent='▶ 试听'}
+ current=null;voice.pause();voice.removeAttribute('src');voice.load();loop(false);
+ $('now').textContent='已停止';
+}
+$('stop').onclick=stop;
+voice.volume=.36;
+for(const name of ['playing','ended','pause'])voice.addEventListener(name,update);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')stop()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)voice.pause()});
+for(const sound of rows){
+ const row=add($('list'),'article','');row.dataset.id=sound.id;
+ const top=add(row,'div','','spread'),label=add(top,'div','');
+ add(label,'h2',sound.label);const meta=add(label,'p','');
+ const tools=add(top,'div','','tools'),button=add(tools,'button','▶ 试听','try');
+ button.setAttribute('aria-label','试听 '+sound.label);
+ const select=add(tools,'select','');select.setAttribute('aria-label',sound.label+' 的版本');
+ sound.files.forEach((file,i)=>add(select,'option','版本 '+(i+1)+' / '+sound.files.length));
+ select.hidden=sound.files.length<2;
+ const save=add(tools,'a','↓ 下载','save');
+ const details=add(row,'details','');add(details,'summary','录音出处 · '+sound.id);
+ const credits=add(details,'div','');
+ const note=add(details,'p','');
+ const kind=sound.files[0].loop?'循环 loop':'单次 once';
+ const files=sound.files.map(f=>f.file.toLowerCase());
+ const item={row,button,select,sound,play,choose,files,keys:[sound.id,sound.label,groups[sound.group],sound.section,kind,...sound.tags,...files,...sound.credits.map(c=>c.author)].join(' ').toLowerCase()};
+ function choose(){
+   const index=select.selectedIndex,file=sound.files[index];
+   credits.replaceChildren();
+   const sources=file.credit===undefined?sound.credits:[sound.credits[file.credit]];
+   for(const c of sources){
+     const a=add(credits,'a',c.author+' ↗');a.href=c.href;a.target='_blank';a.rel='noopener';
+   }
+   item.title=sound.label+(select.hidden?'':' · '+(index+1));
+   item.loop=file.loop;
+   const directory=sound.bank?'../game-sfx-engineer/assets/'+sound.bank+'/':'../packs/'+sound.group+'/';
+   save.href=(standalone?'':directory)+file.file.split('/').map(encodeURIComponent).join('/');
+   const filename=file.file.split('/').pop(),ext=filename.split('.').pop().toUpperCase();
+   if(location.protocol==='file:'){
+     // file: URLs can be opaque origins. Browsers can ignore download and navigate away.
+     save.textContent='原 '+ext+' ↗';save.target='_blank';save.rel='noopener';
+     save.title='在新标签页打开原文件，可用浏览器的“另存为”保存';
+   }else{
+     save.download=filename;save.textContent='↓ '+ext;
+   }
+   meta.textContent=[sound.section||groups[sound.group],secs(file.duration),file.loop?'循环片段':'单次播放'].join('　·　');
+   note.textContent=filename+'　·　'+(typeof file.original==='string'?file.original:JSON.stringify(file.original));
+ }
+ async function play(){
+   stop();current=item;const ticket=revision;
+   voice.src=save.href;loop(item.loop);
+   try{await voice.play()}catch(e){
+      if(ticket===revision)$('now').textContent='未能播放，请检查解压目录或下载音频';
+   }
+ }
+ button.onclick=()=>current===item&&!voice.paused?stop():play();
+ select.onchange=()=>{choose();play()};
+ choose();elements.push(item);
+}
+function filter(){
+ const terms=$('query').value.trim().toLowerCase().split(/\s+/).map(term=>
+   /\.(wav|ogg)$/.test(term)?term.split(/[\\/]/).pop():term);
+ const shown=elements.filter(item=>{
+   item.row.hidden=!!((group&&group!==item.sound.group)||(section&&section!==item.sound.section)||terms.some(x=>!item.keys.includes(x)));
+   if(!item.row.hidden){
+     const match=item.files.findIndex(name=>terms.includes(name));
+     if(match>=0 && item.select.selectedIndex!==match){
+       if(current===item)stop();
+       item.select.selectedIndex=match;
+       item.choose();
+     }
+   }
+   return !item.row.hidden;
+ });
+ $('count').textContent=shown.length+' 个条目　/　'+shown.reduce((n,x)=>n+x.sound.files.length,0)+' 条音频';
+ $('empty').hidden=!!shown.length;$('random').disabled=!shown.length;
+ if(current?.row.hidden)stop();
+}
+$('query').oninput=filter;
+function showSections(){
+ section='';
+ const bar=$('sections');
+ bar.replaceChildren();
+ const names=[...new Set(rows.filter(r=>!group||r.group===group).map(r=>r.section).filter(Boolean))];
+ bar.hidden=(!group&&!standalone)||names.length<2;
+ if(bar.hidden)return;
+ for(const name of ['',...names]){
+   const b=add(bar,'button',name||'全部场景');
+   b.setAttribute('aria-pressed',String(!name));
+   b.onclick=()=>{
+     section=name;
+     for(const x of bar.children)x.setAttribute('aria-pressed',String(x===b));
+     filter();
+   };
+ }
+}
+for(const [id,label] of Object.entries({'':'全部',...groups})){
+ const b=add($('groups'),'button',label);b.dataset.group=id;b.setAttribute('aria-pressed',String(!id));
+ b.onclick=()=>{group=id;for(const x of $('groups').children)x.setAttribute('aria-pressed',String(x===b));showSections();filter()};
+}
+$('groups').hidden=standalone&&Object.keys(groups).length===1;
+$('clear').onclick=()=>{$('query').value='';$('groups').firstElementChild.click()};
+$('random').onclick=()=>{
+ const items=elements.filter(e=>!e.row.hidden);
+ const x=items[Math.floor(Math.random()*items.length)];
+ x.select.selectedIndex=Math.floor(Math.random()*x.sound.files.length);x.select.onchange();
+ x.row.scrollIntoView({block:'nearest'});
+};
+showSections();filter();
+</script></html>

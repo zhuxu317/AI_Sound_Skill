@@ -6,6 +6,8 @@
       "url": "https://kenney.nl/assets/impact-sounds",
       "license": "CC0-1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "kenney_impact-sounds.zip",
+      "sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
       "changes": "Selected 20 one-shots from kenney_impact-sounds.zip v1.0 (License.txt). Mapped impactMining to stone. Mixed down to mono, trimmed quiet tails and late reflections, smoothed the attack edges, faded out, and peak-normalized each sample to -3 dBFS. Exported as 44.1 kHz 16-bit PCM WAV."
     }
   },
