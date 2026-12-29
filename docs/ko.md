@@ -8,7 +8,7 @@
 
 <p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko">▶ 24초 비교 듣기</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ko">스포츠 5종</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ko">달빛 결투</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">효과음 찾기</a></p>
 
-[![24초 비교 듣기 · 스포츠 5종 / 달빛 결투](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko)
+[![24초 비교 듣기 · 스포츠 5종 / 달빛 결투](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko)
 
 같은 동작에 맞춰 합성음(A)과 Skill 믹스(B)를 2초씩 들려줍니다. 두 버전의 음량을 맞췄습니다.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 

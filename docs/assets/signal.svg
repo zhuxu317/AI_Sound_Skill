@@ -12,5 +12,5 @@
     <rect width="40" height="40" rx="11" fill="#dcfc71"/>
     <path d="M8 18v5m6-11v16m6-21v26m6-20v14m6-9v4" stroke="#111614" stroke-width="3" stroke-linecap="round"/>
   </g>
-  <text x="451" y="87" fill="#fff" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="700" font-size="53" letter-spacing="-1.6">AI Sound Skill</text>
+  <text x="451" y="86" fill="#fff" font-family="Inter,Helvetica,Arial,sans-serif" font-weight="700" font-size="49" letter-spacing="-1.6">AI Sound Skill</text>
 </svg>

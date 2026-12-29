@@ -136,7 +136,8 @@ class Release(unittest.TestCase):
                 self.assertIn(f'/examples/{demo}.html?lang={lang}"',text)
             for src in re.findall(r'<img src="([^"]+)"', text):
                 self.assertIn(path(src), public)
-            self.assertIn('showreel.wav?raw=true',text)
+            self.assertIn('examples/sports-duel.jpg', text)
+            self.assertIn('showreel.wav?raw=true', text)
             prompts = re.findall(r'```text\n(.*?)\n```', text, flags=re.S)
             self.assertEqual(len(prompts), 2)
             for prompt in prompts:

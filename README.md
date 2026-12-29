@@ -8,7 +8,7 @@
 
 <p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en">▶ Listen in 24s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=en">Five sports</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=en">Moon Duel</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Sound library</a></p>
 
-[![Listen in 24s · Five sports / Moon Duel](examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en)
+[![Listen in 24s · Five sports / Moon Duel](examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en)
 
 Each play runs twice at matched loudness. Hear 2 seconds of synth (A), then 2 seconds of the Skill mix (B).　[MP4](examples/showreel.mp4?raw=true) · [WAV](examples/showreel.wav?raw=true)
 

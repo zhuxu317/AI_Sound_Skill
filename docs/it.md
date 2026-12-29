@@ -8,7 +8,7 @@
 
 <p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=it">▶ Confronta in 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=it">Cinque sport</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=it">Duello al chiaro di luna</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Libreria audio</a></p>
 
-[![Confronta in 24 s · Cinque sport / Duello al chiaro di luna](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=it)
+[![Confronta in 24 s · Cinque sport / Duello al chiaro di luna](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=it)
 
 Ogni azione si ripete allo stesso volume. Ascolta 2 s di sintesi (A), poi 2 s del mix di Skill (B).　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 

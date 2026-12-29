@@ -8,7 +8,7 @@
 
 <p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=fr">▶ Comparer en 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=fr">Cinq sports</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=fr">Duel au clair de lune</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Sonothèque</a></p>
 
-[![Comparer en 24 s · Cinq sports / Duel au clair de lune](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=fr)
+[![Comparer en 24 s · Cinq sports / Duel au clair de lune](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=fr)
 
 Chaque geste est répété à volume égal. Écoutez 2 s de synthèse (A), puis 2 s du mix Skill (B).　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 

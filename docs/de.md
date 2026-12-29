@@ -8,7 +8,7 @@
 
 <p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=de">▶ 24 s Hörvergleich</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=de">Fünf Sportarten</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=de">Mondduell</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Klangbibliothek</a></p>
 
-[![24 s Hörvergleich · Fünf Sportarten / Mondduell](../examples/showreel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=de)
+[![24 s Hörvergleich · Fünf Sportarten / Mondduell](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=de)
 
 Jede Szene läuft zweimal bei angeglichener Lautheit. Erst 2 Sekunden Synthese (A), dann 2 Sekunden Skill-Mix (B).　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 

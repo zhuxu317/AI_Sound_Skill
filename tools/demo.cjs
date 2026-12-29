@@ -84,7 +84,7 @@ async function capture(){
     c.strokeStyle='#f6ffeb';c.lineWidth=5;c.stroke();
     return [wide,exportJpg()];
   },covers);
-  fs.writeFileSync(path.join(output,'showreel.jpg'),Buffer.from(jpg,'base64'));
+  fs.writeFileSync(path.join(output,'sports-duel.jpg'),Buffer.from(jpg,'base64'));
   fs.writeFileSync(path.join(output,'poster.jpg'),Buffer.from(poster,'base64'));
   if(process.env.COVER_ONLY)return;
   const pcm=[],audioStats=[];
