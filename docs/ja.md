@@ -4,22 +4,51 @@
   <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
 </p>
 
-<p align="center"><strong>ゲームや短編映像に合わせて、Codex が効果音を選び、動きに合わせてミックスします。</strong></p>
+<p align="center">
+  <strong>現地録音とフォーリーで、ゲームや短編映像にリアルな音を。</strong><br>
+  Codex・Claude Code 対応 · CC0 効果音 1,601 点
+</p>
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja">▶ 24 秒で聴き比べ</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja">スポーツ5種</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja">月夜の決闘</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">効果音を探す</a></p>
+## オンラインデモ
+
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja">▶ 24 秒で聴き比べ</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja">スポーツ5種</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja">月夜の決闘</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja">効果音の試聴</a></p>
 
 [![24 秒で聴き比べ · スポーツ5種 / 月夜の決闘](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja)
 
-同じ動きで合成音（A）と Skill のミックス（B）を 2 秒ずつ再生します。ラウドネス調整済みです。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+同じ動きで合成音と Skill の音を各 2 秒、同じラウドネスで再生します。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+
+<table>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja"><img src="../examples/preview/sports.webp" width="450" alt="スポーツ5種"><br><strong>▶ スポーツ5種</strong></a><br>光る範囲でタップ。R で音を替えて再生。</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja"><img src="../examples/preview/duel.webp" width="450" alt="月夜の決闘"><br><strong>▶ 月夜の決闘</strong></a><br>スペースで防御、J で反撃。</td>
+</tr>
+</table>
+
+## 効果音の試聴
+
+<table>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja&amp;clip=burst"><img src="../examples/preview/burst.svg" alt="銃の連射" width="100%"><br><strong>銃の連射</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja&amp;clip=sword"><img src="../examples/preview/sword.svg" alt="剣の衝突" width="100%"><br><strong>剣の衝突</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja&amp;clip=engine"><img src="../examples/preview/engine.svg" alt="エンジン · 2,000 回転" width="100%"><br><strong>エンジン · 2,000 回転</strong></a></td>
+</tr>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja&amp;clip=ball"><img src="../examples/preview/ball.svg" alt="強いドリブル" width="100%"><br><strong>強いドリブル</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja&amp;clip=steps"><img src="../examples/preview/steps.svg" alt="砂利の足音" width="100%"><br><strong>砂利の足音</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja&amp;clip=cat"><img src="../examples/preview/cat.svg" alt="猫の鳴き声" width="100%"><br><strong>猫の鳴き声</strong></a></td>
+</tr>
+</table>
+
+[▶ 6 音を連続再生](https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja&play=all) · [全効果音](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html)
 
 ## プロンプトをコピーして試す
 
-Codex でプロジェクトを開き、以下のどちらかを貼り付けます。短編ドラマの場合は動画を添付してください。音選びは AI に任せられます。
+Codex では以下のプロンプトを貼り付けます。Claude Code では先頭の `$` を `/` に変えてください。
 
 ### ゲーム
 
 ```text
-$game-sfx-engineer を使って、このゲームの効果音を改善してください。
+$game-sfx-engineer このゲームの効果音を改善してください。
 未導入なら、次のリポジトリの game-sfx-engineer/SKILL.md を読んで使ってください。
 https://github.com/zhuxu317/AI_Sound_Skill
 動作や接触する素材に合わせて音を選び、同じ動作でも録音を変えてください。
@@ -30,7 +59,7 @@ https://github.com/zhuxu317/AI_Sound_Skill
 ### 短編ドラマ
 
 ```text
-$game-sfx-engineer を使って、添付した短編ドラマに効果音を付けてください。
+$game-sfx-engineer 添付した短編ドラマに効果音を付けてください。
 未導入なら、次のリポジトリの game-sfx-engineer/SKILL.md を読んで使ってください。
 https://github.com/zhuxu317/AI_Sound_Skill
 映像に合わせて足音や小道具の音、環境音を配置し、せりふを聞き取りやすくしてください。
@@ -43,6 +72,10 @@ AI からリポジトリにアクセスできない場合は、ダウンロー�
 ## ダウンロード
 
 [基本版 · 317点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完全版 · 1,601点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)
+
+解凍後、`game-sfx-engineer` フォルダーを次の場所に置きます。
+
+**Codex**  `~/.codex/skills/`　·　**[Claude Code](https://code.claude.com/docs/en/skills)**  `~/.claude/skills/`
 
 ## 効果音の出典と商用利用
 

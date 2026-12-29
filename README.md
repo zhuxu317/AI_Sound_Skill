@@ -4,29 +4,51 @@
   <img src="docs/assets/signal.svg" width="100%" alt="AI Sound Skill">
 </p>
 
-<p align="center"><strong>Sound effects for games and short films, synced to the action by Codex.</strong></p>
+<p align="center">
+  <strong>Make games and short films sound more realistic with field recordings and foley.</strong><br>
+  For Codex and Claude Code · 1,601 CC0 sounds
+</p>
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en">▶ Listen in 24s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=en">Five sports</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=en">Moon Duel</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Sound library</a></p>
+## Live demos
 
-[![Listen in 24s · Five sports / Moon Duel](examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en">▶ 24-second A/B comparison</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=en">Five sports</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=en">Moon Duel</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en">Sound library previews</a></p>
 
-Each play runs twice at matched loudness. Hear 2 seconds of synth (A), then 2 seconds of the Skill mix (B).　[MP4](examples/showreel.mp4?raw=true) · [WAV](examples/showreel.wav?raw=true)
+[![24-second A/B comparison · Five sports / Moon Duel](examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=en)
 
-| Play in your browser | What to listen for |
-| :--- | :--- |
-| [Five sports](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=en) | Time your shot, then press **R** to replay it with the other mix. Listen for the bounce and the shoe squeak. |
-| [Moon Duel](https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=en) | Press **Space** to block and **J** to counter. Hear the blade cut through the air and ring on impact. |
+Same action, matched loudness. 2 s synth, then 2 s Skill.　[MP4](examples/showreel.mp4?raw=true) · [WAV](examples/showreel.wav?raw=true)
 
-Both games support ten languages. Use **1 / 2** to switch sounds as you play.
+<table>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=en"><img src="examples/preview/sports.webp" width="450" alt="Five sports"><br><strong>▶ Five sports</strong></a><br>Time your shot. Press R to hear it with the other mix.</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=en"><img src="examples/preview/duel.webp" width="450" alt="Moon Duel"><br><strong>▶ Moon Duel</strong></a><br>Block with Space and counter with J.</td>
+</tr>
+</table>
+
+## Sound library previews
+
+<table>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en&amp;clip=burst"><img src="examples/preview/burst.svg" alt="Gun burst" width="100%"><br><strong>Gun burst</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en&amp;clip=sword"><img src="examples/preview/sword.svg" alt="Sword clash" width="100%"><br><strong>Sword clash</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en&amp;clip=engine"><img src="examples/preview/engine.svg" alt="Engine · 2,000 rpm" width="100%"><br><strong>Engine · 2,000 rpm</strong></a></td>
+</tr>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en&amp;clip=ball"><img src="examples/preview/ball.svg" alt="Hard dribble" width="100%"><br><strong>Hard dribble</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en&amp;clip=steps"><img src="examples/preview/steps.svg" alt="Gravel footstep" width="100%"><br><strong>Gravel footstep</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en&amp;clip=cat"><img src="examples/preview/cat.svg" alt="Cat meow" width="100%"><br><strong>Cat meow</strong></a></td>
+</tr>
+</table>
+
+[▶ Play all six](https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=en&play=all) · [Full library](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html)
 
 ## Try it in your project
 
-Open your project in Codex, attach a clip if you have one, and paste one prompt. The agent picks the sounds for you.
+In Codex, paste a prompt below. In Claude Code, replace the initial `$` with `/`.
 
 ### Game
 
 ```text
-Use $game-sfx-engineer to improve the sound in this game.
+$game-sfx-engineer Improve the sound in this game.
 If needed, use game-sfx-engineer/SKILL.md from this repository.
 https://github.com/zhuxu317/AI_Sound_Skill
 Choose samples to match each action and surface. Vary repeated sounds.
@@ -37,7 +59,7 @@ Give me a playable before/after comparison of the same scene at similar loudness
 ### Short film
 
 ```text
-Use $game-sfx-engineer to add sound effects to the attached scene.
+$game-sfx-engineer Add sound effects to the attached scene.
 If needed, use game-sfx-engineer/SKILL.md from this repository.
 https://github.com/zhuxu317/AI_Sound_Skill
 Match footsteps, props and ambience to the picture. Keep dialogue clear.
@@ -54,7 +76,9 @@ If the agent cannot access the repository, download it, unzip it and open the fo
 | [Core · 8.5 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) | Small games, UI, footsteps and impacts | 317 |
 | [Full · 216 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip) | Everything in Core plus sports, city scenes, nature and more foley | 1,601 |
 
-Unzip the download and put `game-sfx-engineer` in `~/.codex/skills/`.
+Extract the `game-sfx-engineer` folder to the directory for your tool.
+
+**Codex**  `~/.codex/skills/`　·　**[Claude Code](https://code.claude.com/docs/en/skills)**  `~/.claude/skills/`
 
 ## Sound sources and commercial use
 

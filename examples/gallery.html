@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Sound Skill</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--lime:#dcfc71;--edge:#30424c;--muted:#b6c6cc}
+body{margin:0;background:#0b1319;color:#f7faf5;font:16px/1.5 system-ui,sans-serif}
+main{width:min(94%,1030px);margin:auto;padding:22px 0 40px}
+header,.brand,.line,.tools,.caption,footer,nav,label{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.line,.caption,footer{justify-content:space-between}
+header{border-bottom:1px solid var(--edge);padding-bottom:18px}
+a{color:var(--lime);text-decoration:none}a:hover{text-decoration:underline}
+.brand{font:bold 20px system-ui;letter-spacing:-.7px;color:inherit}
+button,select{cursor:pointer;color:inherit;font:inherit;padding:9px 14px;border:1px solid var(--edge);border-radius:10px;background:#16232c}
+button:hover,select:hover{border-color:#a5bcc5}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+h1{font-size:clamp(23px,4vw,36px);letter-spacing:-.04em;margin:0}
+.line{margin:28px 0 18px}#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tile{position:relative;min-width:0;overflow:hidden;border:2px solid #253642;background:#101b24;padding:14px 1px 0;text-align:left;border-radius:16px}
+.tile[aria-pressed=true]{border-color:var(--accent)}
+.tile:hover{border-color:var(--accent)}
+.caption{padding:0 5%;font-weight:700;gap:4px}.caption small{color:var(--accent);font:14px monospace}
+img{width:100%;display:block}
+.tile i{display:block;width:0%;background:var(--accent);height:4px}
+.panel{margin-top:18px;padding:18px;border-radius:16px;background:#16232c;border:1px solid var(--edge)}
+.tools{gap:10px}.tools button{font-weight:660}
+#play{background:var(--lime);color:#111b16}#all{background:#1d303b}
+label{margin-left:auto;color:var(--muted);font-size:14px}
+input{width:114px;accent-color:var(--lime)}
+#link{margin-top:15px;padding-top:14px;border-top:1px solid var(--edge);font-size:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted)}
+#byline{flex:1;min-width:190px;color:inherit;overflow-wrap:anywhere}
+#wav{font-family:monospace}footer{font-size:14px;margin-top:22px}
+nav{gap:20px}footer>a{color:var(--muted)}
+@media(max-width:720px){main{padding:14px 0}body{font-size:14px}header{padding-bottom:12px}
+.brand{font-size:17px;gap:7px}#language{max-width:116px}
+.line{margin:16px 0 12px}.panel{padding:12px}
+#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.tile{padding-top:10px;border-radius:12px}.caption{font-size:13px}.caption small{display:none}
+button,select{padding:7px 10px}.tools{gap:6px}.tools label{margin-left:0}
+nav{gap:10px}#link{font-size:13px}#play{max-width:100%}}
+</style>
+</head>
+<body><main>
+<header><a class="brand" href="https://github.com/zhuxu317/AI_Sound_Skill">
+<svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#dcfc71"/><path d="M8 18v5m6-11v16m6-21v26m6-20v14m6-9v4" stroke="#111614" stroke-width="3" stroke-linecap="round"/></svg>AI Sound Skill</a>
+<select id="language" aria-label="Language / 语言"></select></header>
+<div class="line"><h1></h1><a id="library" href="packs.html"></a></div>
+<div id="grid"></div>
+<div class="panel">
+<div class="tools"><button id="play"></button><button id="all"></button>
+<label><span data-ui="volume"></span><input id="volume" type="range" min="0" max="100" value="40"></label></div>
+<div id="link"><a id="byline" target="_blank" rel="noopener"></a>
+<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> · <a id="wav" download>WAV ↓</a></div>
+<div role="status" id="status"></div>
+</div>
+<footer><nav><a data-page="showreel.html" data-ui="watch"></a><a data-page="sports.html" data-ui="sports"></a><a data-page="duel.html" data-ui="duel"></a></nav>
+<a href="https://github.com/zhuxu317/AI_Sound_Skill/blob/main/CREDITS.md" data-ui="credits"></a></footer>
+<audio preload="none"></audio>
+</main>
+<script src="games-ui.js"></script>
+<script src="preview/samples.js"></script>
+<script>
+const copy={
+  "en": ["Sound library previews", "Play all six", "Full library", "Play", "Source", "Gun burst", "Sword clash", "Engine · 2,000 rpm", "Hard dribble", "Gravel footstep", "Cat meow"],
+  "zh-CN": ["音效库试听", "连听六段", "完整音效库", "播放", "录音来源", "枪声短连发", "刀剑碰撞", "引擎 · 2,000 转", "大力运球", "碎石脚步", "猫叫"],
+  "zh-TW": ["音效庫試聽", "連聽六段", "完整音效庫", "播放", "錄音來源", "槍聲短連發", "刀劍碰撞", "引擎 · 2,000 轉", "大力運球", "碎石腳步", "貓叫"],
+  "ja": ["効果音の試聴", "6 音を連続再生", "全効果音", "再生", "録音元", "銃の連射", "剣の衝突", "エンジン · 2,000 回転", "強いドリブル", "砂利の足音", "猫の鳴き声"],
+  "ko": ["효과음 미리 듣기", "6개 이어 듣기", "전체 효과음", "재생", "녹음 출처", "짧은 연사", "검 충돌", "엔진 · 2,000 rpm", "강한 드리블", "자갈 위 발소리", "고양이 울음"],
+  "de": ["Klangbeispiele", "Alle sechs abspielen", "Alle Klänge", "Abspielen", "Quelle", "Feuerstoß", "Klingenschlag", "Motor · 2.000 U/min", "Hartes Dribbeln", "Schritt auf Kies", "Miauen"],
+  "fr": ["Extraits sonores", "Écouter les six extraits", "Tous les sons", "Écouter", "Source", "Rafale", "Choc de lames", "Moteur · 2 000 tr/min", "Dribble puissant", "Pas sur le gravier", "Miaulement"],
+  "es": ["Muestras de sonido", "Escuchar las seis", "Todos los sonidos", "Reproducir", "Fuente", "Ráfaga", "Choque de espadas", "Motor · 2.000 rpm", "Bote fuerte", "Paso sobre grava", "Maullido"],
+  "pt-BR": ["Amostras de áudio", "Ouvir as seis", "Todos os sons", "Reproduzir", "Fonte", "Rajada", "Choque de espadas", "Motor · 2.000 rpm", "Drible forte", "Passo no cascalho", "Miado"],
+  "it": ["Anteprima dei suoni", "Ascolta tutti e sei", "Tutti i suoni", "Ascolta", "Fonte", "Raffica", "Scontro di spade", "Motore · 2.000 giri/min", "Palleggio forte", "Passo sulla ghiaia", "Miagolio"]
+};
+const $=id=>document.getElementById(id),voice=document.querySelector('audio');
+const requested=new URL(location.href).searchParams;
+let index=Math.max(0,samples.findIndex(s=>s.id===requested.get('clip')));
+let playing=false,sequence=false,timer=0,ticket=0,frame=0;
+const strings=()=>copy[UI.lang],nameAt=i=>strings()[5+i];
+const cards=samples.map((s,i)=>{
+ const card=document.createElement('button');
+ card.type='button';card.className='tile';card.dataset.clip=s.id;
+ card.style.setProperty('--accent',s.color);
+ card.innerHTML='<span class="caption"><span></span><small>0'+(i+1)+'</small></span><img alt="" src="preview/'+s.id+'.svg"><i></i>';
+ card.onclick=()=>playing&&index===i?stop():play(i);
+ $('grid').append(card);return card;
+});
+function render(){
+ const [title,all,library,play,source]=strings(),s=samples[index];
+ document.title=title+' · AI Sound Skill';
+ document.querySelector('h1').textContent=title;$('library').textContent=library+' ↗';
+ $('play').textContent=(playing?'■ '+UI.t('stop'):'▶ '+play)+' · '+nameAt(index);
+ $('all').textContent=sequence?'■ '+UI.t('stop'):'▶ '+all;
+ $('byline').textContent=source+' · '+s.author+'    ↗';
+ $('byline').title=s.title;$('byline').href=s.url;$('wav').href=s.path;
+ cards.forEach((card,i)=>{
+   card.querySelector('.caption span').textContent=nameAt(i);
+   card.setAttribute('aria-pressed',String(i===index));
+   card.setAttribute('aria-label',((playing&&i===index)?UI.t('stop'):play)+' '+nameAt(i));
+ });
+}
+function stop(){
+ ++ticket;clearTimeout(timer);cancelAnimationFrame(frame);
+ voice.pause();playing=sequence=false;
+ cards[index].querySelector('i').style.width='0%';render();
+}
+function play(i,all=false){
+ stop();index=i;playing=true;sequence=all;const id=ticket;
+ $('status').textContent='';render();
+ voice.src=samples[i].path;
+ voice.play().then(()=>{
+   if(ticket!==id)return;
+   const progress=cards[i].querySelector('i');
+   function paint(){
+     if(ticket!==id)return;
+     progress.style.width=(100*voice.currentTime/voice.duration||0)+'%';
+     if(!voice.paused)frame=requestAnimationFrame(paint);
+   }
+   paint();
+ }).catch(error=>{
+   if(ticket!==id)return;
+   stop();
+   if(error.name==='NotAllowedError')$(all?'all':'play').focus({preventScroll:true});
+   else $('status').textContent=UI.t('noSound');
+ });
+}
+voice.onended=()=>{
+ if(!sequence||index===samples.length-1)return stop();
+ timer=setTimeout(()=>play(index+1,true),300);
+};
+$('all').onclick=()=>sequence?stop():play(0,true);
+$('play').onclick=()=>playing?stop():play(index);
+$('volume').oninput=()=>voice.volume=$('volume').value/100;$('volume').oninput();
+addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.repeat||e.target.matches('input,select'))return;
+ if(e.key==='Escape')stop();
+ if(/^[1-6]$/.test(e.key))play(+e.key-1);
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+UI.init(render);
+if(requested.get('play')==='all')play(0,true);
+else if(samples[index].id===requested.get('clip'))play(index);
+</script></body></html>

@@ -30,13 +30,14 @@ PUBLIC = {
     '': '.gitignore .nojekyll LICENSE AUDIO.md CREDITS.md README.md GUIDE.md CONTRIBUTING.md index.html',
     'docs/assets': 'signal.svg',
     'docs': 'de.md es.md fr.md it.md ja.md ko.md pt-BR.md zh-CN.md zh-TW.md',
-    'examples': ('games-ui.js duel.html showreel.html poster.jpg sports-duel.jpg showreel.mp4 showreel-credits.md '
+    'examples': ('games-ui.js gallery.html duel.html showreel.html poster.jpg sports-duel.jpg showreel.mp4 showreel-credits.md '
                  'showreel.wav compare.wav tour.wav listening-desk.png library-preview.png '
                  'field.html drop.html drop.template.html library.html library.template.html '
                  'listen.html lab.template.html packs.html window.html sports.html'),
+    'examples/preview': 'samples.js ball.svg burst.svg cat.svg engine.svg steps.svg sword.svg sports.webp duel.webp',
     'examples/duel-src': 'game.html art.js play.js',
     'examples/sports-src': 'game.html play.js court.js',
-    'tools': ('demo.cjs build_examples.py build_sports.py build_packs.py catalog.py check_bylines.py release.py package_skill.py '
+    'tools': ('demo.cjs gallery.cjs build_examples.py build_sports.py build_packs.py catalog.py check_bylines.py release.py package_skill.py '
               'prepare_core.py prepare_expansion.py prepare_field.py prepare_workshop.py '
               'preview.cjs tour.cjs wave.cjs'),
     'tools/templates': ('drop.html.in field.html.in held.html.in lab.html.in library.html.in '
@@ -92,7 +93,7 @@ def verify_extra_audio():
 
 
 def check_text(path):
-    if path.suffix in ('.wav','.ogg','.png','.mp4','.jpg'):
+    if path.suffix in ('.wav','.ogg','.png','.mp4','.jpg','.webp'):
         return
     data = path.read_text(encoding='utf-8')
     patterns = (r'/(?:Users|home)/[^/\s]+/', r'/private[/]tmp/', r'file:/{2,}\S',

@@ -4,22 +4,51 @@
   <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
 </p>
 
-<p align="center"><strong>Codex가 게임과 단편 영상에 맞는 효과음을 골라 동작에 맞춰 믹싱합니다.</strong></p>
+<p align="center">
+  <strong>현장 녹음과 폴리로 게임과 단편 영상의 소리를 더 생생하게</strong><br>
+  Codex 및 Claude Code 지원 · CC0 효과음 1,601개
+</p>
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko">▶ 24초 비교 듣기</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ko">스포츠 5종</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ko">달빛 결투</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">효과음 찾기</a></p>
+## 온라인 데모
+
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko">▶ 24초 비교 듣기</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ko">스포츠 5종</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ko">달빛 결투</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko">효과음 미리 듣기</a></p>
 
 [![24초 비교 듣기 · 스포츠 5종 / 달빛 결투](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ko)
 
-같은 동작에 맞춰 합성음(A)과 Skill 믹스(B)를 2초씩 들려줍니다. 두 버전의 음량을 맞췄습니다.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+같은 동작에 맞춰 합성음과 Skill 녹음을 같은 음량으로 2초씩 재생합니다.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+
+<table>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ko"><img src="../examples/preview/sports.webp" width="450" alt="스포츠 5종"><br><strong>▶ 스포츠 5종</strong></a><br>밝은 구간에서 탭하고 R로 다른 소리를 들어 보세요.</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ko"><img src="../examples/preview/duel.webp" width="450" alt="달빛 결투"><br><strong>▶ 달빛 결투</strong></a><br>스페이스로 막고 J로 반격하세요.</td>
+</tr>
+</table>
+
+## 효과음 미리 듣기
+
+<table>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko&amp;clip=burst"><img src="../examples/preview/burst.svg" alt="짧은 연사" width="100%"><br><strong>짧은 연사</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko&amp;clip=sword"><img src="../examples/preview/sword.svg" alt="검 충돌" width="100%"><br><strong>검 충돌</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko&amp;clip=engine"><img src="../examples/preview/engine.svg" alt="엔진 · 2,000 rpm" width="100%"><br><strong>엔진 · 2,000 rpm</strong></a></td>
+</tr>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko&amp;clip=ball"><img src="../examples/preview/ball.svg" alt="강한 드리블" width="100%"><br><strong>강한 드리블</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko&amp;clip=steps"><img src="../examples/preview/steps.svg" alt="자갈 위 발소리" width="100%"><br><strong>자갈 위 발소리</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko&amp;clip=cat"><img src="../examples/preview/cat.svg" alt="고양이 울음" width="100%"><br><strong>고양이 울음</strong></a></td>
+</tr>
+</table>
+
+[▶ 6개 이어 듣기](https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ko&play=all) · [전체 효과음](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html)
 
 ## 프롬프트를 복사해서 시작하기
 
-Codex에서 프로젝트를 열고 아래 프롬프트 중 하나를 붙여 넣으세요. 드라마라면 영상도 첨부하세요. 효과음은 AI가 골라 줍니다.
+Codex에서 아래 프롬프트를 붙여 넣으세요. Claude Code에서는 맨 앞의 `$`를 `/`로 바꾸세요.
 
 ### 게임
 
 ```text
-$game-sfx-engineer를 사용해 이 게임의 효과음을 개선해 주세요.
+$game-sfx-engineer 이 게임의 효과음을 개선해 주세요.
 설치되어 있지 않다면 아래 저장소의 game-sfx-engineer/SKILL.md를 읽고 적용해 주세요.
 https://github.com/zhuxu317/AI_Sound_Skill
 동작과 접촉하는 재질에 따라 음원을 고르고 반복되는 동작에는 다른 녹음을 섞어 주세요.
@@ -30,7 +59,7 @@ https://github.com/zhuxu317/AI_Sound_Skill
 ### 숏폼 드라마
 
 ```text
-$game-sfx-engineer로 첨부한 드라마 장면에 효과음을 입혀 주세요.
+$game-sfx-engineer 첨부한 드라마 장면에 효과음을 입혀 주세요.
 설치되어 있지 않다면 아래 저장소의 game-sfx-engineer/SKILL.md를 읽고 적용해 주세요.
 https://github.com/zhuxu317/AI_Sound_Skill
 발소리와 소품 소리, 주변 소리를 화면에 맞추고 대사가 또렷이 들리도록 조절해 주세요.
@@ -43,6 +72,10 @@ AI가 저장소에 접근할 수 없다면 프로젝트를 내려받아 압축�
 ## 다운로드
 
 [기본판 · 317개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [전체판 · 1,601개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)
+
+압축을 풀고 `game-sfx-engineer` 폴더를 해당 경로에 넣으세요.
+
+**Codex**  `~/.codex/skills/`　·　**[Claude Code](https://code.claude.com/docs/en/skills)**  `~/.claude/skills/`
 
 ## 효과음 출처와 상업적 이용
 

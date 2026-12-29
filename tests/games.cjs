@@ -104,7 +104,24 @@ const engine=process.env.BROWSER==='webkit'?webkit:chromium;
   await p.click('#go');
   await p.waitForFunction(()=>window.stageSound?.round?.phase==='intro');
   assert.equal(await p.inputValue('#language'),'it');
+  await open('gallery','?lang=ja&clip=sword');
+  assert.equal(await p.locator('.tile[aria-pressed=true]').getAttribute('data-clip'),'sword');
+  await p.keyboard.press('Escape');
+  await languages('gallery');
+  await p.waitForFunction(()=>[...document.images].every(img=>img.naturalWidth>0));
+  assert.equal(await p.locator('.tile').count(),6);
+  await p.evaluate(()=>{
+    window.plays=[];
+    const audio=document.querySelector('audio');
+    audio.volume=.001;
+    audio.onplaying=()=>plays.push([audio.currentSrc,document.querySelector('#wav').href]);
+  });
+  await p.click('#all');
+  await p.waitForFunction(()=>plays.length===6&&!playing,null,{timeout:45000});
+  const sounds=await p.evaluate(()=>plays);
+  assert.equal(new Set(sounds.map(row=>row[0])).size,6);
+  assert(sounds.every(([src,file])=>src===file));
   assert.deepEqual(errors,[]);
-  console.log('Sports replay, duel counter, six A/B scenes and handoff OK');
+  console.log('Sports replay, duel counter, six A/B scenes, handoff and six WAV previews OK');
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

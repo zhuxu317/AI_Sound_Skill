@@ -4,22 +4,51 @@
   <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
 </p>
 
-<p align="center"><strong>Codex elige y sincroniza los efectos de sonido de tus juegos y cortometrajes.</strong></p>
+<p align="center">
+  <strong>Grabaciones de campo y efectos foley para dar más realismo a juegos y cortometrajes.</strong><br>
+  Para Codex y Claude Code · 1.601 sonidos CC0
+</p>
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es">▶ Comparar en 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=es">Cinco deportes</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=es">Duelo lunar</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">Biblioteca de sonidos</a></p>
+## Demos en línea
 
-[![Comparar en 24 s · Cinco deportes / Duelo lunar](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es)
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es">▶ Comparación de 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=es">Cinco deportes</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=es">Duelo lunar</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es">Muestras de sonido</a></p>
 
-Cada acción se repite al mismo volumen. Escucha 2 s de síntesis (A) y luego 2 s de la mezcla de Skill (B).　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+[![Comparación de 24 s · Cinco deportes / Duelo lunar](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es)
+
+Misma acción y volumen. 2 s de síntesis y 2 s de mezcla de Skill.　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+
+<table>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=es"><img src="../examples/preview/sports.webp" width="450" alt="Cinco deportes"><br><strong>▶ Cinco deportes</strong></a><br>Toca en la zona clara. Pulsa R para repetir con otro sonido.</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=es"><img src="../examples/preview/duel.webp" width="450" alt="Duelo lunar"><br><strong>▶ Duelo lunar</strong></a><br>Bloquea con Espacio y contraataca con J.</td>
+</tr>
+</table>
+
+## Muestras de sonido
+
+<table>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es&amp;clip=burst"><img src="../examples/preview/burst.svg" alt="Ráfaga" width="100%"><br><strong>Ráfaga</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es&amp;clip=sword"><img src="../examples/preview/sword.svg" alt="Choque de espadas" width="100%"><br><strong>Choque de espadas</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es&amp;clip=engine"><img src="../examples/preview/engine.svg" alt="Motor · 2.000 rpm" width="100%"><br><strong>Motor · 2.000 rpm</strong></a></td>
+</tr>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es&amp;clip=ball"><img src="../examples/preview/ball.svg" alt="Bote fuerte" width="100%"><br><strong>Bote fuerte</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es&amp;clip=steps"><img src="../examples/preview/steps.svg" alt="Paso sobre grava" width="100%"><br><strong>Paso sobre grava</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es&amp;clip=cat"><img src="../examples/preview/cat.svg" alt="Maullido" width="100%"><br><strong>Maullido</strong></a></td>
+</tr>
+</table>
+
+[▶ Escuchar las seis](https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es&play=all) · [Todos los sonidos](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html)
 
 ## Copia una instrucción para empezar
 
-Abre el proyecto en Codex y pega una de las instrucciones. Si trabajas en un corto, adjunta el vídeo. La IA elegirá los sonidos.
+Pega una instrucción en Codex. En Claude Code, sustituye el `$` inicial por `/`.
 
 ### Videojuego
 
 ```text
-Mejora los efectos de este juego con $game-sfx-engineer.
+$game-sfx-engineer Mejora los efectos de este juego.
 Si falta el Skill, lee game-sfx-engineer/SKILL.md en este repositorio.
 https://github.com/zhuxu317/AI_Sound_Skill
 Elige sonidos según la acción y el material. Alterna tomas si se repite un movimiento.
@@ -30,7 +59,7 @@ Muéstrame la misma escena antes y después con un volumen percibido similar.
 ### Cortometraje
 
 ```text
-Añade efectos a la escena adjunta con $game-sfx-engineer.
+$game-sfx-engineer Añade efectos a la escena adjunta.
 Si falta el Skill, lee game-sfx-engineer/SKILL.md en este repositorio.
 https://github.com/zhuxu317/AI_Sound_Skill
 Sincroniza los pasos, los objetos y el ambiente. Mantén los diálogos claros.
@@ -43,6 +72,10 @@ Si la IA no tiene acceso al repositorio, descárgalo, descomprímelo y añade la
 ## Descargas
 
 [Básica · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Completa · 1.601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)
+
+Extrae la carpeta `game-sfx-engineer` en la ruta correspondiente.
+
+**Codex**  `~/.codex/skills/`　·　**[Claude Code](https://code.claude.com/docs/en/skills)**  `~/.claude/skills/`
 
 ## Origen de los sonidos y uso comercial
 

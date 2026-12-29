@@ -48,6 +48,27 @@ async function capture(){
     });
     pages.push(p);
   }
+  // Use the same renderers as the games, without the video badges or sound.
+  const previews=path.join(output,'preview');
+  fs.mkdirSync(previews,{recursive:true});
+  for(const [file,scenes] of [['sports',[0,2,3]],['duel',[5]]]){
+    const images=[];
+    for(const i of scenes){
+      const shots=await pages[+(i===5)].evaluate(index=>{
+        const frame=document.createElement('canvas');frame.width=448;frame.height=252;
+        const c=frame.getContext('2d');c.imageSmoothingQuality='high';
+        return Array.from({length:index===5?32:25},(_,j)=>{
+          c.drawImage(renderScene(index,j/15),0,0,448,252);
+          return frame.toDataURL('image/png').split(',')[1];
+        });
+      },i);
+      for(const img of shots)images.push(Buffer.from(img,'base64'));
+    }
+    ffmpeg(['-f','image2pipe','-framerate','15','-vcodec','png','-i','pipe:0',
+      '-c:v','libwebp_anim','-lossless','1','-compression_level','4',
+      '-loop','0',path.join(previews,file+'.webp')],Buffer.concat(images));
+  }
+  if(process.env.PREVIEWS_ONLY)return;
   // Compose the cover directly from these scenes at the selected contact times.
   const covers=[];
   for(const [i,t] of [[0,.999],[5,.602],[3,.114],[1,.145]]){

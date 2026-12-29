@@ -4,9 +4,9 @@
 
 [English quick start](#english-quick-start) · [录音逐条索引](catalog.csv) · [音频授权](AUDIO.md) · [代码许可](LICENSE) · [贡献指南](CONTRIBUTING.md)
 
-**[打开游戏音效库](examples/library.html)**　下载项目后先解压，双击根目录的 `index.html`。点橙色「试听」即可播放，点 01、02 等编号切换版本，点「下载 WAV」保存所选录音。
+**[六段音效试听](https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-CN)** · [打开游戏音效库](examples/library.html)　下载项目后先解压，双击根目录的 `index.html`。点橙色「试听」即可播放，点 01、02 等编号切换版本，点「下载 WAV」保存所选录音。
 
-给 Codex 做游戏用的音效工具。用同一组脚步、挥动、刀剑碰撞、枪声和拾取动作，比较简单电子声、分层合成与实录采样混音。七个内嵌音频的示例都能离线打开，运行时不需要 API、服务器或外部音频文件。
+用现场录音和拟音为游戏和短剧制作更真实的音效。支持 Codex 和 Claude Code。用同一组脚步、挥动、刀剑碰撞、枪声和拾取动作，比较简单电子声、分层合成与实录采样混音。七个内嵌音频的示例都能离线打开，运行时不需要 API、服务器或外部音频文件。
 
 **[24 秒游戏对比](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN)**　·　[15 秒三种音源对比](examples/compare.wav)　·　[三种音源对比](examples/listen.html)　·　[落球实验](examples/drop.html)　·　[317 条 CC0 音效](examples/library.html)
 
@@ -88,9 +88,16 @@
 2. 打开 [落球实验](examples/drop.html)，分别选电子声和材质采样，点击「依次落球」。在同一轨道上从不同高度落球，比较力度、反弹声和声像。
 3. 在 [素材库](examples/library.html) 搜索「金属」、`glass` 或作者名，可直接点波形播放，或点「随机试听」在筛选结果中挑选。展开「录音出处」可查看作者和原始文件名。
 
-## 在 Codex 里使用
+## 使用 Codex 和 Claude Code
 
-选一个安装包即可。将其中的 `game-sfx-engineer/` 文件夹放进 `~/.codex/skills/` 或自定义的 `$CODEX_HOME/skills/`。已有安装时先保存自定义内容。试听和查看源码可以单独解压完整项目。
+下载一个安装包，解压后将整个 `game-sfx-engineer/` 文件夹放入下表中的目录。保留已有安装中的自定义内容。
+
+| 工具 | 个人安装目录 | 调用 |
+| --- | --- | --- |
+| Codex | `~/.codex/skills/` 或 `$CODEX_HOME/skills/` | `$game-sfx-engineer` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `/game-sfx-engineer` |
+
+例如，在 Claude Code 的项目会话里输入 `/game-sfx-engineer 给这场篮球赛加上真实的运球声和球鞋急停声`。
 
 | 文件 | 内容 |
 |---|---|
@@ -100,7 +107,7 @@
 | `AI_Sound_Skill-listen.zip` | 7 个离线试听页，适合先体验声音和交互 |
 | `SFX-rooms.zip` | 6 份处理后的空间响应、卷积混响脚本、独立示例和来源记录 |
 
-在仓库根目录用 Python 3.9 或更新版本生成独立安装包。脚本只收录指定的代码、文档和三个已核查的 CC0 素材目录，生成 ZIP 和同名 SHA-256 校验文件。macOS 或 Linux 可按以下步骤安装，已有同名目录时会跳过安装。
+在仓库根目录用 Python 3.9 或更新版本生成独立安装包。脚本只收录指定的代码、文档和三个已核查的 CC0 素材目录，生成 ZIP 和同名 SHA-256 校验文件。在 macOS 或 Linux 上为 Codex 安装时可执行以下命令，已有同名目录时会跳过安装。
 
 ```sh
 python3 tools/package_skill.py
@@ -109,7 +116,7 @@ mkdir -p "$skills"
 test -e "$skills/game-sfx-engineer" || python3 -m zipfile -e dist/game-sfx-engineer.zip "$skills"
 ```
 
-在新的游戏对话中可直接这样说。
+Codex 示例
 
 > 用 $game-sfx-engineer 改进这个游戏的打击感。空挥只保留破风声，碰到不同材质时播放对应的撞击声。保留单文件 HTML 和静音设置，给我听修改前后的同一段动作。
 
@@ -204,6 +211,9 @@ python3 tools/build_sports.py
 node tests/games.cjs
 # 用游戏画面和音效重建 24 秒演示、封面和音轨，需安装 FFmpeg
 node tools/demo.cjs
+# 仅重新生成演示动图可用 PREVIEWS_ONLY=1 node tools/demo.cjs
+# 根据 WAV 生成音效库试听波形和来源索引
+node tools/gallery.cjs
 # 另行生成 15 秒三种音源对比
 node tools/preview.cjs
 node tools/tour.cjs
@@ -238,7 +248,7 @@ python3 game-sfx-engineer/scripts/sfx.py build anvil steel --pack game-sfx-engin
 
 ## English quick start
 
-Game SFX Engineer is a Codex skill and offline toolkit for game sound. Download and extract the full project. Open `index.html` in a browser to hear the core library. Open [the full catalog](examples/packs.html) to audition alternate takes and long ambience tracks. Keep `packs/`, `game-sfx-engineer/` and `examples/` together. Try [hold and release](packs/held/index.html), [takeoff and landing](packs/foley/steps.html#jump), [piano dynamics](packs/piano/index.html) or [six acoustic spaces](packs/rooms/index.html). Use a low initial volume.
+Game SFX Engineer uses field recordings and foley for realistic sound effects in Codex and Claude Code. Download and extract the full project. Open `index.html` in a browser to hear the core library. Open [the full catalog](examples/packs.html) to audition alternate takes and long ambience tracks. Keep `packs/`, `game-sfx-engineer/` and `examples/` together. Try [hold and release](packs/held/index.html), [takeoff and landing](packs/foley/steps.html#jump), [piano dynamics](packs/piano/index.html) or [six acoustic spaces](packs/rooms/index.html). Use a low initial volume.
 
 The command-line tools need Python 3.9 or later. In the project root, try these examples with new output paths.
 
@@ -248,4 +258,4 @@ python3 game-sfx-engineer/scripts/sfx.py build --extras motion_door_latch motion
 python3 game-sfx-engineer/scripts/sfx.py ambience city_clockroom --out build/room
 ```
 
-For Codex, place the `game-sfx-engineer` directory under `$CODEX_HOME/skills/` or `~/.codex/skills/`. Add optional packs under `game-sfx-engineer/optional/<pack-name>/` with the manifest next to its audio files. The [inventory](catalog.csv) includes source URLs, authors, edit references and SHA-256 digests. The [MIT License](LICENSE) covers the original code and docs. See [audio rights](AUDIO.md) for the CC0 sounds and [contributing](CONTRIBUTING.md) for the review process.
+For [Claude Code](https://code.claude.com/docs/en/skills), place `game-sfx-engineer` under `~/.claude/skills/` and invoke `/game-sfx-engineer`. For Codex, place the `game-sfx-engineer` directory under `$CODEX_HOME/skills/` or `~/.codex/skills/`. Add optional packs under `game-sfx-engineer/optional/<pack-name>/` with the manifest next to its audio files. The [inventory](catalog.csv) includes source URLs, authors, edit references and SHA-256 digests. The [MIT License](LICENSE) covers the original code and docs. See [audio rights](AUDIO.md) for the CC0 sounds and [contributing](CONTRIBUTING.md) for the review process.

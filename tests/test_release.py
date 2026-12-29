@@ -146,7 +146,7 @@ class Release(unittest.TestCase):
                 if not target.startswith(('https://', '#')):
                     self.assertIn(path(target), included)
             lang = 'en' if name=='README.md' else Path(name).stem
-            for demo in ('sports','duel','showreel'):
+            for demo in ('sports','duel','showreel','gallery'):
                 self.assertIn(f'/examples/{demo}.html?lang={lang}"',text)
             for src in re.findall(r'<img src="([^"]+)"', text):
                 self.assertIn(path(src), public)
@@ -158,6 +158,13 @@ class Release(unittest.TestCase):
             for pack in ('Game-Lab-NC', 'SFX-sports-NC', 'SFX-impact-extra-NC'):
                 self.assertIn('/'+pack+'.zip)', text)
             self.assertIn('examples/sports-duel.jpg', text)
+            self.assertIn('~/.claude/skills/', text)
+            self.assertIn('~/.codex/skills/', text)
+            for scene in ('sports', 'duel'):
+                self.assertIn(f'preview/{scene}.webp', text)
+            for clip in ('burst', 'sword', 'engine', 'ball', 'steps', 'cat'):
+                self.assertIn(f'gallery.html?lang={lang}&amp;clip={clip}"', text)
+                self.assertIn(f'preview/{clip}.svg', text)
             self.assertIn('showreel.wav?raw=true', text)
             prompts = re.findall(r'```text\n(.*?)\n```', text, flags=re.S)
             self.assertEqual(len(prompts), 2)

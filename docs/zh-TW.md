@@ -4,31 +4,51 @@
   <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
 </p>
 
-<p align="center"><strong>用 Codex 為遊戲和短劇加上音效</strong></p>
+<p align="center">
+  <strong>用現場錄音和擬音，讓遊戲與短劇聽起來更真實</strong><br>
+  適用於 Codex 和 Claude Code · 1,601 個 CC0 音效
+</p>
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 24 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">音效庫</a></p>
+## 線上示範
+
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 24 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW">音效庫試聽</a></p>
 
 [![24 秒音效比較 · 五項挑戰 / 月下交鋒](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW)
 
-同一動作，先聽 **2 秒合成音**，再聽 **2 秒 Skill 實錄**。兩版響度已對齊。 [MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+同一動作，先聽 2 秒合成音，再聽 2 秒 Skill 實錄。兩版響度已對齊。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
-**分段試聽**　[籃球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=basketball) · [網球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=tennis) · [足球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=football) · [桌球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=ping) · [高爾夫](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=golf) · [月下交鋒](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=duel)
+<table>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW"><img src="../examples/preview/sports.webp" width="450" alt="五項挑戰"><br><strong>▶ 五項挑戰</strong></a><br>在亮區出手，按 R 換音軌重播。</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW"><img src="../examples/preview/duel.webp" width="450" alt="月下交鋒"><br><strong>▶ 月下交鋒</strong></a><br>空白鍵格擋，J 反擊。</td>
+</tr>
+</table>
 
-| 線上試玩 | 操作 |
-| --- | --- |
-| [五項挑戰](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW) | 指針進入亮區時出手。按 **R** 換音軌重播同一球。 |
-| [月下交鋒](https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW) | 按 **空白鍵** 格擋，按 **J** 反擊。 |
+## 音效庫試聽
 
-兩款遊戲均支援 10 種語言。按 **1 / 2** 切換音效。
+<table>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=burst"><img src="../examples/preview/burst.svg" alt="槍聲短連發" width="100%"><br><strong>槍聲短連發</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=sword"><img src="../examples/preview/sword.svg" alt="刀劍碰撞" width="100%"><br><strong>刀劍碰撞</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=engine"><img src="../examples/preview/engine.svg" alt="引擎 · 2,000 轉" width="100%"><br><strong>引擎 · 2,000 轉</strong></a></td>
+</tr>
+<tr>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=ball"><img src="../examples/preview/ball.svg" alt="大力運球" width="100%"><br><strong>大力運球</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=steps"><img src="../examples/preview/steps.svg" alt="碎石腳步" width="100%"><br><strong>碎石腳步</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=cat"><img src="../examples/preview/cat.svg" alt="貓叫" width="100%"><br><strong>貓叫</strong></a></td>
+</tr>
+</table>
+
+[▶ 連聽六段](https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&play=all) · [完整音效庫](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html)
 
 ## 如何使用
 
-在 Codex 開啟遊戲專案或附上影片，貼上對應的 Prompt。
+開啟遊戲專案或附上短劇影片，貼上對應的 Prompt。使用 Claude Code 時，將開頭的 `$` 改為 `/`。
 
 ### 遊戲 Prompt
 
 ```text
-請用 $game-sfx-engineer 改善遊戲音效，只用 CC0 素材。
+$game-sfx-engineer 改善遊戲音效，只用 CC0 素材。
 依材質、力度和距離選音。音效要與動作同步，重複動作時換用不同錄音。
 保留玩法、音量和靜音設定，讓我能在遊戲中切換原聲和新版。
 
@@ -39,7 +59,7 @@ https://github.com/zhuxu317/AI_Sound_Skill/blob/main/game-sfx-engineer/SKILL.md
 ### 短劇 Prompt
 
 ```text
-請用 $game-sfx-engineer 為這段短劇加上 CC0 音效。
+$game-sfx-engineer 為這段短劇加上 CC0 音效。
 讓腳步聲和道具聲對準動作，補上環境音，有對白時降低音效音量。
 保留原片，另存預覽影片和音效軌。
 若無法輸出影片，請提供含時間碼的音效清單和 WAV 檔。
@@ -55,7 +75,9 @@ https://github.com/zhuxu317/AI_Sound_Skill/blob/main/game-sfx-engineer/SKILL.md
 | [精簡版 · 8.5 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) | 按鍵、腳步、碰撞等常用音效 | 317 |
 | [完整版 · 216 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip) | 精簡版全部音效，另含運動、街景、自然與擬音 | 1,601 |
 
-擇一下載並解壓縮，將 `game-sfx-engineer` 資料夾放入 `~/.codex/skills/`。
+擇一解壓縮，將 `game-sfx-engineer` 資料夾放入對應目錄。
+
+**Codex**  `~/.codex/skills/`　·　**[Claude Code](https://code.claude.com/docs/en/skills)**  `~/.claude/skills/`
 
 ## 音效來源
 
