@@ -42,10 +42,33 @@ AI からリポジトリにアクセスできない場合は、ダウンロー�
 
 ## ダウンロード
 
-[基本版 · 317点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完全版 · 1,601点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  コード MIT · 効果音 CC0
+[基本版 · 317点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完全版 · 1,601点](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)
 
-[ゲーム音の比較 · 非商用限定](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+## 効果音の出典と商用利用
+
+基本版と完全版の音源は [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) で、クレジット表記なしで商用利用できます。表は別テイクや編集版を含む完全版のファイル数です。
+
+| 出典と制作者 | 収録例 | 点数 |
+| :--- | :--- | ---: |
+| [OpenGameArt](../CREDITS.md#opengameart) | 銃声、剣の衝突、魔法、動作音 | 753 |
+| [Nox Sound Design](../CREDITS.md#nox-sound-design) | 地面別の足音、乗用車、トラック | 318 |
+| [Kenney](../CREDITS.md#kenney) | 操作音、衝撃音、カード、サイコロ | 238 |
+| [BigSoundBank](../CREDITS.md#bigsoundbank) | 靴の摩擦音、ドア、家電、動物の声 | 163 |
+| [Freesound](../CREDITS.md#freesound) | ドリブル、ラケットの打音、雨、街の環境音 | 98 |
+| [Meta Creative Audio · Meta Piano](../CREDITS.md#meta-piano) | ピアノの単音 5 音を各 4 段階の強さで収録 | 20 |
+| [Wikimedia Commons](../CREDITS.md#wikimedia-commons) | 列車、せせらぎ、風、鳥の声 | 10 |
+| [Sensing the Forest · Zenodo](../CREDITS.md#sensing-the-forest) | 英国サリー州の松林の夜明けの鳥の声 | 1 |
+
+[制作者別の出典 266 件](../CREDITS.md) · [ファイル別の出典とライセンス](../catalog.csv)
+
+### 非商用音源を含む別配布パック
+
+以下の 3 パックには [CC BY-NC 3.0 / 4.0](../AUDIO.md#noncommercial) 音源が含まれます。対象の録音やそのミックスを公開する際は、作者、出典とライセンスのリンク、変更点を明記してください。**商用利用には表記に加えて別途許諾が必要です。**
+
+[Game-Lab-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [SFX-impact-extra-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-impact-extra-NC.zip) · [SFX-sports-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-sports-NC.zip)
+
+[音源別の条件と表記例](../AUDIO.md#noncommercial)
 
 ---
 
-[導入・技術ガイド（中国語）](../GUIDE.md)　·　[音源クレジット](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[コードのライセンス · MIT](../LICENSE)
+[導入・技術ガイド（中国語）](../GUIDE.md)　·　[デモの出典](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[コードのライセンス · MIT](../LICENSE)

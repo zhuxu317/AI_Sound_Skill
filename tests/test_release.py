@@ -1,5 +1,7 @@
 """Regression tests for exact credits and the offline public file boundary."""
 import csv
+from collections import Counter
+from urllib.parse import urlsplit
 import re
 from io import StringIO
 from pathlib import Path
@@ -112,6 +114,9 @@ class Release(unittest.TestCase):
         guide=(ROOT/'GUIDE.md').read_text(encoding='utf-8')
         self.assertEqual(guide,catalog.update_guide(guide,rows),
                          'Run python3 tools/catalog.py to refresh the GUIDE.md counts.')
+        self.assertEqual((ROOT/'CREDITS.md').read_text(encoding='utf-8'),
+                         catalog.credits_markdown(rows),
+                         'Run python3 tools/catalog.py to refresh source credits.')
         if (ROOT/'catalog.csv').exists():
             self.assertEqual((ROOT/'catalog.csv').read_bytes(), catalog.csv_bytes(rows),
                              'Run python3 tools/catalog.py after editing sound metadata.')
@@ -122,11 +127,20 @@ class Release(unittest.TestCase):
         included = set(public) | {'catalog.csv'}
         pages = {'README.md'} | {'docs/' + name for name in release.PUBLIC['docs'].split()}
         self.assertEqual(len(pages), 10)
+        counts = Counter()
+        sources = set()
+        for row in catalog.inventory():
+            urls = row['source_pages'].split(' | ')
+            sources.update(urls)
+            hosts = {urlsplit(u).hostname for u in urls}
+            self.assertEqual(len(hosts), 1, 'Check multi-platform mixes before summing clips')
+            counts[catalog.SOURCE_SITES[hosts.pop()].lower().replace(' ', '-')] += 1
+        self.assertIn('## Noncommercial', public['AUDIO.md'].read_text(encoding='utf-8'))
         for name in pages:
             text = public[name].read_text(encoding='utf-8')
             languages = re.findall(r'\]\(([^)]+\.md)\)', text.splitlines()[0])
             def path(url):
-                return (public[name].parent / url.split('?')[0]).resolve().relative_to(ROOT).as_posix()
+                return (public[name].parent / urlsplit(url).path).resolve().relative_to(ROOT).as_posix()
             self.assertEqual({path(url) for url in languages}, pages - {name})
             for target in re.findall(r'\]\(([^)]+)\)', text):
                 if not target.startswith(('https://', '#')):
@@ -136,6 +150,13 @@ class Release(unittest.TestCase):
                 self.assertIn(f'/examples/{demo}.html?lang={lang}"',text)
             for src in re.findall(r'<img src="([^"]+)"', text):
                 self.assertIn(path(src), public)
+            rows = re.findall(r'CREDITS\.md#([a-z-]+)\) \| [^|\n]+ \| (\d+) \|', text)
+            self.assertEqual({site: int(total) for site, total in rows}, counts, name)
+            self.assertIn(str(len(sources)), text)
+            self.assertIn('AUDIO.md#noncommercial', text)
+            self.assertIn('CC BY-NC', text)
+            for pack in ('Game-Lab-NC', 'SFX-sports-NC', 'SFX-impact-extra-NC'):
+                self.assertIn('/'+pack+'.zip)', text)
             self.assertIn('examples/sports-duel.jpg', text)
             self.assertIn('showreel.wav?raw=true', text)
             prompts = re.findall(r'```text\n(.*?)\n```', text, flags=re.S)

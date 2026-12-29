@@ -155,6 +155,8 @@ python3 game-sfx-engineer/scripts/sfx.py build --extras field_single field_short
 
 ## 许可与署名
 
+精简版和完整版均使用 CC0 音效。[按来源查看作者和原作](CREDITS.md)，或在[逐条清单](catalog.csv)中搜索文件名。独立发布的三个 `-NC.zip` 扩展包包含仅限非商用的录音，分享相关录音或混音时须保留署名及许可信息。[查看使用范围和署名示例](AUDIO.md#noncommercial)。
+
 原创代码与文档使用 [MIT](LICENSE)。请随代码副本保留版权和许可声明，打包脚本已将其写入导出的 JS 和 HTML。音频采用独立的[许可说明](game-sfx-engineer/AUDIO.md)。外部扩展和自带录音按各自许可处理。
 
 默认库有 9 个分类，87 类事件，每类有 2–5 条单声道 PCM16 WAV。另有 8 类程序合成配方，每类 4 种变体。音效作为游戏素材使用，未接入在线生成服务。

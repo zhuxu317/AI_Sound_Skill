@@ -27,7 +27,7 @@ PREFIX = 'AI_Sound_Skill/'
 # This is deliberately closed. Add a new path here when its distribution
 # rights and contents have been reviewed, even if Git already tracks it.
 PUBLIC = {
-    '': '.gitignore .nojekyll LICENSE AUDIO.md README.md GUIDE.md CONTRIBUTING.md index.html',
+    '': '.gitignore .nojekyll LICENSE AUDIO.md CREDITS.md README.md GUIDE.md CONTRIBUTING.md index.html',
     'docs/assets': 'signal.svg',
     'docs': 'de.md es.md fr.md it.md ja.md ko.md pt-BR.md zh-CN.md zh-TW.md',
     'examples': ('games-ui.js duel.html showreel.html poster.jpg sports-duel.jpg showreel.mp4 showreel-credits.md '

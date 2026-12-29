@@ -42,10 +42,33 @@ AI가 저장소에 접근할 수 없다면 프로젝트를 내려받아 압축�
 
 ## 다운로드
 
-[기본판 · 317개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [전체판 · 1,601개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  코드 MIT · 효과음 CC0
+[기본판 · 317개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [전체판 · 1,601개](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)
 
-[게임 사운드 비교 · 비상업용 한정](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+## 효과음 출처와 상업적 이용
+
+기본판과 전체판의 음원은 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 조건으로 출처 표시 없이 상업적으로 이용할 수 있습니다. 표는 다른 테이크와 편집본을 포함한 전체판 파일 수입니다.
+
+| 출처 및 제작자 | 수록 예시 | 개수 |
+| :--- | :--- | ---: |
+| [OpenGameArt](../CREDITS.md#opengameart) | 총성, 검 충돌, 마법과 동작 소리 | 753 |
+| [Nox Sound Design](../CREDITS.md#nox-sound-design) | 지면별 발소리, 승용차와 트럭 | 318 |
+| [Kenney](../CREDITS.md#kenney) | 인터페이스, 충격음, 카드와 주사위 | 238 |
+| [BigSoundBank](../CREDITS.md#bigsoundbank) | 운동화 마찰음, 문, 가전제품, 동물 소리 | 163 |
+| [Freesound](../CREDITS.md#freesound) | 드리블, 라켓 타격음, 빗소리와 도시 소리 | 98 |
+| [Meta Creative Audio · Meta Piano](../CREDITS.md#meta-piano) | 피아노 단음 5개를 각각 4단계 강도로 녹음 | 20 |
+| [Wikimedia Commons](../CREDITS.md#wikimedia-commons) | 열차, 시냇물, 바람과 새소리 | 10 |
+| [Sensing the Forest · Zenodo](../CREDITS.md#sensing-the-forest) | 영국 서리주 소나무 숲의 새벽 새소리 | 1 |
+
+[제작자별 원본 페이지 266개](../CREDITS.md) · [파일별 출처와 라이선스](../catalog.csv)
+
+### 비상업용 녹음이 포함된 별도 다운로드
+
+아래 세 팩에는 [CC BY-NC 3.0 / 4.0](../AUDIO.md#noncommercial) 음원이 포함됩니다. 해당 녹음이나 이를 사용한 믹스를 공유할 때는 제작자와 원본 및 라이선스 링크, 변경 사항을 표시하세요. **출처를 표시해도 상업적 이용에는 별도 허가가 필요합니다.**
+
+[Game-Lab-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [SFX-impact-extra-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-impact-extra-NC.zip) · [SFX-sports-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-sports-NC.zip)
+
+[음원별 조건 및 표기 예시](../AUDIO.md#noncommercial)
 
 ---
 
-[설치 및 기술 안내서(중국어)](../GUIDE.md)　·　[음원 출처](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[코드 라이선스 · MIT](../LICENSE)
+[설치 및 기술 안내서(중국어)](../GUIDE.md)　·　[데모 음원 출처](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[코드 라이선스 · MIT](../LICENSE)

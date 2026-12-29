@@ -54,15 +54,33 @@ If the agent cannot access the repository, download it, unzip it and open the fo
 | [Core · 8.5 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) | Small games, UI, footsteps and impacts | 317 |
 | [Full · 216 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip) | Everything in Core plus sports, city scenes, nature and more foley | 1,601 |
 
-Unzip the download and put `game-sfx-engineer` in `~/.codex/skills/`. The code is MIT licensed. Both sound libraries are CC0. [Recording credits](catalog.csv) · [74 sports sounds](packs/sports/README.md)
+Unzip the download and put `game-sfx-engineer` in `~/.codex/skills/`.
 
-<details>
-<summary>Optional noncommercial demo pack</summary>
+## Sound sources and commercial use
 
-[Game Lab · v1.0.0](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) includes a third mix with noncommercial recordings. Those recordings require attribution and are distributed separately from Core and Full. [Terms and credits](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+Core and Full use [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) sounds. Commercial use is allowed without attribution. Counts below include alternate takes and edits in Full.
 
-</details>
+| Source and credits | Examples | Clips |
+| :--- | :--- | ---: |
+| [OpenGameArt](CREDITS.md#opengameart) | Gunfire, sword clashes, magic and movement | 753 |
+| [Nox Sound Design](CREDITS.md#nox-sound-design) | Footsteps on different surfaces, cars and trucks | 318 |
+| [Kenney](CREDITS.md#kenney) | UI, impacts, cards and dice | 238 |
+| [BigSoundBank](CREDITS.md#bigsoundbank) | Shoe squeaks, doors, appliances and animals | 163 |
+| [Freesound](CREDITS.md#freesound) | Dribbles, racket strikes, rain and city ambience | 98 |
+| [Meta Creative Audio · Meta Piano](CREDITS.md#meta-piano) | Five piano notes at four velocities each | 20 |
+| [Wikimedia Commons](CREDITS.md#wikimedia-commons) | Trains, streams, wind and birds | 10 |
+| [Sensing the Forest · Zenodo](CREDITS.md#sensing-the-forest) | Dawn birds in a pine forest in Surrey, UK | 1 |
+
+[Browse 266 source pages by creator](CREDITS.md) · [Check a file’s source and license](catalog.csv) · [Sports recording notes](packs/sports/README.md)
+
+### Separate downloads containing noncommercial recordings
+
+These three packs include [CC BY-NC 3.0 / 4.0](AUDIO.md#noncommercial) recordings. When sharing them or mixes that use them, credit the creators, link the sources and licenses, and indicate changes. **Commercial use requires separate permission, even with credit.**
+
+[Game-Lab-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [SFX-impact-extra-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-impact-extra-NC.zip) · [SFX-sports-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-sports-NC.zip)
+
+[Per-clip licenses and credit example](AUDIO.md#noncommercial)
 
 ---
 
-[Setup and technical guide (中文)](GUIDE.md)　·　[Audio credits](examples/showreel-credits.md)　·　[CC0](game-sfx-engineer/AUDIO.md)　·　[Code license · MIT](LICENSE)
+[Setup and technical guide (中文)](GUIDE.md)　·　[Demo credits](examples/showreel-credits.md)　·　[CC0](game-sfx-engineer/AUDIO.md)　·　[Code license · MIT](LICENSE)

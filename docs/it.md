@@ -42,10 +42,33 @@ Se l’IA non può accedere al repository, scaricalo, decomprimilo e aggiungi la
 
 ## Download
 
-[Base · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Completa · 1.601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  Codice MIT · Suoni CC0
+[Base · 317](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [Completa · 1.601](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)
 
-[Game Lab · solo per uso non commerciale](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+## Origine dei suoni e uso commerciale
+
+I suoni delle versioni Base e Completa sono sotto [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). È consentito l’uso commerciale senza attribuzione. Il conteggio comprende le diverse registrazioni e le modifiche della versione Completa.
+
+| Fonti e autori | Esempi | File |
+| :--- | :--- | ---: |
+| [OpenGameArt](../CREDITS.md#opengameart) | Spari, scontri di spade, magia e movimenti | 753 |
+| [Nox Sound Design](../CREDITS.md#nox-sound-design) | Passi su superfici diverse, auto e camion | 318 |
+| [Kenney](../CREDITS.md#kenney) | Interfaccia, impatti, carte e dadi | 238 |
+| [BigSoundBank](../CREDITS.md#bigsoundbank) | Scarpe che stridono, porte, elettrodomestici e animali | 163 |
+| [Freesound](../CREDITS.md#freesound) | Palleggi, colpi di racchetta, pioggia e ambiente urbano | 98 |
+| [Meta Creative Audio · Meta Piano](../CREDITS.md#meta-piano) | Cinque note di pianoforte con quattro intensità ciascuna | 20 |
+| [Wikimedia Commons](../CREDITS.md#wikimedia-commons) | Treni, ruscelli, vento e uccelli | 10 |
+| [Sensing the Forest · Zenodo](../CREDITS.md#sensing-the-forest) | Canto degli uccelli all’alba in una pineta del Surrey, Inghilterra | 1 |
+
+[266 pagine di origine per autore](../CREDITS.md) · [Fonte e licenza di ogni file](../catalog.csv)
+
+### Download separati con registrazioni non commerciali
+
+Questi tre pacchetti includono registrazioni con licenza [CC BY-NC 3.0 / 4.0](../AUDIO.md#noncommercial). Se condividi queste registrazioni o i mix che le contengono, cita gli autori, collega le fonti e le licenze e indica le modifiche. **Anche con l’attribuzione, l’uso commerciale richiede un’autorizzazione separata.**
+
+[Game-Lab-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [SFX-impact-extra-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-impact-extra-NC.zip) · [SFX-sports-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-sports-NC.zip)
+
+[Licenze ed esempio di attribuzione](../AUDIO.md#noncommercial)
 
 ---
 
-[Installazione e guida tecnica (cinese)](../GUIDE.md)　·　[Crediti audio](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[Licenza del codice · MIT](../LICENSE)
+[Installazione e guida tecnica (cinese)](../GUIDE.md)　·　[Crediti della demo](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[Licenza del codice · MIT](../LICENSE)

@@ -42,10 +42,33 @@ https://github.com/zhuxu317/AI_Sound_Skill
 
 ## 下載與安裝
 
-[精簡版 · 317 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完整版 · 1,601 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)  ·  程式碼 MIT · 音效庫 CC0
+[精簡版 · 317 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完整版 · 1,601 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)
 
-[三種音效比較 · 僅限非商用](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [CC BY-NC](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)
+## 音效來源與商用範圍
+
+精簡版與完整版的音效均採用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，可商用，無須署名。下表依完整版的音效檔案計數，包含不同錄次及剪輯。
+
+| 來源與作者 | 收錄範例 | 數量 |
+| :--- | :--- | ---: |
+| [OpenGameArt](../CREDITS.md#opengameart) | 槍聲、刀劍碰撞、魔法與動作擬音 | 753 |
+| [Nox Sound Design](../CREDITS.md#nox-sound-design) | 不同地面的腳步聲、汽車與貨車 | 318 |
+| [Kenney](../CREDITS.md#kenney) | 介面回饋、碰撞、發牌與骰子 | 238 |
+| [BigSoundBank](../CREDITS.md#bigsoundbank) | 球鞋急停、門窗、家電與動物叫聲 | 163 |
+| [Freesound](../CREDITS.md#freesound) | 運球、揮拍、雨聲與城市環境音 | 98 |
+| [Meta Creative Audio · Meta Piano](../CREDITS.md#meta-piano) | 5 個鋼琴單音，每個音有 4 種力度 | 20 |
+| [Wikimedia Commons](../CREDITS.md#wikimedia-commons) | 列車、溪流、風聲與鳥鳴 | 10 |
+| [Sensing the Forest · Zenodo](../CREDITS.md#sensing-the-forest) | 英國薩里郡松林清晨的鳥鳴 | 1 |
+
+[依作者查看 266 個來源頁面](../CREDITS.md) · [依檔名查詢來源與授權](../catalog.csv)
+
+### 含非商用錄音的獨立下載
+
+以下三個套件含有 [CC BY-NC 3.0 / 4.0](../AUDIO.md#noncommercial) 錄音。分享這些錄音或含有這些錄音的混音時，須署名、附原作與授權連結並標示改動。**商用須另獲授權，僅署名仍無法商用。**
+
+[Game-Lab-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [SFX-impact-extra-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-impact-extra-NC.zip) · [SFX-sports-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-sports-NC.zip)
+
+[逐項授權與署名範例](../AUDIO.md#noncommercial)
 
 ---
 
-[安裝與技術指南（簡體中文）](../GUIDE.md)　·　[音效來源](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[程式碼授權 · MIT](../LICENSE)
+[安裝與技術指南（簡體中文）](../GUIDE.md)　·　[示範影片音效來源](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[程式碼授權 · MIT](../LICENSE)
