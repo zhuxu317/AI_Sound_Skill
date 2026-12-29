@@ -33,8 +33,10 @@ PUBLIC = {
     'examples': ('games-ui.js gallery.html duel.html showreel.html poster.jpg sports-duel.jpg showreel.mp4 showreel-credits.md '
                  'showreel.wav compare.wav tour.wav listening-desk.png library-preview.png '
                  'field.html drop.html drop.template.html library.html library.template.html '
-                 'listen.html lab.template.html packs.html window.html sports.html'),
-    'examples/preview': 'samples.js ball.svg burst.svg cat.svg engine.svg steps.svg sword.svg sports.webp duel.webp',
+                 'listen.html lab.template.html packs.html window.html sports.html underrun.html cards.html'),
+    'examples/preview': 'samples.js ball.svg burst.svg cat.svg engine.svg steps.svg sword.svg sports.webp duel.webp underrun.webp cards.webp',
+    'examples/arcade-src': 'game.html art.js locale.js sound.js play.js cards.js',
+    'examples/underrun-src': 'engine.js effects.js mixer.js controls.js LICENSE.md',
     'examples/duel-src': 'game.html art.js play.js',
     'examples/sports-src': 'game.html play.js court.js',
     'tools': ('demo.cjs gallery.cjs build_examples.py build_sports.py build_packs.py catalog.py check_bylines.py release.py package_skill.py '

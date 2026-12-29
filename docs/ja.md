@@ -11,7 +11,7 @@
 
 ## オンラインデモ
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja">▶ 24 秒で聴き比べ</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja">スポーツ5種</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja">月夜の決闘</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja">効果音の試聴</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja">▶ 24 秒で聴き比べ</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja">スポーツ5種</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja">月夜の決闘</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=ja">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=ja">ベルベット 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=ja">効果音の試聴</a></p>
 
 [![24 秒で聴き比べ · スポーツ5種 / 月夜の決闘](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=ja)
 
@@ -21,6 +21,10 @@
 <tr>
   <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=ja"><img src="../examples/preview/sports.webp" width="450" alt="スポーツ5種"><br><strong>▶ スポーツ5種</strong></a><br>光る範囲でタップ。R で音を替えて再生。</td>
   <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=ja"><img src="../examples/preview/duel.webp" width="450" alt="月夜の決闘"><br><strong>▶ 月夜の決闘</strong></a><br>スペースで防御、J で反撃。</td>
+</tr>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=ja"><img src="../examples/preview/underrun.webp" width="450" alt="UNDERRUN"><br><strong>▶ UNDERRUN</strong></a><br>長押しで連射。Q / E で武器を変更。</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=ja"><img src="../examples/preview/cards.webp" width="450" alt="ベルベット 21"><br><strong>▶ ベルベット 21</strong></a><br>H で引き、S でストップ。カードとチップの音を聴こう。</td>
 </tr>
 </table>
 

@@ -11,7 +11,7 @@
 
 ## Demos en línea
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es">▶ Comparación de 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=es">Cinco deportes</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=es">Duelo lunar</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es">Muestras de sonido</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es">▶ Comparación de 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=es">Cinco deportes</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=es">Duelo lunar</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=es">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=es">Velvet 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=es">Muestras de sonido</a></p>
 
 [![Comparación de 24 s · Cinco deportes / Duelo lunar](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=es)
 
@@ -21,6 +21,10 @@ Misma acción y volumen. 2 s de síntesis y 2 s de mezcla de Skill.　[MP4](../e
 <tr>
   <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=es"><img src="../examples/preview/sports.webp" width="450" alt="Cinco deportes"><br><strong>▶ Cinco deportes</strong></a><br>Toca en la zona clara. Pulsa R para repetir con otro sonido.</td>
   <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=es"><img src="../examples/preview/duel.webp" width="450" alt="Duelo lunar"><br><strong>▶ Duelo lunar</strong></a><br>Bloquea con Espacio y contraataca con J.</td>
+</tr>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=es"><img src="../examples/preview/underrun.webp" width="450" alt="UNDERRUN"><br><strong>▶ UNDERRUN</strong></a><br>Mantén pulsado para disparar. Cambia de arma con Q / E.</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=es"><img src="../examples/preview/cards.webp" width="450" alt="Velvet 21"><br><strong>▶ Velvet 21</strong></a><br>H para pedir, S para plantarte. Escucha las cartas y las fichas.</td>
 </tr>
 </table>
 

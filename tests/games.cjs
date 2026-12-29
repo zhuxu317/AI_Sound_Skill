@@ -1,4 +1,4 @@
-// Offline checks for the two playable HTML files and the comparison player.
+// Offline checks for the four playable HTML files and the comparison player.
 // Install Playwright with Chromium. Set BROWSER=webkit for a second engine.
 const {chromium,webkit}=require('playwright');
 const {pathToFileURL}=require('node:url');
@@ -80,6 +80,62 @@ const engine=process.env.BROWSER==='webkit'?webkit:chromium;
   await p.waitForFunction(()=>stageSound.round.phase==='counter');
   await p.keyboard.press('j');
   await p.waitForFunction(()=>stageSound.round.foe===4);
+  await open('underrun','?lang=it');
+  assert.equal(await p.inputValue('#language'),'it');
+  await languages('underrun');
+  await p.waitForFunction(()=>window.entity_player&&window.audio_sfx_shoot);
+  assert.deepEqual(await p.evaluate(()=>[c.width,c.height,stageSound.mode]),[1024,576,'B']);
+  const box=await p.locator('canvas').boundingBox();
+  await p.mouse.move(box.x+box.width*.5,box.y+box.height*.34);
+  await p.mouse.down();
+  await p.waitForFunction(()=>stageSound.ctx.state==='running'&&stageSound.mix.holding&&stageSound.count>=3);
+  await p.mouse.up();
+  await p.waitForFunction(()=>!stageSound.mix.holding);
+  const before=await p.evaluate(()=>[entity_player.z,stageSound.count]);
+  await p.keyboard.down('w');
+  await p.waitForFunction(z=>entity_player.z<z-1,before[0]);
+  await p.keyboard.up('w');
+  await p.keyboard.press('1');
+  assert.equal(await p.evaluate(()=>stageSound.mode),'A');
+  await p.keyboard.press('q');
+  assert.equal(await p.evaluate(()=>stageSound.weapon.label),'AK-47');
+  await p.keyboard.down('Space');
+  await p.waitForFunction(n=>stageSound.count>n,before[1]);
+  await p.keyboard.up('Space');
+  await p.keyboard.press('2');
+  const last=await p.evaluate(()=>stageSound.count);
+  await p.keyboard.down('Space');
+  await p.waitForFunction(n=>stageSound.count>n&&stageSound.mix.kit.activeCount>0,last);
+  await p.keyboard.up('Space');
+  await p.click('#pulse');
+  await p.keyboard.press('e');
+  assert.deepEqual(await p.evaluate(()=>[stageSound.mode,stageSound.state.profile,!!keys[key_shoot]]),['B',3,false]);
+  await p.click('#cannon');
+  assert.equal(await p.evaluate(()=>stageSound.state.profile),1);
+  await p.addInitScript(()=>{
+    if(location.pathname.endsWith('/cards.html')){
+      let seed=15;
+      Math.random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+    }
+  });
+  await open('cards','?lang=fr');
+  assert.equal(await p.inputValue('#language'),'fr');
+  await languages('cards');
+  await p.click('#deal');
+  await p.waitForFunction(()=>stageSound.ctx?.state==='running'&&stageSound.count>0);
+  await p.waitForFunction(()=>stageSound.state.status==='choose');
+  await p.keyboard.press('1');
+  await p.keyboard.press('h');
+  await p.waitForFunction(()=>stageSound.state.you.length===3);
+  await change('de');
+  await p.click('#b');
+  await p.waitForFunction(()=>stageSound.state.status==='result');
+  assert.deepEqual(await p.evaluate(()=>[stageSound.mode,stageSound.state.points,stageSound.state.result]),['B',1,'twentyOne']);
+  await p.click('#again');
+  await p.waitForFunction(()=>stageSound.state.status==='choose');
+  await p.click('#stand');
+  await p.waitForFunction(()=>stageSound.state.status==='result');
+  assert.equal(await p.evaluate(()=>stageSound.state.round),2);
   await open('showreel','?lang=fr&scene=duel');
   await p.waitForFunction(()=>document.querySelector('video').readyState>=1);
   await p.waitForFunction(()=>document.querySelector('#go').href.includes('duel.html?lang=fr'));
@@ -122,6 +178,6 @@ const engine=process.env.BROWSER==='webkit'?webkit:chromium;
   assert.equal(new Set(sounds.map(row=>row[0])).size,6);
   assert(sounds.every(([src,file])=>src===file));
   assert.deepEqual(errors,[]);
-  console.log('Sports replay, duel counter, six A/B scenes, handoff and six WAV previews OK');
+  console.log('Sports replay, duel counter, UNDERRUN weapons, hit/stand, six A/B scenes, handoff and six WAV previews OK');
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

@@ -206,7 +206,7 @@ node tests/compat.cjs
 # 可选的长时间测试，逐条静音、原速播放，检查实际结束事件和解码时长
 node tests/duration.cjs
 node tests/duration.cjs --short
-# 生成两款单文件游戏并验证多语言和操作
+# 生成四款单文件游戏并验证多语言和操作
 python3 tools/build_sports.py
 node tests/games.cjs
 # 用游戏画面和音效重建 24 秒演示、封面和音轨，需安装 FFmpeg

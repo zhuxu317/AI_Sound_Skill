@@ -11,7 +11,7 @@
 
 ## 線上示範
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 24 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW">音效庫試聽</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 24 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-TW">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-TW">紙牌 21 點</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW">音效庫試聽</a></p>
 
 [![24 秒音效比較 · 五項挑戰 / 月下交鋒](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW)
 
@@ -21,6 +21,10 @@
 <tr>
   <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW"><img src="../examples/preview/sports.webp" width="450" alt="五項挑戰"><br><strong>▶ 五項挑戰</strong></a><br>在亮區出手，按 R 換音軌重播。</td>
   <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW"><img src="../examples/preview/duel.webp" width="450" alt="月下交鋒"><br><strong>▶ 月下交鋒</strong></a><br>空白鍵格擋，J 反擊。</td>
+</tr>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-TW"><img src="../examples/preview/underrun.webp" width="450" alt="UNDERRUN · 像素槍戰"><br><strong>▶ UNDERRUN · 像素槍戰</strong></a><br>按住滑鼠連發，Q / E 換槍。</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-TW"><img src="../examples/preview/cards.webp" width="450" alt="紙牌 21 點"><br><strong>▶ 紙牌 21 點</strong></a><br>H 要牌，S 停牌。聽翻牌和籌碼落桌。</td>
 </tr>
 </table>
 

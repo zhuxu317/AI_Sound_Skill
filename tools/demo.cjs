@@ -68,6 +68,67 @@ async function capture(){
       '-c:v','libwebp_anim','-lossless','1','-compression_level','4',
       '-loop','0',path.join(previews,file+'.webp')],Buffer.concat(images));
   }
+  // Drive the playable games with fixed inputs. The card seed belongs only to this capture.
+  for(const name of ['underrun','cards']){
+    const p=await browser.newPage({offline:true});
+    p.on('pageerror',e=>errors.push(e.message));
+    await p.addInitScript(()=>{window.requestAnimationFrame=()=>0});
+    await p.goto(pathToFileURL(path.join(root,name+'.html')).href+'?lang=en');
+    if(name==='underrun')await p.waitForFunction(()=>window.entity_player&&window.audio_sfx_shoot,null,{polling:25});
+    const frames=await p.evaluate(game=>{
+      const frame=document.createElement('canvas');
+      frame.width=448;frame.height=252;
+      const ctx=frame.getContext('2d');ctx.imageSmoothingQuality='high';
+      const images=[];
+      function captureFrame(){
+        const canvas=document.querySelector('canvas');
+        if(game==='underrun')ctx.drawImage(canvas,112,116,800,450,0,0,448,252);
+        else ctx.drawImage(canvas,0,0,448,252);
+        images.push(frame.toDataURL('image/png').split(',')[1]);
+      }
+      let seed=15;
+      const random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+      if(game==='cards'){
+        const world=newWorld(()=>{},random);
+        for(let tick=0;tick<292;tick++){
+          if(tick===21)world.action('deal');
+          if(tick===150)world.action('hit');
+          world.step();
+          if(tick%4===0){world.draw(true);captureFrame()}
+        }
+        if(world.data.points!==1)throw Error('Card preview missed the payout');
+      }else{
+        // Replay the Game Lab movement path in the live WebGL demo at 60 Hz.
+        performance.now=()=>time_last+1000/60;
+        Math.random=random;
+        stageSound.set({profile:1,volume:0});
+        for(let tick=0;tick<537;tick++){
+          keys[key_up]=Number(tick<207);
+          keys[key_left]=Number(tick>=219&&tick<330);
+          keys[key_right]=Number(tick>=404);
+          if(tick>=348&&tick<390)keys[key_up]=1;
+          if(tick===245)stageSound.set({profile:0});
+          if(tick===382)stageSound.set({profile:3});
+          keys[key_shoot]=Number(tick>=129&&tick<193||tick>=215&&tick<319||tick>=350);
+          const dist=e=>Math.hypot(e.x-entity_player.x,e.z-entity_player.z);
+          const enemy=entities.filter(e=>e instanceof entity_spider_t||e instanceof entity_sentry_t)
+            .sort((a,b)=>dist(a)-dist(b))[0];
+          const angle=enemy?Math.atan2(enemy.z-entity_player.z,enemy.x-entity_player.x):-Math.PI/2;
+          mouse_x=entity_player.x+6+camera_x+160+86*Math.cos(angle);
+          mouse_y=110+86*Math.sin(angle);
+          game_tick();
+          if((tick>=180&&tick<260||tick>=416)&&tick%4===0)captureFrame();
+        }
+        if(!stageSound.count)throw Error('UNDERRUN preview missed the action');
+      }
+      return images;
+    },name);
+    ffmpeg(['-f','image2pipe','-framerate','15','-vcodec','png','-i','pipe:0',
+      '-c:v','libwebp_anim','-lossless','0','-quality','83','-compression_level','4',
+      '-loop','0',path.join(previews,name+'.webp')],Buffer.concat(frames.map(f=>Buffer.from(f,'base64'))));
+    await p.close();
+  }
+  if(errors.length)throw Error(errors.join('\n'));
   if(process.env.PREVIEWS_ONLY)return;
   // Compose the cover directly from these scenes at the selected contact times.
   const covers=[];

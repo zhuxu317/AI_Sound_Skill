@@ -146,7 +146,7 @@ class Release(unittest.TestCase):
                 if not target.startswith(('https://', '#')):
                     self.assertIn(path(target), included)
             lang = 'en' if name=='README.md' else Path(name).stem
-            for demo in ('sports','duel','showreel','gallery'):
+            for demo in ('sports','duel','underrun','cards','showreel','gallery'):
                 self.assertIn(f'/examples/{demo}.html?lang={lang}"',text)
             for src in re.findall(r'<img src="([^"]+)"', text):
                 self.assertIn(path(src), public)
@@ -160,7 +160,7 @@ class Release(unittest.TestCase):
             self.assertIn('examples/sports-duel.jpg', text)
             self.assertIn('~/.claude/skills/', text)
             self.assertIn('~/.codex/skills/', text)
-            for scene in ('sports', 'duel'):
+            for scene in ('sports', 'duel', 'underrun', 'cards'):
                 self.assertIn(f'preview/{scene}.webp', text)
             for clip in ('burst', 'sword', 'engine', 'ball', 'steps', 'cat'):
                 self.assertIn(f'gallery.html?lang={lang}&amp;clip={clip}"', text)

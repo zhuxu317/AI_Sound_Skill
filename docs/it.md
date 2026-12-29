@@ -11,7 +11,7 @@
 
 ## Demo online
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=it">▶ Confronto di 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=it">Cinque sport</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=it">Duello al chiaro di luna</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=it">Anteprima dei suoni</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=it">▶ Confronto di 24 s</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=it">Cinque sport</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=it">Duello al chiaro di luna</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=it">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=it">Velvet 21</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=it">Anteprima dei suoni</a></p>
 
 [![Confronto di 24 s · Cinque sport / Duello al chiaro di luna](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=it)
 
@@ -21,6 +21,10 @@ Stesso gesto e volume. 2 s di sintesi e 2 s di mix del modello Skill.　[MP4](..
 <tr>
   <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=it"><img src="../examples/preview/sports.webp" width="450" alt="Cinque sport"><br><strong>▶ Cinque sport</strong></a><br>Tocca nella zona chiara. Premi R per cambiare audio e riascoltare.</td>
   <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=it"><img src="../examples/preview/duel.webp" width="450" alt="Duello al chiaro di luna"><br><strong>▶ Duello al chiaro di luna</strong></a><br>Spazio per parare, J per contrattaccare.</td>
+</tr>
+<tr>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=it"><img src="../examples/preview/underrun.webp" width="450" alt="UNDERRUN"><br><strong>▶ UNDERRUN</strong></a><br>Tieni premuto per sparare. Cambia arma con Q / E.</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=it"><img src="../examples/preview/cards.webp" width="450" alt="Velvet 21"><br><strong>▶ Velvet 21</strong></a><br>H per chiedere carta, S per stare. Ascolta carte e fiches.</td>
 </tr>
 </table>
 
