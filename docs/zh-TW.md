@@ -4,49 +4,62 @@
   <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
 </p>
 
-<p align="center"><strong>讓 Codex 為遊戲和短劇挑選音效、對準動作，混出一版給你聽。</strong></p>
+<p align="center"><strong>用 Codex 為遊戲和短劇加上音效</strong></p>
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 24 秒聽差異</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">瀏覽音效庫</a></p>
+<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 24 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html">音效庫</a></p>
 
-[![24 秒聽差異 · 五項挑戰 / 月下交鋒](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW)
+[![24 秒音效比較 · 五項挑戰 / 月下交鋒](../examples/sports-duel.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW)
 
-每個動作播兩次，先聽 2 秒合成音（A），再聽 2 秒 Skill 實錄（B）。兩版已對齊響度。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
+同一動作，先聽 **2 秒合成音**，再聽 **2 秒 Skill 實錄**。兩版響度已對齊。 [MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
-## 複製一段提示詞就能試
+**分段試聽**　[籃球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=basketball) · [網球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=tennis) · [足球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=football) · [桌球](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=ping) · [高爾夫](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=golf) · [月下交鋒](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW&scene=duel)
 
-在 Codex 開啟專案。製作短劇時請附上影片，再貼上對應的提示詞。AI 會替你選音。
+| 線上試玩 | 操作 |
+| --- | --- |
+| [五項挑戰](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW) | 指針進入亮區時出手。按 **R** 換音軌重播同一球。 |
+| [月下交鋒](https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW) | 按 **空白鍵** 格擋，按 **J** 反擊。 |
 
-### 遊戲音效
+兩款遊戲均支援 10 種語言。按 **1 / 2** 切換音效。
 
-```text
-請用 $game-sfx-engineer 改善這款遊戲的音效。
-若尚未安裝，請先閱讀下方儲存庫的 game-sfx-engineer/SKILL.md 並依說明使用素材。
-https://github.com/zhuxu317/AI_Sound_Skill
-根據動作及接觸材質自動選音，連續動作交替使用不同錄音。
-讓音效對準實際接觸的瞬間，保留玩法、音量與靜音設定。
-用同一段遊戲畫面製作修改前後的試聽版，讓兩版響度相近。
-```
+## 如何使用
 
-### 短劇音效
+在 Codex 開啟遊戲專案或附上影片，貼上對應的 Prompt。
+
+### 遊戲 Prompt
 
 ```text
-請用 $game-sfx-engineer 為我附上的短劇片段製作音效。
-若尚未安裝，請先閱讀下方儲存庫的 game-sfx-engineer/SKILL.md 並依說明使用素材。
-https://github.com/zhuxu317/AI_Sound_Skill
-讓腳步、道具聲與環境聲配合畫面，別讓音效蓋過對白。
-保留原片，另存預覽影片，並單獨匯出音效軌。
-若無法輸出影片，請提供附時間碼的音效清單及對應的 WAV 檔。
+請用 $game-sfx-engineer 改善遊戲音效，只用 CC0 素材。
+依材質、力度和距離選音。音效要與動作同步，重複動作時換用不同錄音。
+保留玩法、音量和靜音設定，讓我能在遊戲中切換原聲和新版。
+
+若尚未安裝，請依這份說明操作。
+https://github.com/zhuxu317/AI_Sound_Skill/blob/main/game-sfx-engineer/SKILL.md
 ```
 
-若 AI 無法存取儲存庫，請下載並解壓縮專案，再將資料夾加入工作區。
+### 短劇 Prompt
 
-## 下載與安裝
+```text
+請用 $game-sfx-engineer 為這段短劇加上 CC0 音效。
+讓腳步聲和道具聲對準動作，補上環境音，有對白時降低音效音量。
+保留原片，另存預覽影片和音效軌。
+若無法輸出影片，請提供含時間碼的音效清單和 WAV 檔。
 
-[精簡版 · 317 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) · [完整版 · 1,601 個](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip)
+若尚未安裝，請依這份說明操作。
+https://github.com/zhuxu317/AI_Sound_Skill/blob/main/game-sfx-engineer/SKILL.md
+```
 
-## 音效來源與商用範圍
+## 安裝範例
 
-精簡版與完整版的音效均採用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，可商用，無須署名。下表依完整版的音效檔案計數，包含不同錄次及剪輯。
+| 下載 | 內容 | 音效數量 |
+| --- | --- | ---: |
+| [精簡版 · 8.5 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) | 按鍵、腳步、碰撞等常用音效 | 317 |
+| [完整版 · 216 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip) | 精簡版全部音效，另含運動、街景、自然與擬音 | 1,601 |
+
+擇一下載並解壓縮，將 `game-sfx-engineer` 資料夾放入 `~/.codex/skills/`。
+
+## 音效來源
+
+兩個版本均採用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，**可商用，無須署名**。下表統計完整版的音效檔案，包含不同錄次及剪輯。
 
 | 來源與作者 | 收錄範例 | 數量 |
 | :--- | :--- | ---: |
@@ -59,11 +72,11 @@ https://github.com/zhuxu317/AI_Sound_Skill
 | [Wikimedia Commons](../CREDITS.md#wikimedia-commons) | 列車、溪流、風聲與鳥鳴 | 10 |
 | [Sensing the Forest · Zenodo](../CREDITS.md#sensing-the-forest) | 英國薩里郡松林清晨的鳥鳴 | 1 |
 
-[依作者查看 266 個來源頁面](../CREDITS.md) · [依檔名查詢來源與授權](../catalog.csv)
+[作者與原作（266 個來源頁面）](../CREDITS.md) · [逐筆清單](../catalog.csv)
 
-### 含非商用錄音的獨立下載
+### 非商用擴充包
 
-以下三個套件含有 [CC BY-NC 3.0 / 4.0](../AUDIO.md#noncommercial) 錄音。分享這些錄音或含有這些錄音的混音時，須署名、附原作與授權連結並標示改動。**商用須另獲授權，僅署名仍無法商用。**
+以下套件含 [CC BY-NC 3.0 / 4.0](../AUDIO.md#noncommercial) 錄音。**這些錄音及其混音僅限非商用。** 分享時須署名、附上原作與授權連結，並註明改動。
 
 [Game-Lab-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [SFX-impact-extra-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-impact-extra-NC.zip) · [SFX-sports-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-sports-NC.zip)
 
@@ -71,4 +84,4 @@ https://github.com/zhuxu317/AI_Sound_Skill
 
 ---
 
-[安裝與技術指南（簡體中文）](../GUIDE.md)　·　[示範影片音效來源](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[程式碼授權 · MIT](../LICENSE)
+[技術指南（簡中）](../GUIDE.md)　·　[示範音效](../examples/showreel-credits.md)　·　[CC0](../game-sfx-engineer/AUDIO.md)　·　[程式碼授權 · MIT](../LICENSE)
