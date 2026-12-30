@@ -1,15 +1,15 @@
 name: Publish reviewed demos
 
-# Manual fallback for the default Pages build from main.
+# Use a separate runner pool from the default Pages build on ubuntu-latest.
 on: workflow_dispatch
 
 permissions: {}
-concurrency: manual-pages
+concurrency: reviewed-demos
 
 jobs:
   stage:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     permissions:
       contents: read
     steps:
@@ -40,7 +40,7 @@ jobs:
 
   publish:
     needs: stage
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     permissions:
       pages: write
       id-token: write
