@@ -1,6 +1,6 @@
 # 音频许可与署名 · Audio licenses and credits
 
-[全部来源 / All sources](https://github.com/zhuxu317/AI_Sound_Skill/blob/main/CREDITS.md) · [逐条查询 / File index](https://github.com/zhuxu317/AI_Sound_Skill/blob/main/catalog.csv) · [演示音效 / Demo](https://github.com/zhuxu317/AI_Sound_Skill/blob/main/examples/showreel-credits.md) · [非商用扩展 / Extra packs](#noncommercial)
+[全部来源 / All sources](https://github.com/zhuxu317/game-sfx-skill/blob/main/CREDITS.md) · [逐条查询 / File index](https://github.com/zhuxu317/game-sfx-skill/blob/main/catalog.csv) · [演示音效 / Demo](https://github.com/zhuxu317/game-sfx-skill/blob/main/examples/showreel-credits.md) · [非商用扩展 / Extra packs](#noncommercial)
 
 ## 商业项目如何选用 · Choosing sounds for commercial use
 
@@ -24,7 +24,7 @@ Short cues use `pack.json`, with `take_sources` for per-take credits where neede
 
 ## Noncommercial
 
-**以下是 [v1.0.0 单独下载](https://github.com/zhuxu317/AI_Sound_Skill/releases/tag/v1.0.0#noncommercial)的三个增强包，两个 Skill 安装包都不含这些增强录音。** 使用含 NC 录音的混音、游戏录像或试听视频时，同样要遵守非商用限制。只写作者名不能取得商用许可。
+**以下是 [v1.0.0 单独下载](https://github.com/zhuxu317/game-sfx-skill/releases/tag/v1.0.0#noncommercial)的三个增强包，两个 Skill 安装包都不含这些增强录音。** 使用含 NC 录音的混音、游戏录像或试听视频时，同样要遵守非商用限制。只写作者名不能取得商用许可。
 
 **The three v1.0.0 downloads below are separate from both installers.** A mix, gameplay capture or preview containing NC audio is still subject to the recording’s noncommercial restriction. Giving credit alone does not grant commercial permission.
 

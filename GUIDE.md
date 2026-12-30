@@ -1,14 +1,14 @@
-# AI Sound Skill · 使用与开发指南
+# Game SFX Skill · 使用与开发指南
 
 [简体中文首页](docs/zh-CN.md) · [English](README.md)
 
 [English quick start](#english-quick-start) · [录音逐条索引](catalog.csv) · [音频授权](AUDIO.md) · [代码许可](LICENSE) · [贡献指南](CONTRIBUTING.md)
 
-**[六段音效试听](https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-CN)** · [打开游戏音效库](examples/library.html)　下载项目后先解压，双击根目录的 `index.html`。点橙色「试听」即可播放，点 01、02 等编号切换版本，点「下载 WAV」保存所选录音。
+**[六段音效试听](https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-CN)** · [打开游戏音效库](examples/library.html)　下载项目后先解压，双击根目录的 `index.html`。点橙色「试听」即可播放，点 01、02 等编号切换版本，点「下载 WAV」保存所选录音。
 
 用现场录音和拟音为游戏和短剧制作更真实的音效。支持 Codex 和 Claude Code。用同一组脚步、挥动、刀剑碰撞、枪声和拾取动作，比较简单电子声、分层合成与实录采样混音。七个内嵌音频的示例都能离线打开，运行时不需要 API、服务器或外部音频文件。
 
-**[32 秒游戏对比](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-CN)**　·　[15 秒三种音源对比](examples/compare.wav)　·　[三种音源对比](examples/listen.html)　·　[落球实验](examples/drop.html)　·　[317 条 CC0 音效](examples/library.html)
+**[32 秒游戏对比](https://zhuxu317.github.io/game-sfx-skill/examples/showreel.html?lang=zh-CN)**　·　[15 秒三种音源对比](examples/compare.wav)　·　[三种音源对比](examples/listen.html)　·　[落球实验](examples/drop.html)　·　[317 条 CC0 音效](examples/library.html)
 
 **[新素材串听 · 30 秒](examples/tour.wav)**　·　[雨天的窗边](examples/window.html)　·　[全库搜索](examples/packs.html)　·　[音源调研和视频取声](research/README.md)
 
@@ -64,7 +64,7 @@
 
 ## 先玩，再比较
 
-[五项挑战](https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-CN)、[月下拼刀](https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-CN)、[UNDERRUN](https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-CN) 和 [纸牌 21 点](https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-CN) 支持十种语言。按 **1** 听原版或合成声，按 **2** 听 Skill。五项挑战还可按 **R**，用另一种音效重放刚才的一球。离线时直接打开 `examples/` 里的 `sports.html`、`duel.html`、`underrun.html` 或 `cards.html`。
+[五项挑战](https://zhuxu317.github.io/game-sfx-skill/examples/sports.html?lang=zh-CN)、[月下拼刀](https://zhuxu317.github.io/game-sfx-skill/examples/duel.html?lang=zh-CN)、[UNDERRUN](https://zhuxu317.github.io/game-sfx-skill/examples/underrun.html?lang=zh-CN) 和 [纸牌 21 点](https://zhuxu317.github.io/game-sfx-skill/examples/cards.html?lang=zh-CN) 支持十种语言。按 **1** 听原版或合成声，按 **2** 听 Skill。五项挑战还可按 **R**，用另一种音效重放刚才的一球。离线时直接打开 `examples/` 里的 `sports.html`、`duel.html`、`underrun.html` 或 `cards.html`。
 
 [32 秒演示](examples/showreel.mp4?raw=true) 用八个场景分别对比两种声音。各场景按相同的动作顺序播放两次，每次 2 秒。[查看时间点与录音出处](examples/showreel-credits.md)。
 
@@ -103,8 +103,8 @@
 |---|---|
 | `game-sfx-engineer.zip` | 仅核心 Skill，含 317 条声音 |
 | `game-sfx-engineer-full.zip` | Skill 和所有已收录扩展，可直接使用 `search --extras` 与 `ambience` |
-| `AI_Sound_Skill.zip` | 项目源码、试听页、处理后的音频、清单和测试，解压后从 `index.html` 开始 |
-| `AI_Sound_Skill-listen.zip` | 7 个离线试听页，适合先体验声音和交互 |
+| `game-sfx-skill.zip` | 项目源码、试听页、处理后的音频、清单和测试，解压后从 `index.html` 开始 |
+| `game-sfx-skill-listen.zip` | 7 个离线试听页，适合先体验声音和交互 |
 | `SFX-rooms.zip` | 6 份处理后的空间响应、卷积混响脚本、独立示例和来源记录 |
 
 在仓库根目录用 Python 3.9 或更新版本生成独立安装包。脚本只收录指定的代码、文档和三个已核查的 CC0 素材目录，生成 ZIP 和同名 SHA-256 校验文件。在 macOS 或 Linux 上为 Codex 安装时可执行以下命令，已有同名目录时会跳过安装。
@@ -181,7 +181,7 @@ python3 game-sfx-engineer/scripts/sfx.py build --extras field_single field_short
 
 ## 复现与检查
 
-运行 `python3 tools/build_examples.py` 可从 `tools/templates/` 重建示例并生成 `dist/AI_Sound_Skill-listen.zip`。这个试听包有七个中文命名的网页，解压后从「01 打开音效库.html」开始。
+运行 `python3 tools/build_examples.py` 可从 `tools/templates/` 重建示例并生成 `dist/game-sfx-skill-listen.zip`。这个试听包有七个中文命名的网页，解压后从「01 打开音效库.html」开始。
 
 ```sh
 python3 tools/build_examples.py

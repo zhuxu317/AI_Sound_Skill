@@ -318,7 +318,7 @@ async function capture(){
          c.fillStyle=shade;c.fillRect(0,0,1280,720);
          c.font='bold 26px system-ui';c.textAlign='right';c.fillStyle='#f8fafb';
          c.fillText(name,1234,67);c.textAlign='left';c.font='bold 21px monospace';
-         c.fillText('AI SOUND SKILL',44,670);c.textAlign='right';c.fillText(String(idx+1).padStart(2,'0')+' / '+String(total).padStart(2,'0'),1236,670);
+         c.fillText('GAME SFX SKILL',44,670);c.textAlign='right';c.fillText(String(idx+1).padStart(2,'0')+' / '+String(total).padStart(2,'0'),1236,670);
          for(let n=0;n<60;n++){
            c.fillStyle=n<=frame?'#ddff77':'#ffffff64';c.fillRect(302+n*11.3,656,7,6);
          }

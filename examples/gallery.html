@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Sound Skill</title>
+<title>Game SFX Skill</title>
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--lime:#dcfc71;--edge:#30424c;--muted:#b6c6cc}
@@ -44,8 +44,8 @@ nav{gap:10px}#link{font-size:13px}#play{max-width:100%}}
 </style>
 </head>
 <body><main>
-<header><a class="brand" href="https://github.com/zhuxu317/AI_Sound_Skill">
-<svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#dcfc71"/><path d="M8 18v5m6-11v16m6-21v26m6-20v14m6-9v4" stroke="#111614" stroke-width="3" stroke-linecap="round"/></svg>AI Sound Skill</a>
+<header><a class="brand" href="https://github.com/zhuxu317/game-sfx-skill">
+<svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#dcfc71"/><path d="M8 18v5m6-11v16m6-21v26m6-20v14m6-9v4" stroke="#111614" stroke-width="3" stroke-linecap="round"/></svg>Game SFX Skill</a>
 <select id="language" aria-label="Language / 语言"></select></header>
 <div class="line"><h1></h1><a id="library" href="packs.html"></a></div>
 <div id="grid"></div>
@@ -57,7 +57,7 @@ nav{gap:10px}#link{font-size:13px}#play{max-width:100%}}
 <div role="status" id="status"></div>
 </div>
 <footer><nav><a data-page="showreel.html" data-ui="watch"></a><a data-page="sports.html" data-ui="sports"></a><a data-page="duel.html" data-ui="duel"></a></nav>
-<a href="https://github.com/zhuxu317/AI_Sound_Skill/blob/main/CREDITS.md" data-ui="credits"></a></footer>
+<a href="https://github.com/zhuxu317/game-sfx-skill/blob/main/CREDITS.md" data-ui="credits"></a></footer>
 <audio preload="none"></audio>
 </main>
 <script src="games-ui.js"></script>
@@ -90,7 +90,7 @@ const cards=samples.map((s,i)=>{
 });
 function render(){
  const [title,all,library,play,source]=strings(),s=samples[index];
- document.title=title+' · AI Sound Skill';
+ document.title=title+' · Game SFX Skill';
  document.querySelector('h1').textContent=title;$('library').textContent=library+' ↗';
  $('play').textContent=(playing?'■ '+UI.t('stop'):'▶ '+play)+' · '+nameAt(index);
  $('all').textContent=sequence?'■ '+UI.t('stop'):'▶ '+all;

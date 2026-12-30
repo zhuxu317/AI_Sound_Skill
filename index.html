@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>游戏音效库 · SFX LAB</title>
+<title>Game SFX Skill · 游戏音效库</title>
 <style>
 body{font:16px/1.6 system-ui,sans-serif;margin:12vh auto;width:min(86%,540px);background:#f4f4ef;color:#252820}
 a{display:inline-block;background:#252820;color:white;padding:12px 22px;border-radius:10px;text-decoration:none}
@@ -10,5 +10,8 @@ a{display:inline-block;background:#252820;color:white;padding:12px 22px;border-r
 <h1>游戏音效库</h1>
 <a href="examples/library.html">打开游戏音效库 →</a>
 <p>请先解压完整试听包，并保留各个网页的相对位置。</p>
-<script>location.replace(document.querySelector('a').href)</script>
+<script>
+const entry = location.protocol === 'file:' ? 'examples/library.html' : 'examples/showreel.html';
+location.replace(entry + location.search + location.hash);
+</script>
 </html>

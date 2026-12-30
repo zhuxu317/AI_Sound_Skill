@@ -35,10 +35,10 @@
  $('a').onclick=()=>{unlock();mix('A');cv.focus({preventScroll:true})};
  $('b').onclick=()=>{unlock();mix('B');cv.focus({preventScroll:true})};
  $('volume').oninput=e=>sound.level(+e.target.value/100);
- $('other').dataset.page='https://zhuxu317.github.io/AI_Sound_Skill/examples/'+other+'.html';
+ $('other').dataset.page='https://zhuxu317.github.io/game-sfx-skill/examples/'+other+'.html';
  UI.init(()=>{
    document.querySelector('h1').textContent=tr(game);
-   document.title=tr(game)+' · AI Sound Skill';
+   document.title=tr(game)+' · Game SFX Skill';
    $('other').textContent=tr(other);
    $('help').textContent=tr('hand');
    cv.setAttribute('aria-label',tr(game));

@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>五项挑战 · AI Sound Skill</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>五项挑战 · Game SFX Skill</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0d151b;color:#f6f7ed;font:15px/1.5 system-ui,"PingFang SC",sans-serif;--lime:#dcfc71;--grey:#a8bac1;color-scheme:dark}main{width:min(94%,1030px);margin:0 auto;padding:22px 0 42px}header,.row,nav{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}header{margin:0 0 16px}h1,h2,p{margin:0}h1{font-size:28px;letter-spacing:-.7px}h2{font-size:18px}header span{font:bold 12px monospace;letter-spacing:2px;color:var(--lime)}button,summary{cursor:pointer;font:inherit;font-weight:600}button{border:1px solid #354047;background:#19242b;color:inherit;padding:9px 14px;border-radius:10px}button:hover{border-color:var(--lime)}button[aria-pressed=true],#fire{background:var(--lime);color:#152021;border-color:transparent}#a[aria-pressed=true]{background:#ffce90}button:disabled{opacity:.45;cursor:default}
 nav{display:grid;grid-template-columns:repeat(5,1fr);margin:0 0 12px}nav button{padding:9px 0}nav i{font:11px monospace;opacity:.66;margin-right:7px}canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:pointer;touch-action:manipulation;border-radius:15px}
@@ -27,7 +27,7 @@ footer{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}footer a{text-decora
  :is(:lang(zh),:lang(ja),:lang(ko)) nav{grid-template-columns:repeat(5,minmax(0,1fr))}
  :is(:lang(zh),:lang(ja),:lang(ko)) nav button:nth-child(n){grid-column:auto}}
 </style></head>
-<body><main><header><div><span>AI SOUND SKILL　/　05</span><h1 data-ui="sports">五项挑战</h1></div><div class="row"><button id="a">1　合成声</button><button id="b">2　实录版</button><select id="language" aria-label="Language / 语言"></select></div></header>
+<body><main><header><div><span>GAME SFX SKILL　/　05</span><h1 data-ui="sports">五项挑战</h1></div><div class="row"><button id="a">1　合成声</button><button id="b">2　实录版</button><select id="language" aria-label="Language / 语言"></select></div></header>
 <div id="notice" hidden><span data-ui="extraInfo"></span> <a href="#creditsTitle" data-ui="credits"></a></div>
 <nav id="games" data-aria="select"></nav>
 <div class="row" id="force">
@@ -40,5 +40,5 @@ footer{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}footer a{text-decora
 <div id="commands" class="row"><div class="row"><button id="fire">击球　空格</button><button id="again" disabled>换轨重听　R</button></div><span id="status" role="status">瞄准亮区，一击得分</span><label><span data-ui="volume">音量</span><input id="vol" type="range" min="0" max="100" value="55"></label></div>
 <aside><div class="row"><h2 data-ui="pads">单独听一个动作</h2><button id="stop" data-ui="stop">停止试听</button></div><div id="pads"></div>
 <p data-ui="how"></p>
-<details id="creditsTitle"><summary data-ui="credits"></summary><p><span data-ui="source"></span> <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p><div id="credits"></div></details><footer><a data-page="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html" data-ui="duel"></a><a data-page="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html" data-ui="watch"></a><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html" data-ui="link"></a></footer></aside>
+<details id="creditsTitle"><summary data-ui="credits"></summary><p><span data-ui="source"></span> <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></p><div id="credits"></div></details><footer><a data-page="https://zhuxu317.github.io/game-sfx-skill/examples/duel.html" data-ui="duel"></a><a data-page="https://zhuxu317.github.io/game-sfx-skill/examples/showreel.html" data-ui="watch"></a><a href="https://zhuxu317.github.io/game-sfx-skill/examples/packs.html" data-ui="link"></a></footer></aside>
 </main><!--bank--><!--ui--><!--court--><!--play--></body></html>

@@ -18,13 +18,20 @@ def build(src, dest, mode, events, *options):
                    cwd=ROOT, check=True)
 
 
-def entry(filename, target, title):
+def entry(filename, target, title, web_target=None):
     # Keep old bookmarks useful without exposing build inputs as broken demos.
+    label = f"Game SFX Skill · {title}" if web_target else f"{title} · SFX LAB"
+    redirect = "location.replace(document.querySelector('a').href)"
+    if web_target:
+        redirect = f"""
+const entry = location.protocol === 'file:' ? '{target}' : '{web_target}';
+location.replace(entry + location.search + location.hash);
+"""
     html = f"""<!doctype html>
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title} · SFX LAB</title>
+<title>{label}</title>
 <style>
 body{{font:16px/1.6 system-ui,sans-serif;margin:12vh auto;width:min(86%,540px);background:#f4f4ef;color:#252820}}
 a{{display:inline-block;background:#252820;color:white;padding:12px 22px;border-radius:10px;text-decoration:none}}
@@ -32,7 +39,7 @@ a{{display:inline-block;background:#252820;color:white;padding:12px 22px;border-
 <h1>{title}</h1>
 <a href="{target}">打开{title} →</a>
 <p>请先解压完整试听包，并保留各个网页的相对位置。</p>
-<script>location.replace(document.querySelector('a').href)</script>
+<script>{redirect}</script>
 </html>
 """
     (ROOT / filename).write_text(html, encoding="utf-8")
@@ -45,7 +52,7 @@ def listening_pack():
              "../packs/held/index.html": "05 按住试听.html",
              "../packs/rooms/index.html": "06 换个空间.html",
              "../packs/foley/steps.html": "07 八种地面.html"}
-    out = ROOT / "dist/AI_Sound_Skill-listen.zip"
+    out = ROOT / "dist/game-sfx-skill-listen.zip"
     pages = {}
     for filename, title in names.items():
         page = (ROOT / "examples" / filename).read_text(encoding="utf-8")
@@ -89,7 +96,7 @@ if __name__ == "__main__":
     workshop = ROOT / "game-sfx-engineer/optional/workshop/pack.json"
     if workshop.is_file():
         build("library", "workshop", "sample", "@workshop", "--pack", str(workshop))
-    entry("index.html", "examples/library.html", "游戏音效库")
+    entry("index.html", "examples/library.html", "游戏音效库", web_target="examples/showreel.html")
     entry("examples/library.template.html", "library.html", "游戏音效库")
     entry("examples/lab.template.html", "listen.html", "三种音源对比")
     entry("examples/drop.template.html", "drop.html", "落球实验")

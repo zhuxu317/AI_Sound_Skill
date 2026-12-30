@@ -10,7 +10,7 @@ const {execFileSync}=require('node:child_process');
   const browser=await chromium.launch();
   const temp=fs.mkdtempSync(path.join(os.tmpdir(),'listening-'));
   try{
-    const zip=path.resolve(__dirname,'../dist/AI_Sound_Skill-listen.zip');
+    const zip=path.resolve(__dirname,'../dist/game-sfx-skill-listen.zip');
     execFileSync('python3',['-m','zipfile','-e',zip,temp]);
     const files=fs.readdirSync(temp).sort();
     assert.deepEqual(files,['01 打开音效库.html','02 三种音源对比.html','03 落球实验.html','04 连续实录对比.html','05 按住试听.html','06 换个空间.html','07 八种地面.html']);

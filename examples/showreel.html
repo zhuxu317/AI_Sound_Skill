@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Sound Skill · A / B</title>
+<title>Game SFX Skill · A / B</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;color-scheme:dark;background:#0d151b;color:#f5f7ef;font:16px/1.5 system-ui,sans-serif;--mint:#dcfc71}
@@ -31,14 +31,14 @@ small{color:#a7b8bd}#label{font-size:17px;font-weight:600}
 @media(max-width:560px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav button{display:flex;gap:8px;padding:9px 7px;align-items:baseline;text-align:left;font-size:13px}nav button small{margin:0}}
 </style></head><body>
 <main>
-<header><a class="brand" href="https://github.com/zhuxu317/AI_Sound_Skill">
-<svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#dcfc71"/><path d="M8 18v5m6-11v16m6-21v26m6-20v14m6-9v4" stroke="#111614" stroke-width="3" stroke-linecap="round"/></svg><h1>AI Sound Skill</h1></a>
+<header><a class="brand" href="https://github.com/zhuxu317/game-sfx-skill">
+<svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#dcfc71"/><path d="M8 18v5m6-11v16m6-21v26m6-20v14m6-9v4" stroke="#111614" stroke-width="3" stroke-linecap="round"/></svg><h1>Game SFX Skill</h1></a>
 <div id="label" data-ui="watch"></div><select id="language" aria-label="Language / 语言"></select></header>
-<div class="screen"><video controls playsinline poster="poster.jpg?v=four-games" src="showreel.mp4?v=four-games" preload="metadata" data-aria="watch"></video>
+<div class="screen"><video controls playsinline poster="poster.jpg?v=four-games" src="showreel.mp4?v=game-sfx-skill" preload="metadata" data-aria="watch"></video>
 <button id="launch" data-aria="watch"><svg width="45%" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 1L23 12 5 23Z" fill="white"/></svg></button></div>
 <section><button id="a"></button><button id="b"></button><small>2 s + 2 s</small><a class="go" id="go"></a></section>
 <nav id="chapters" data-aria="clip"></nav>
-<footer><a href="packs.html" data-ui="link"></a><a href="showreel.mp4?v=four-games" download="showreel.mp4">MP4 ↓</a><a href="showreel.wav?v=four-games" download="showreel.wav">WAV ↓</a><a href="https://github.com/zhuxu317/AI_Sound_Skill/blob/main/examples/showreel-credits.md" data-ui="credits"></a></footer>
+<footer><a href="packs.html" data-ui="link"></a><a href="showreel.mp4?v=game-sfx-skill" download="showreel.mp4">MP4 ↓</a><a href="showreel.wav?v=four-games" download="showreel.wav">WAV ↓</a><a href="https://github.com/zhuxu317/game-sfx-skill/blob/main/examples/showreel-credits.md" data-ui="credits"></a></footer>
 </main>
 <script src="games-ui.js"></script>
 <script src="arcade-src/locale.js"></script>
@@ -94,7 +94,7 @@ addEventListener('keydown',e=>{
 for(const type of ['timeupdate','seeking','seeked','ended'])v.addEventListener(type,mark);
 v.addEventListener('play',()=>{function step(){mark();if(!v.paused)requestAnimationFrame(step)}step()});
 UI.init(()=>{
- document.title=tr('watch')+' · AI Sound Skill';
+ document.title=tr('watch')+' · Game SFX Skill';
  $('b').textContent='B   /   '+tr('skill');
  chapters.forEach((el,i)=>{el.innerHTML='<small>00:'+String(4*i).padStart(2,'0')+'</small>';el.append(label(reelScenes[i]))});
  index=-1;mark();

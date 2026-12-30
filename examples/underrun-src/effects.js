@@ -1,4 +1,4 @@
-// AI Sound Skill adaptation of UNDERRUN's Sonant-X build. Only the sound-effect generator remains.
+// Game SFX Skill adaptation of UNDERRUN's Sonant-X build. Only the sound-effect generator remains.
 // Gutted for js13k and modified to use Float32 buffers directly
 // ~ Dominic Szablewski, phoboslab.org, Sep 2018
 

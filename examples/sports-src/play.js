@@ -190,7 +190,7 @@
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
  window.stageSound={state,get mode(){return state.mode},get ctx(){return ctx},get count(){return count},scores,meter,set,start,sound,model:Court};
  UI.init(()=>{
-   document.title=tr('sports')+(hasNC?' · '+tr('nc'):'')+' · AI Sound Skill';
+   document.title=tr('sports')+(hasNC?' · '+tr('nc'):'')+' · Game SFX Skill';
    $('a').textContent='1  '+tr('synth');$('b').textContent='2  '+tr('skill');
    again.textContent=tr('replay')+' · R';
    Array.from(game.children).forEach((el,i)=>el.lastChild.nodeValue=tr('s'+i));

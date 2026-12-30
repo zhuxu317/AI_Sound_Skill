@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Sound Skill</title>
+<title>Game SFX Skill</title>
 <style>
 *{box-sizing:border-box}body{margin:0 auto;padding:20px 0 26px;width:min(94%,1024px);background:#0d151b;color:#f6f7ed;font:15px/1.5 system-ui,sans-serif;color-scheme:dark}
 header,nav,label,footer,#actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
@@ -19,17 +19,17 @@ a:hover{text-decoration:underline}#notice{color:#ffce90}
 @media(max-width:620px){body{font-size:13px}button,select{padding:8px;min-width:0}nav,#actions{gap:6px}input{width:78px}header select{max-width:118px}nav{padding:8px}nav button,#actions button{flex:auto}label{margin:auto}}
 </style>
 <main id="underrun">
-<header><div><small>AI SOUND SKILL</small><h1></h1></div><select id="language" aria-label="Language / 语言"></select></header>
+<header><div><small>GAME SFX SKILL</small><h1></h1></div><select id="language" aria-label="Language / 语言"></select></header>
 <div id="screen"><canvas width="1024" height="576" tabindex="0" aria-describedby="help"></canvas><span id="hud"></span><span id="hint"></span></div>
 <div id="actions" aria-live="polite"></div>
 <nav><button id="a">1</button><button id="b">2</button><label><span data-ui="volume"></span><input id="volume" type="range" min="0" max="100" value="48"></label></nav>
 <div id="notice" role="status"></div>
 <p id="help"></p>
 <footer>
-<a data-page="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html" data-ui="sports"></a>
-<a data-page="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html" data-ui="duel"></a>
+<a data-page="https://zhuxu317.github.io/game-sfx-skill/examples/sports.html" data-ui="sports"></a>
+<a data-page="https://zhuxu317.github.io/game-sfx-skill/examples/duel.html" data-ui="duel"></a>
 <a id="other"></a>
-<a href="https://github.com/zhuxu317/AI_Sound_Skill/blob/main/examples/showreel-credits.md" data-ui="credits"></a>
+<a href="https://github.com/zhuxu317/game-sfx-skill/blob/main/examples/showreel-credits.md" data-ui="credits"></a>
 </footer>
 </main><script>
 /*! Engine code
@@ -522,7 +522,7 @@ const tr=(()=>{
 </script>
 <script>
 /*
- * UNDERRUN by Dominic Szablewski. Adapted for the AI Sound Skill listening demo.
+ * UNDERRUN by Dominic Szablewski. Adapted for the Game SFX Skill listening demo.
  * Based on https://github.com/phoboslab/underrun/tree/f933e29152d7fc1ca61d4b3eaa8b29551d7d7a62
  * Changes: inline loading, hi-res display, weapon and sound hooks, new input and UI.
  * The soundtrack and original intro are omitted.
@@ -1400,7 +1400,7 @@ class entity_explosion_t extends entity_t {
 
 </script>
 <script>
-// AI Sound Skill adaptation of UNDERRUN's Sonant-X build. Only the sound-effect generator remains.
+// Game SFX Skill adaptation of UNDERRUN's Sonant-X build. Only the sound-effect generator remains.
 // Gutted for js13k and modified to use Float32 buffers directly
 // ~ Dominic Szablewski, phoboslab.org, Sep 2018
 
@@ -2028,10 +2028,10 @@ for(const [profile,weapon] of stageSound.weapons.entries()){
 $('a').onclick=()=>choose({mode:'A'});
 $('b').onclick=()=>choose({mode:'B'});
 $('volume').oninput=e=>stageSound.set({volume:+e.target.value/100});
-$('other').dataset.page='https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html';
+$('other').dataset.page='https://zhuxu317.github.io/game-sfx-skill/examples/cards.html';
 UI.init(()=>{
  document.querySelector('h1').textContent=tr('underrun');
- document.title=tr('underrun')+' · AI Sound Skill';
+ document.title=tr('underrun')+' · Game SFX Skill';
  $('help').textContent=tr('fly');
  $('other').textContent=tr('cards');
  c.setAttribute('aria-label',tr('underrun'));

@@ -21,7 +21,7 @@ def build(output=ROOT/"examples/sports.html",extra=None):
         for tag,script in [('bank',bank),('ui',ROOT/'examples/games-ui.js'),('court',SRC/'court.js'),('play',SRC/'play.js')]:
             html=html.replace('<!--'+tag+'-->','<script>\n'+script.read_text().replace('</script','<\\/script')+'\n</script>')
         if extra is not None:
-            html=html.replace('五项挑战 · AI Sound Skill','五项挑战 · 非商用加录版')
+            html=html.replace('五项挑战 · Game SFX Skill','五项挑战 · 非商用加录版')
         output.write_text(html,encoding='utf-8')
 def build_duel(output=ROOT/'examples/duel.html'):
     src=ROOT/'examples/duel-src'

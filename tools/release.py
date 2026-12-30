@@ -22,8 +22,8 @@ else:
     import package_skill as skill
 
 ROOT = packs.ROOT
-SOURCE_ZIP = 'AI_Sound_Skill.zip'
-PREFIX = 'AI_Sound_Skill/'
+SOURCE_ZIP = 'game-sfx-skill.zip'
+PREFIX = 'game-sfx-skill/'
 # This is deliberately closed. Add a new path here when its distribution
 # rights and contents have been reviewed, even if Git already tracks it.
 PUBLIC = {
@@ -167,7 +167,7 @@ def build(dest):
         room = {n:stage/'packs/rooms'/n for n in PUBLIC['packs/rooms'].split()}
         room.update({n:stage/n for n in ['LICENSE','AUDIO.md']})
         packs.write_zip(out/'SFX-rooms.zip', room)
-        for name in ['game-sfx-engineer.zip','AI_Sound_Skill-listen.zip',
+        for name in ['game-sfx-engineer.zip','game-sfx-skill-listen.zip',
                      *(f'SFX-{kind}.zip' for kind in packs.TITLE)]:
             shutil.copyfile(stage/'dist'/name, out/name)
         (out/'catalog.csv').write_bytes(table)

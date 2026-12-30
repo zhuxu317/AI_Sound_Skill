@@ -1,30 +1,32 @@
 [English](../README.md) · [简体中文](zh-CN.md) · **繁體中文** · [日本語](ja.md) · [한국어](ko.md) · [Deutsch](de.md) · [Français](fr.md) · [Español](es.md) · [Português](pt-BR.md) · [Italiano](it.md)
 
 <p align="center">
-  <img src="assets/signal.svg" width="100%" alt="AI Sound Skill">
+  <img src="assets/signal.svg" width="100%" alt="Game SFX Skill">
 </p>
 
 <p align="center">
-  <strong>用現場錄音和擬音，讓遊戲與短劇聽起來更真實</strong><br>
-  適用於 Codex 和 Claude Code · 1,601 個 CC0 音效
+  <strong>用 Claude Code 和 Codex 為遊戲加入逼真的音效</strong><br>
+  1,601 個 CC0 音效 · 4 款遊戲可試玩 · 無需 API 金鑰
 </p>
 
 ## 線上示範
 
-<p align="center"><strong><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW">▶ 32 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-TW">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-TW">紙牌 21 點</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW">音效庫試聽</a></p>
+<p align="center"><em>AI 做的遊戲畫面很棒，聲音也該一樣出色。</em></p>
 
-[![32 秒音效比較 · 五項挑戰 / 月下交鋒 / UNDERRUN / 紙牌 21 點](../examples/four-games.jpg)](https://zhuxu317.github.io/AI_Sound_Skill/examples/showreel.html?lang=zh-TW)
+<p align="center"><strong><a href="https://zhuxu317.github.io/game-sfx-skill/examples/showreel.html?lang=zh-TW">▶ 32 秒音效比較</a></strong> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/game-sfx-skill/examples/sports.html?lang=zh-TW">五項挑戰</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/game-sfx-skill/examples/duel.html?lang=zh-TW">月下交鋒</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/game-sfx-skill/examples/underrun.html?lang=zh-TW">UNDERRUN</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/game-sfx-skill/examples/cards.html?lang=zh-TW">紙牌 21 點</a> &nbsp; · &nbsp; <a href="https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-TW">音效庫試聽</a></p>
+
+[![32 秒音效比較 · 五項挑戰 / 月下交鋒 / UNDERRUN / 紙牌 21 點](../examples/four-games.jpg)](https://zhuxu317.github.io/game-sfx-skill/examples/showreel.html?lang=zh-TW)
 
 8 個場景，每段先聽 2 秒原版或合成音，再聽 2 秒 Skill。兩版響度已對齊。　[MP4](../examples/showreel.mp4?raw=true) · [WAV](../examples/showreel.wav?raw=true)
 
 <table>
 <tr>
-  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/sports.html?lang=zh-TW"><img src="../examples/preview/sports.webp" width="450" alt="五項挑戰"><br><strong>▶ 五項挑戰</strong></a><br>在亮區出手，按 R 換音軌重播。</td>
-  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/duel.html?lang=zh-TW"><img src="../examples/preview/duel.webp" width="450" alt="月下交鋒"><br><strong>▶ 月下交鋒</strong></a><br>空白鍵格擋，J 反擊。</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/sports.html?lang=zh-TW"><img src="../examples/preview/sports.webp" width="450" alt="五項挑戰"><br><strong>▶ 五項挑戰</strong></a><br>在亮區出手，按 R 換音軌重播。</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/duel.html?lang=zh-TW"><img src="../examples/preview/duel.webp" width="450" alt="月下交鋒"><br><strong>▶ 月下交鋒</strong></a><br>空白鍵格擋，J 反擊。</td>
 </tr>
 <tr>
-  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/underrun.html?lang=zh-TW"><img src="../examples/preview/underrun.webp" width="450" alt="UNDERRUN · 像素槍戰"><br><strong>▶ UNDERRUN · 像素槍戰</strong></a><br>按住滑鼠連發，Q / E 換槍。</td>
-  <td width="50%" align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html?lang=zh-TW"><img src="../examples/preview/cards.webp" width="450" alt="紙牌 21 點"><br><strong>▶ 紙牌 21 點</strong></a><br>H 要牌，S 停牌。聽翻牌和籌碼落桌。</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/underrun.html?lang=zh-TW"><img src="../examples/preview/underrun.webp" width="450" alt="UNDERRUN · 像素槍戰"><br><strong>▶ UNDERRUN · 像素槍戰</strong></a><br>按住滑鼠連發，Q / E 換槍。</td>
+  <td width="50%" align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/cards.html?lang=zh-TW"><img src="../examples/preview/cards.webp" width="450" alt="紙牌 21 點"><br><strong>▶ 紙牌 21 點</strong></a><br>H 要牌，S 停牌。聽翻牌和籌碼落桌。</td>
 </tr>
 </table>
 
@@ -32,18 +34,18 @@
 
 <table>
 <tr>
-  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=burst"><img src="../examples/preview/burst.svg" alt="槍聲短連發" width="100%"><br><strong>槍聲短連發</strong></a></td>
-  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=sword"><img src="../examples/preview/sword.svg" alt="刀劍碰撞" width="100%"><br><strong>刀劍碰撞</strong></a></td>
-  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=engine"><img src="../examples/preview/engine.svg" alt="引擎 · 2,000 轉" width="100%"><br><strong>引擎 · 2,000 轉</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-TW&amp;clip=burst"><img src="../examples/preview/burst.svg" alt="槍聲短連發" width="100%"><br><strong>槍聲短連發</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-TW&amp;clip=sword"><img src="../examples/preview/sword.svg" alt="刀劍碰撞" width="100%"><br><strong>刀劍碰撞</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-TW&amp;clip=engine"><img src="../examples/preview/engine.svg" alt="引擎 · 2,000 轉" width="100%"><br><strong>引擎 · 2,000 轉</strong></a></td>
 </tr>
 <tr>
-  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=ball"><img src="../examples/preview/ball.svg" alt="大力運球" width="100%"><br><strong>大力運球</strong></a></td>
-  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=steps"><img src="../examples/preview/steps.svg" alt="碎石腳步" width="100%"><br><strong>碎石腳步</strong></a></td>
-  <td align="center"><a href="https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&amp;clip=cat"><img src="../examples/preview/cat.svg" alt="貓叫" width="100%"><br><strong>貓叫</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-TW&amp;clip=ball"><img src="../examples/preview/ball.svg" alt="大力運球" width="100%"><br><strong>大力運球</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-TW&amp;clip=steps"><img src="../examples/preview/steps.svg" alt="碎石腳步" width="100%"><br><strong>碎石腳步</strong></a></td>
+  <td align="center"><a href="https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-TW&amp;clip=cat"><img src="../examples/preview/cat.svg" alt="貓叫" width="100%"><br><strong>貓叫</strong></a></td>
 </tr>
 </table>
 
-[▶ 連聽六段](https://zhuxu317.github.io/AI_Sound_Skill/examples/gallery.html?lang=zh-TW&play=all) · [完整音效庫](https://zhuxu317.github.io/AI_Sound_Skill/examples/packs.html)
+[▶ 連聽六段](https://zhuxu317.github.io/game-sfx-skill/examples/gallery.html?lang=zh-TW&play=all) · [完整音效庫](https://zhuxu317.github.io/game-sfx-skill/examples/packs.html)
 
 ## 如何使用
 
@@ -57,7 +59,7 @@ $game-sfx-engineer 改善遊戲音效，只用 CC0 素材。
 保留玩法、音量和靜音設定，讓我能在遊戲中切換原聲和新版。
 
 若尚未安裝，請依這份說明操作。
-https://github.com/zhuxu317/AI_Sound_Skill/blob/main/game-sfx-engineer/SKILL.md
+https://github.com/zhuxu317/game-sfx-skill/blob/main/game-sfx-engineer/SKILL.md
 ```
 
 ### 短劇 Prompt
@@ -69,15 +71,15 @@ $game-sfx-engineer 為這段短劇加上 CC0 音效。
 若無法輸出影片，請提供含時間碼的音效清單和 WAV 檔。
 
 若尚未安裝，請依這份說明操作。
-https://github.com/zhuxu317/AI_Sound_Skill/blob/main/game-sfx-engineer/SKILL.md
+https://github.com/zhuxu317/game-sfx-skill/blob/main/game-sfx-engineer/SKILL.md
 ```
 
 ## 安裝範例
 
 | 下載 | 內容 | 音效數量 |
 | --- | --- | ---: |
-| [精簡版 · 8.5 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer.zip) | 按鍵、腳步、碰撞等常用音效 | 317 |
-| [完整版 · 216 MiB](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/game-sfx-engineer-full.zip) | 精簡版全部音效，另含運動、街景、自然與擬音 | 1,601 |
+| [精簡版 · 8.5 MiB](https://github.com/zhuxu317/game-sfx-skill/releases/download/v1.0.0/game-sfx-engineer.zip) | 按鍵、腳步、碰撞等常用音效 | 317 |
+| [完整版 · 216 MiB](https://github.com/zhuxu317/game-sfx-skill/releases/download/v1.0.0/game-sfx-engineer-full.zip) | 精簡版全部音效，另含運動、街景、自然與擬音 | 1,601 |
 
 擇一解壓縮，將 `game-sfx-engineer` 資料夾放入對應目錄。
 
@@ -104,7 +106,7 @@ https://github.com/zhuxu317/AI_Sound_Skill/blob/main/game-sfx-engineer/SKILL.md
 
 以下套件含 [CC BY-NC 3.0 / 4.0](../AUDIO.md#noncommercial) 錄音。**這些錄音及其混音僅限非商用。** 分享時須署名、附上原作與授權連結，並註明改動。
 
-[Game-Lab-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [SFX-impact-extra-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-impact-extra-NC.zip) · [SFX-sports-NC.zip](https://github.com/zhuxu317/AI_Sound_Skill/releases/download/v1.0.0/SFX-sports-NC.zip)
+[Game-Lab-NC.zip](https://github.com/zhuxu317/game-sfx-skill/releases/download/v1.0.0/Game-Lab-NC.zip) · [SFX-impact-extra-NC.zip](https://github.com/zhuxu317/game-sfx-skill/releases/download/v1.0.0/SFX-impact-extra-NC.zip) · [SFX-sports-NC.zip](https://github.com/zhuxu317/game-sfx-skill/releases/download/v1.0.0/SFX-sports-NC.zip)
 
 [逐項授權與署名範例](../AUDIO.md#noncommercial)
 

@@ -121,6 +121,22 @@ class Release(unittest.TestCase):
             self.assertEqual((ROOT/'catalog.csv').read_bytes(), catalog.csv_bytes(rows),
                              'Run python3 tools/catalog.py after editing sound metadata.')
 
+    def test_project_links(self):
+        public = release.reviewed_files()
+        project = 'https://zhuxu317.github.io/game-sfx-skill/'
+        for name, src in public.items():
+            if not name.endswith(('.html', '.md', '.js')):
+                continue
+            text = src.read_text(encoding='utf-8')
+            for link in re.findall(r'https://zhuxu317\.github\.io/[\w./-]+', text):
+                self.assertTrue(link.startswith(project), (name, link))
+                path = link[len(project):]
+                if path and not path.endswith('/'):
+                    self.assertIn(path, public, (name, link))
+            if name in ('examples/cards.html', 'examples/duel.html', 'examples/sports.html',
+                        'examples/underrun.html', 'examples/showreel.html', 'examples/gallery.html'):
+                self.assertIn('Game SFX Skill', text, name)
+
     def test_translated_homepages(self):
         public = release.reviewed_files()
         # catalog.csv is created during staging, after reviewed_files().
@@ -146,8 +162,9 @@ class Release(unittest.TestCase):
                 if not target.startswith(('https://', '#')):
                     self.assertIn(path(target), included)
             lang = 'en' if name=='README.md' else Path(name).stem
+            self.assertIn('alt="Game SFX Skill"', text)
             for demo in ('sports','duel','underrun','cards','showreel','gallery'):
-                self.assertIn(f'/examples/{demo}.html?lang={lang}"',text)
+                self.assertIn(f'https://zhuxu317.github.io/game-sfx-skill/examples/{demo}.html?lang={lang}"',text)
             for src in re.findall(r'<img src="([^"]+)"', text):
                 self.assertIn(path(src), public)
             rows = re.findall(r'CREDITS\.md#([a-z-]+)\) \| [^|\n]+ \| (\d+) \|', text)

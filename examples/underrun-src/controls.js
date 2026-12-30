@@ -38,10 +38,10 @@ for(const [profile,weapon] of stageSound.weapons.entries()){
 $('a').onclick=()=>choose({mode:'A'});
 $('b').onclick=()=>choose({mode:'B'});
 $('volume').oninput=e=>stageSound.set({volume:+e.target.value/100});
-$('other').dataset.page='https://zhuxu317.github.io/AI_Sound_Skill/examples/cards.html';
+$('other').dataset.page='https://zhuxu317.github.io/game-sfx-skill/examples/cards.html';
 UI.init(()=>{
  document.querySelector('h1').textContent=tr('underrun');
- document.title=tr('underrun')+' · AI Sound Skill';
+ document.title=tr('underrun')+' · Game SFX Skill';
  $('help').textContent=tr('fly');
  $('other').textContent=tr('cards');
  c.setAttribute('aria-label',tr('underrun'));

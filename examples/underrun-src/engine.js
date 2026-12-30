@@ -1,5 +1,5 @@
 /*
- * UNDERRUN by Dominic Szablewski. Adapted for the AI Sound Skill listening demo.
+ * UNDERRUN by Dominic Szablewski. Adapted for the Game SFX Skill listening demo.
  * Based on https://github.com/phoboslab/underrun/tree/f933e29152d7fc1ca61d4b3eaa8b29551d7d7a62
  * Changes: inline loading, hi-res display, weapon and sound hooks, new input and UI.
  * The soundtrack and original intro are omitted.

@@ -179,7 +179,7 @@ function swordMixer(ctx,ref,random=Math.random){
  $('volume').oninput=e=>set({volume:e.target.value/100});
  for(const id of ['a','b'])$(id).onclick=()=>{set({mode:id.toUpperCase()});cv.focus({preventScroll:true})};
  UI.init(()=>{
-   document.title=tr('duel')+' · AI Sound Skill';
+   document.title=tr('duel')+' · Game SFX Skill';
    $('a').textContent='1  '+tr('synth');$('b').textContent='2  '+tr('skill');set({});
  });
  send({ready:true,state});requestAnimationFrame(draw);
